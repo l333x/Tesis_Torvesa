@@ -112,8 +112,8 @@ DEF = [
 SC = [
  ("SC-01","22-nov","C. A. R. S.","Que el jefe asigne y reasigne las solicitudes según la carga","Aceptada","RQ-25, RQ-28, RQ-29, RQ-30 y HU-09"),
  ("SC-02","22-nov","C. A. R. S.","Avisar primero al equipo y después a la gerencia","Aceptada","RQ-06 y HU-04"),
- ("SC-03","22-nov","C. A. R. S.","Poner el teléfono del cliente en el aviso","Rechazada: el teléfono queda en la ficha, por la ley de datos","Ninguno"),
+ ("SC-03","22-nov","C. A. R. S.","Poner el teléfono del cliente en el aviso","Rechazada: el teléfono queda en la ficha, por la ley de datos","RQ-02 y HU-02 (se analizó, no cambian)"),
  ("SC-04","22-nov","C. A. R. S.","Recordatorios de seguimiento hasta cerrar la venta","Para después: no cabe antes del 4 de enero","Ninguno por ahora"),
  ("SC-05","30-nov","A. C.","Pedir los datos mínimos del pedido antes de enviar","Aceptada","RQ-31 y HU-01"),
- ("SC-06","30-nov","A. C.","Asignar en automático según el área","Para después: choca con SC-01","Ninguno por ahora"),
+ ("SC-06","30-nov","A. C.","Asignar en automático según el área","Para después: choca con SC-01","RQ-25 y HU-09 (se analizó, no cambian por ahora)"),
 ]
