@@ -36,7 +36,7 @@ S.append(slide("Problema", "El documento ya dice qué construir: lo revisaron 2 
 <div class="tj"><div class="et">El problema</div><div class="num">4 de 5</div><p>personas de Torvesa reciben a sus clientes en su WhatsApp personal, y nadie sabe quién atiende cada pedido.</p></div>
 <div class="tj"><div class="et">Lo que hicimos</div><div class="num">32</div><p>requerimientos en una sola lista, cada uno con su prioridad y una prueba que dice si se cumple o no.</p></div>
 <div class="tj"><div class="et">La revisión</div><div class="num">12</div><p>errores de redacción encontrados por un compañero, todos corregidos y confirmados por él.</p></div></div>
-<div class="reco"><span>Lo que sigue</span> Llevar al prototipo primero lo de prioridad alta y los cambios que pidieron los usuarios.</div>''',
+<div class="reco"><span>Lo que sigue</span> Llevar al prototipo primero los Must y los cambios que pidieron los usuarios.</div>''',
  "Fuente: censo al personal de Torvesa (mayo de 2026) y especificación de requerimientos, versión 0.2."))
 
 S.append(slide("Problema", "Los pedidos llegan a celulares personales y el cliente se enfría antes de que alguien lo llame", f'''
@@ -59,12 +59,12 @@ S.append(slide("Requerimientos", "Antes de escribir ubicamos a los interesados, 
 <div class="fig"><img src="{U("2026-12-01_Cebolla_Interesados_v0.2.png")}" style="max-height:390px"></div>''',
  "Fuente: especificación de requerimientos, versión 0.2, sección 3."))
 
-S.append(slide("Requerimientos", "De 32 requerimientos solo 7 son de prioridad alta, porque no todo puede ser urgente", f'''
-<div class="dos"><div>{barras([("Alta", 7), ("Media", 17), ("Baja", 6), ("Después", 2)], 420, 240)}</div>
-<div><p style="margin:0 0 8px"><b>Los 7 de prioridad alta</b> son lo mínimo para que el sistema sirva:</p>
+S.append(slide("Requerimientos", "De 32 requerimientos solo 7 son Must, porque no todo puede ser urgente", f'''
+<div class="dos"><div>{barras([("Must", 7), ("Should", 17), ("Could", 6), ("Won't", 2)], 420, 240)}</div>
+<div><p style="margin:0 0 8px"><b>Los 7 Must</b> (los que tienen que estar) son lo mínimo para que el sistema sirva:</p>
 <ul class="lista"><li>guardar la solicitud y confirmarle al cliente</li><li>pedir su permiso para usar sus datos</li><li>avisar al equipo, sin mostrar teléfono ni correo</li>
 <li>que cada persona entre con su propia cuenta</li><li>un solo responsable y la hora real en que habló con el cliente</li></ul></div></div>''',
- "Fuente: especificación de requerimientos, versión 0.2, sección 4."))
+ "Fuente: especificación de requerimientos, versión 0.2, sección 5.3 (priorización MoSCoW)."))
 
 S.append(slide("Requerimientos", "Cada historia de usuario trae su prueba, incluido el caso en que algo sale mal", '''
 <div class="hu"><div class="hu-t">Ejemplo: el recordatorio a los 15 minutos</div>
@@ -100,7 +100,7 @@ S.append(slide("Prototipo", "El prototipo ya hace lo básico, y lo que falta est
  "Fuente: revisión del prototipo en línea del 1 de diciembre de 2026."))
 
 S.append(slide("Siguiente fase", "Lo que sigue es que el prototipo alcance al documento", '''
-<ol class="pasos"><li>Corregir el prototipo empezando por lo de prioridad alta.</li>
+<ol class="pasos"><li>Corregir el prototipo empezando por los Must.</li>
 <li>Probarlo contra cada criterio de aceptación y cerrar la versión 1.0 del documento.</li>
 <li>Desde la 1.0, todo cambio pasa por el registro de cambios.</li>
 <li>Más adelante, llevar el sistema a un servidor propio para tener un costo fijo.</li></ol>
