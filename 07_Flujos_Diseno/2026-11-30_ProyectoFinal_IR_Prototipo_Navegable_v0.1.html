@@ -1,0 +1,254 @@
+<title>TEAMSLASH · prototipo navegable</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: prototipo de diseño que se recorre en una reunión
+   IDEA la hoja de ruta de una obra: la solicitud avanza por estaciones como un plano de avance
+   PICTURE la ruta de 9 estaciones arriba, con la solicitud CLI-0042 marcada donde va
+   COLOUR papel #F5F1E8, tinta #1B2430, cobre #B5652B de acento, ladrillo y salvia con significado
+   TYPE Archivo (títulos) + Source Sans 3 (texto)
+   LAYOUT laptop: ruta a lo ancho, pantalla activa a la izquierda y notas a la derecha; teléfono: ruta en dos filas y todo apilado */
+:root{color-scheme:light dark;--bg:light-dark(#F5F1E8,#161C24);--ink:light-dark(#1B2430,#EEE8DC);--ink2:light-dark(#3A4452,#C9C2B5);--mute:light-dark(#5F6672,#9AA1AC);--sand:light-dark(#E8DDC8,#232B36);--line:light-dark(#D6CBB5,#38414E);--card:light-dark(#FFFFFF,#1D2530);--cu:light-dark(#B5652B,#E3A35F);--brick:light-dark(#9C3D27,#E07A62);--sage:light-dark(#4E7A5A,#8CC09A);--blue:light-dark(#3F6585,#8FB3D3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(30px,4vw,44px)}
+h2{font-size:clamp(22px,2.6vw,28px);margin-bottom:6px}
+h3{font-size:17px;margin:18px 0 8px}
+p{margin:0 0 10px}
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:flex-end;justify-content:space-between}
+.tag{display:inline-block;border:1px solid var(--cu);color:var(--cu);border-radius:4px;padding:2px 10px;font-weight:600;font-size:14px}
+.sub{color:var(--ink2);max-width:62ch;margin-top:8px}
+.route{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:0;position:relative}
+.route li{position:relative}
+.route button{all:unset;cursor:pointer;display:block;width:100%;padding:34px 4px 6px;text-align:center;font-size:14px;color:var(--ink2);line-height:1.2;min-height:44px}
+.route button::before{content:"";position:absolute;top:10px;left:50%;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--bg);border:2px solid var(--line);z-index:1}
+.route li::after{content:"";position:absolute;top:18px;left:50%;width:100%;height:3px;background:var(--line)}
+.route li:last-child::after{display:none}
+.route li.done::after{background:var(--cu)}
+.route li.done button::before{background:var(--cu);border-color:var(--cu)}
+.route li.on button{color:var(--ink);font-weight:600}
+.route li.on button::before{border-color:var(--cu);border-width:5px;width:24px;height:24px;margin-left:-12px;top:7px}
+.route button:focus-visible{outline:2px solid var(--cu);outline-offset:2px;border-radius:4px}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:clamp(16px,2.4vw,28px);position:relative}
+.vid{position:absolute;top:10px;right:14px;font-size:13px;color:var(--mute);text-align:right}
+.lead{color:var(--ink2);margin-bottom:16px;max-width:60ch;padding-right:120px}
+label{display:block;font-weight:600;font-size:15px;margin:12px 0 4px}
+input,select,textarea{font:16px "Source Sans 3",system-ui,sans-serif;width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+textarea{min-height:84px}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+.check{display:flex;gap:10px;align-items:flex-start;margin:14px 0;font-weight:400}
+.check input{width:20px;height:20px;margin-top:2px;flex:none}
+.btn{font:600 15px "Source Sans 3",system-ui,sans-serif;min-height:44px;padding:10px 18px;border-radius:6px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink)}
+.btn.cu{background:var(--cu);border-color:var(--cu);color:#fff}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn:focus-visible{outline:2px solid var(--cu);outline-offset:2px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.msg{border-left:4px solid var(--sage);background:color-mix(in srgb,var(--sage) 10%,var(--card));padding:10px 14px;border-radius:4px;margin-top:14px}
+.msg.bad{border-color:var(--brick);background:color-mix(in srgb,var(--brick) 10%,var(--card))}
+.msg.cu{border-color:var(--cu);background:color-mix(in srgb,var(--cu) 10%,var(--card))}
+.slack{border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:12px}
+.slack .hd{background:var(--sand);padding:8px 14px;font-weight:600;font-size:15px}
+.post{padding:12px 14px;border-top:1px solid var(--line)}
+.post:first-of-type{border-top:0}
+.who{font-weight:600}
+.when{color:var(--mute);font-size:13px;margin-left:6px}
+.kv{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 14px;margin:8px 0;font-size:15px}
+.kv dt{color:var(--mute)}
+.kv dd{margin:0}
+.pill{display:inline-block;padding:1px 10px;border-radius:999px;font-size:14px;font-weight:600;border:1px solid currentColor}
+.p-nueva{color:var(--blue)}.p-contacto{color:var(--cu)}.p-cotizada{color:var(--ink2)}.p-ganada{color:var(--sage)}.p-perdida{color:var(--brick)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--sand);font-weight:600}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}
+.bar{height:10px;border-radius:3px;background:var(--cu)}
+.barbg{background:var(--sand);border-radius:3px;width:100%}
+.clock{font-family:Archivo,system-ui,sans-serif;font-size:clamp(48px,8vw,76px);font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1}
+.track{position:relative;height:14px;background:var(--sand);border-radius:7px;margin:22px 0 34px}
+.track .fill{position:absolute;inset:0 auto 0 0;background:var(--cu);border-radius:7px}
+.track .mk{position:absolute;top:-6px;width:2px;height:26px;background:var(--ink)}
+.track .mk span{position:absolute;top:28px;left:-40px;width:80px;text-align:center;font-size:13px;color:var(--ink2)}
+.ai{background:var(--sand);border-radius:6px;padding:10px 14px;font-family:ui-monospace,Consolas,monospace;font-size:13px;overflow-wrap:anywhere;white-space:pre-wrap}
+.hash{font-family:ui-monospace,Consolas,monospace;font-size:13px;overflow-wrap:anywhere}
+.ok{color:var(--sage);font-weight:600}.ko{color:var(--brick);font-weight:600}
+aside .panel{position:sticky;top:16px}
+.obs{list-style:none;padding:0;margin:10px 0 0;max-height:280px;overflow:auto}
+.obs li{border-top:1px solid var(--line);padding:8px 0;font-size:15px}
+.seg{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.seg label{margin:0;font-weight:400;display:flex;gap:6px;align-items:center;border:1px solid var(--line);border-radius:6px;padding:6px 10px;min-height:40px}
+.seg input{width:auto}
+.foot{color:var(--mute);font-size:14px}
+@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}aside .panel{position:static}}
+@media(max-width:640px){.route{grid-template-columns:repeat(5,minmax(0,1fr));row-gap:6px}.route li:nth-child(5)::after{display:none}.row2{grid-template-columns:minmax(0,1fr)}.lead{padding-right:0;margin-top:28px}}
+</style>
+
+<header class="band"><div class="wrap">
+  <div class="top">
+    <div>
+      <h1>TEAMSLASH · prototipo navegable</h1>
+      <p class="sub">El recorrido de una solicitud de obra desde que el cliente escribe hasta el reporte del lunes. Constructora (caso de estudio). Cada paso dice qué requerimiento muestra.</p>
+    </div>
+    <span class="tag">Prototipo de diseño · datos ficticios</span>
+  </div>
+  <ol class="route" id="route"></ol>
+</div></header>
+
+<main class="band" style="padding-top:0"><div class="wrap main">
+  <section class="panel" id="view" aria-live="polite"></section>
+  <aside><div class="panel">
+    <h2>Anotar observación</h2>
+    <p class="foot">Lo que diga la persona en esta pantalla. Queda guardado en este navegador.</p>
+    <label for="o-txt">Comentario</label>
+    <textarea id="o-txt" placeholder="Ej.: el aviso debería decir quién está de turno"></textarea>
+    <div class="seg" role="radiogroup" aria-label="Tipo">
+      <label><input type="radio" name="o-tipo" value="Funciona" checked>Funciona</label>
+      <label><input type="radio" name="o-tipo" value="Defecto">Defecto</label>
+      <label><input type="radio" name="o-tipo" value="Pedido de cambio">Pedido de cambio</label>
+    </div>
+    <div class="btns"><button class="btn" id="o-add">Guardar</button><button class="btn alt" id="o-copy">Copiar todo</button></div>
+    <p class="foot" id="o-state"></p>
+    <ul class="obs" id="o-list"></ul>
+    <div class="btns"><button class="btn alt" id="reset">Reiniciar recorrido</button></div>
+  </div></aside>
+</div></main>
+
+<footer class="band" style="padding-top:0"><div class="wrap foot">
+  Prototipo de diseño para la validación con interesados. No guarda datos en ningún servidor y no llama a ningún servicio de IA: todo se simula en esta página. Nombres, teléfonos y empresas son de ejemplo.
+</div></footer>
+
+<script>
+{
+const VISTAS=[
+ {id:'V-01',corto:'Formulario',rq:'RQ-01, RQ-18',hu:'HU-01, HU-07'},
+ {id:'V-02',corto:'Aviso al equipo',rq:'RQ-02, RQ-06',hu:'HU-02'},
+ {id:'V-03',corto:'Asignar',rq:'RQ-25, RQ-20',hu:'HU-09, HU-08'},
+ {id:'V-04',corto:'Atender',rq:'RQ-04, RQ-05, RQ-07, RQ-24',hu:'HU-03'},
+ {id:'V-05',corto:'Reloj 15 y 30',rq:'RQ-06',hu:'HU-04'},
+ {id:'V-06',corto:'Ficha',rq:'RQ-09, RQ-13',hu:'HU-05'},
+ {id:'V-07',corto:'Borrador',rq:'RQ-10, RQ-11, RQ-12, RQ-21',hu:'HU-06a, b, c'},
+ {id:'V-08',corto:'Registro',rq:'RQ-15, RQ-16, RQ-17',hu:'—'},
+ {id:'V-09',corto:'Reporte',rq:'RQ-08',hu:'—'}];
+const MOTIVOS=['Precio','Plazo de entrega','Eligió a otra empresa','No respondió al contacto','Proyecto cancelado o pospuesto','Servicio fuera del alcance','Otro'];
+const OBRAS=['Construcción residencial','Construcción comercial','Remodelación','Mantenimiento','Consultoría y presupuesto','Proyecto especial'];
+const ASESORES=[{n:'Ana Ejemplo',c:3},{n:'Luis Ejemplo',c:1},{n:'Pedro Ejemplo',c:5}];
+const ESTADOS=['Nueva','En contacto','Cotizada','Ganada','Perdida'];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pillCls=e=>'p-'+({'Nueva':'nueva','En contacto':'contacto','Cotizada':'cotizada','Ganada':'ganada','Perdida':'perdida'}[e]);
+const hhmm=m=>{const t=9*60+12+m;return String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0')};
+let S, vista=0;
+function nuevo(){return {creada:false,t:0,cli:{nombre:'María Ejemplo',empresa:'Inmobiliaria Ejemplo S. A.',tel:'0999999999',correo:'maria@ejemplo.com',obra:'Remodelación',desc:'Remodelación de oficina de 120 m², inicio en enero'},asignado:null,tomado:null,contacto:null,intentos:[],estado:'Nueva',motivo:null,avisoEq:false,avisoGer:false,feed:[],eventos:[],borr:null,aprobado:false,enviado:false,alterado:false}}
+function guardar(){try{localStorage.setItem('ts-proto',JSON.stringify(S))}catch(e){}}
+function cargar(){try{const x=JSON.parse(localStorage.getItem('ts-proto')||'null');if(x&&x.cli)return x}catch(e){}return nuevo()}
+async function sha(txt){if(!(window.crypto&&crypto.subtle))return 'sin-cifrado-disponible';const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(txt));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+async function evento(tipo,detalle){const prev=S.eventos.length?S.eventos[S.eventos.length-1].hash:'0'.repeat(64);const ev={n:S.eventos.length+1,hora:hhmm(S.t),tipo,detalle,prev};ev.hash=await sha(prev+'|'+ev.n+'|'+ev.hora+'|'+tipo+'|'+detalle);S.eventos.push(ev);guardar()}
+function post(quien,texto){S.feed.push({quien,hora:hhmm(S.t),texto})}
+function revisarReloj(){
+  if(!S.creada||S.contacto)return;
+  if(S.t>=15&&!S.avisoEq){S.avisoEq=true;post('Recordatorio','La solicitud CLI-0042 ('+S.cli.obra+') lleva 15 min sin contacto. Equipo comercial: ¿quién la atiende?');evento('Recordatorio 15 min','CLI-0042')}
+  if(S.t>=30&&!S.avisoGer){S.avisoGer=true;post('Aviso a la gerencia','CLI-0042 sigue sin contacto a los 30 min. Se avisa a la gerencia (una sola vez).');evento('Aviso gerencia 30 min','CLI-0042')}
+}
+const V=[];
+V[0]=()=>`<h2>El cliente cuenta su proyecto</h2><p class="lead">Lo que ve el prospecto en la página de la constructora. Sin la casilla de permiso no se puede enviar.</p>
+${S.creada?`<div class="msg"><b>Gracias, recibimos tu solicitud.</b> Un asesor te contactará en 15 minutos o menos. Tu código es CLI-0042.</div><dl class="kv"><dt>Hora de llegada</dt><dd class="num">${hhmm(0)}</dd><dt>Canal de origen</dt><dd>Formulario web</dd><dt>Permiso aceptado</dt><dd>Sí, aviso de privacidad v0.1</dd></dl><div class="btns"><button class="btn" data-go="1">Ver qué le llega al equipo</button></div>`:
+`<form id="f"><div class="row2"><div><label for="f-n">Nombre</label><input id="f-n" value="${esc(S.cli.nombre)}" required></div><div><label for="f-e">Empresa (opcional)</label><input id="f-e" value="${esc(S.cli.empresa)}"></div>
+<div><label for="f-t">Teléfono</label><input id="f-t" value="${esc(S.cli.tel)}" required></div><div><label for="f-c">Correo</label><input id="f-c" type="email" value="${esc(S.cli.correo)}" required></div></div>
+<label for="f-o">Tipo de obra</label><select id="f-o">${OBRAS.map(o=>`<option${o===S.cli.obra?' selected':''}>${o}</option>`).join('')}</select>
+<label for="f-d">Cuéntanos tu proyecto</label><textarea id="f-d">${esc(S.cli.desc)}</textarea>
+<label class="check"><input type="checkbox" id="f-ok"> Acepto el aviso de privacidad y que me contacten por esta solicitud.</label>
+<p class="foot" id="f-err"></p><button class="btn cu" type="submit">Enviar solicitud</button></form>`}`;
+V[1]=()=>{if(!S.creada)return falta();const card=`<div class="post"><span class="who">TEAMSLASH</span><span class="when">${hhmm(0)}</span>
+<p style="margin:6px 0"><b>Solicitud nueva CLI-0042</b> · ${esc(S.cli.obra)}</p>
+<dl class="kv"><dt>Empresa</dt><dd>${esc(S.cli.empresa||'—')}</dd><dt>Estado</dt><dd><span class="pill ${pillCls(S.estado)}">${S.estado}</span></dd><dt>Asignada a</dt><dd>${S.asignado?esc(S.asignado):'Sin asignar'}</dd><dt>Ficha</dt><dd><a href="#v6" data-go="5">Ver ficha de CLI-0042</a></dd></dl>
+<p class="foot">El teléfono y el correo no salen en el canal: se ven en la ficha, con permiso (SC-03).</p></div>`;
+return `<h2>Al equipo le llega un aviso, sin datos personales</h2><p class="lead">Llega en segundos al canal del equipo comercial, no al celular de una sola persona, porque al inicio todavía no hay responsable.</p>
+<div class="slack"><div class="hd">Canal del equipo comercial</div>${card}${S.feed.map(m=>`<div class="post"><span class="who">${esc(m.quien)}</span><span class="when">${m.hora}</span><p style="margin:6px 0 0">${esc(m.texto)}</p></div>`).join('')}</div>
+<div class="btns"><button class="btn" data-go="2">El jefe la asigna</button></div>`};
+V[2]=()=>{if(!S.creada)return falta();const max=Math.max(...ASESORES.map(a=>a.c+(S.asignado===a.n?1:0)));
+return `<h2>El jefe reparte según la carga de cada asesor</h2><p class="lead">Pedido de E7 (SC-01): asigna y reasigna la gerencia; el asesor no puede pasarse solicitudes. La carga incluye esta solicitud si ya está asignada.</p>
+<div class="scroll"><table><thead><tr><th>Asesor</th><th>Solicitudes abiertas</th><th class="num">Total</th><th></th></tr></thead><tbody>
+${ASESORES.map((a,i)=>{const c=a.c+(S.asignado===a.n?1:0);return `<tr><td>${a.n}</td><td style="width:40%"><div class="barbg"><div class="bar" style="width:${c/max*100}%"></div></div></td><td class="num">${c}</td><td><button class="btn ${S.asignado===a.n?'cu':'alt'}" data-asig="${i}">${S.asignado===a.n?'Asignada':(S.asignado?'Reasignar aquí':'Asignar')}</button></td></tr>`}).join('')}
+</tbody></table></div>
+<p class="foot" style="margin-top:10px">Si se desactiva la cuenta de un asesor, sus solicitudes abiertas pasan a una lista para reasignar (criterio de HU-09).</p>
+<div class="btns"><button class="btn" data-go="3" ${S.asignado?'':'disabled'}>Ir a atender</button></div>`};
+V[3]=()=>{if(!S.creada)return falta();
+return `<h2>Tomar no es lo mismo que hablar con el cliente</h2><p class="lead">«Atendido» cuenta solo cuando el asesor logra hablar con el cliente (lo definió E7). La hora de ese momento es la que mide la meta de 15 minutos.</p>
+<dl class="kv"><dt>Responsable</dt><dd>${S.tomado?esc(S.tomado):'Nadie la tomó todavía'}</dd><dt>Estado</dt><dd><span class="pill ${pillCls(S.estado)}">${S.estado}</span>${S.motivo?' · motivo: '+esc(S.motivo):''}</dd><dt>Primer contacto</dt><dd class="num">${S.contacto?S.contacto.hora+' por '+esc(S.contacto.canal)+' (a los '+S.contacto.min+' min)':'Sin contacto'}</dd><dt>Intentos sin respuesta</dt><dd>${S.intentos.length?S.intentos.map(esc).join(', '):'Ninguno'}</dd></dl>
+<div class="btns"><button class="btn" id="tomar" ${S.tomado?'disabled':''}>Tomar la solicitud</button></div>
+<h3>Registrar el contacto</h3><div class="row2"><div><label for="canal">Canal</label><select id="canal"><option>Llamada</option><option>Mensajería instantánea</option><option>Correo</option></select></div><div></div></div>
+<div class="btns"><button class="btn alt" id="intento" ${!S.tomado||S.contacto?'disabled':''}>No contestó (no cuenta)</button><button class="btn cu" id="hable" ${!S.tomado||S.contacto?'disabled':''}>Logré hablar con el cliente</button></div>
+<h3>Cambiar el estado</h3><div class="row2"><div><label for="est">Estado</label><select id="est">${ESTADOS.map(e=>`<option${e===S.estado?' selected':''}>${e}</option>`).join('')}</select></div><div><label for="mot">Motivo (solo si es Perdida)</label><select id="mot"><option value="">Elegir motivo</option>${MOTIVOS.map(m=>`<option>${m}</option>`).join('')}</select></div></div>
+<p class="foot" id="est-err"></p><div class="btns"><button class="btn" id="est-ok" ${S.tomado?'':'disabled'}>Guardar estado</button></div>`};
+V[4]=()=>{if(!S.creada)return falta();const p=Math.min(S.t,40)/40*100;const estado=S.contacto?`<div class="msg">Contacto a los ${S.contacto.min} min: ${S.contacto.min<15?'dentro de la meta':'fuera de la meta de 15 min'}. Ya no salen más avisos.</div>`:(S.avisoGer?'<div class="msg bad">Salieron los dos avisos: al equipo a los 15 min y a la gerencia a los 30.</div>':(S.avisoEq?'<div class="msg cu">Salió el recordatorio al equipo. Si nadie habla con el cliente, a los 30 min se avisa a la gerencia.</div>':'<div class="msg">Todavía no corresponde ningún aviso.</div>'));
+return `<h2>Si nadie atiende, el sistema recuerda: primero al equipo, luego a la gerencia</h2><p class="lead">El reloj está acelerado para la demostración. Cada aviso sale una sola vez (SC-02).</p>
+<div class="clock">${S.t} min</div><p class="foot">desde que llegó la solicitud (${hhmm(0)})</p>
+<div class="track"><div class="fill" style="width:${p}%"></div><div class="mk" style="left:37.5%"><span>15 min · equipo</span></div><div class="mk" style="left:75%"><span>30 min · gerencia</span></div></div>
+${estado}<div class="btns"><button class="btn" data-mas="5">Adelantar 5 min</button><button class="btn alt" data-mas="15">Adelantar 15 min</button><button class="btn alt" data-go="1">Ver el canal</button></div>`};
+V[5]=()=>{if(!S.creada)return falta();
+return `<h2>Ficha del cliente: todo en un solo lugar</h2><p class="lead">Si el asesor no está, otra persona retoma la atención sin preguntar todo de nuevo. Aquí sí se ven los datos de contacto, con permiso.</p>
+<label for="buscar">Buscar por código, nombre o tipo de obra</label><input id="buscar" placeholder="CLI-0042, María, Remodelación">
+<p class="foot" id="b-res"></p>
+<dl class="kv"><dt>Código</dt><dd>CLI-0042</dd><dt>Cliente</dt><dd>${esc(S.cli.nombre)} · ${esc(S.cli.empresa||'—')}</dd><dt>Teléfono</dt><dd class="num">${esc(S.cli.tel)}</dd><dt>Correo</dt><dd>${esc(S.cli.correo)}</dd><dt>Atiende</dt><dd>${esc(S.tomado||S.asignado||'Sin asignar')}</dd><dt>Estado</dt><dd><span class="pill ${pillCls(S.estado)}">${S.estado}</span></dd><dt>Interés</dt><dd>${esc(S.cli.obra)}; paquete de acabados medio</dd><dt>Dudas u objeciones</dt><dd>Plazo: necesita terminar antes de marzo</dd><dt>Próximo seguimiento</dt><dd>Enviar borrador de cotización el viernes</dd></dl>
+<h3>Historial</h3><div class="scroll"><table><thead><tr><th>Fecha</th><th>Qué pasó</th></tr></thead><tbody><tr><td class="num">12-mar-2026</td><td>Cotización de mantenimiento enviada (COT-0107)</td></tr><tr><td class="num">Hoy ${hhmm(0)}</td><td>Solicitud nueva: ${esc(S.cli.desc)}</td></tr>${S.contacto?`<tr><td class="num">Hoy ${S.contacto.hora}</td><td>Primer contacto por ${esc(S.contacto.canal)}</td></tr>`:''}</tbody></table></div>
+<div class="btns"><button class="btn" data-go="6">Preparar el borrador de cotización</button></div>`};
+V[6]=()=>{if(!S.creada)return falta();const envio=`código: CLI-0042\ntipo de obra: ${S.cli.obra}\nplantilla: PLT-${S.cli.obra.slice(0,3).toUpperCase()}-v2\npedido: ${S.cli.desc.replace(/\d{7,}/g,'[número quitado]')}\ncotizaciones anteriores: COT-0107`;
+return `<h2>El asistente arma un borrador; una persona lo aprueba</h2><p class="lead">Simulación: no se llama a ningún servicio de IA. El borrador no pone precios y dice qué documentos usó. A la IA solo le llegan códigos, nunca el nombre ni el teléfono.</p>
+<h3>Lo que se enviaría al servicio de IA</h3><div class="ai">${esc(envio)}</div>
+<div class="btns"><button class="btn" id="gen" ${S.borr?'disabled':''}>Generar borrador</button></div>
+${S.borr?`<h3>Borrador</h3><div class="panel" style="padding:14px"><p><b>Propuesta para CLI-0042 · ${esc(S.cli.obra)}</b></p><p>1. Alcance: remodelación de oficina de unos 120 m² según lo descrito.<br>2. Rubros: demolición menor, mampostería, instalaciones eléctricas, acabados de nivel medio.<br>3. Plazo propuesto: a confirmar por el responsable, con inicio en enero.<br>4. Precios: <b>los completa el responsable</b>. El asistente no pone valores.</p><p class="foot">Documentos usados: plantilla PLT-${esc(S.cli.obra.slice(0,3).toUpperCase())}-v2, ficha CLI-0042, cotización COT-0107.</p></div>
+<div class="btns"><button class="btn cu" id="apr" ${S.aprobado?'disabled':''}>${S.aprobado?'Aprobado por '+esc(S.tomado||'el responsable'):'Aprobar borrador'}</button><button class="btn" id="env" ${S.aprobado&&!S.enviado?'':'disabled'}>${S.enviado?'Enviado al cliente':'Enviar al cliente'}</button></div>
+${S.aprobado?'':'<p class="foot">«Enviar» se habilita solo después de que una persona aprueba.</p>'}`:''}`};
+V[7]=()=>`<h2>Cada paso queda sellado: si alguien cambia algo, se nota</h2><p class="lead">Cada evento guarda su huella y la del anterior, como eslabones de una cadena. El registro solo tiene códigos, sin datos personales.</p>
+${S.eventos.length?`<div class="scroll"><table><thead><tr><th class="num">N.º</th><th>Hora</th><th>Evento</th><th>Detalle</th><th>Huella</th></tr></thead><tbody>${S.eventos.map(e=>`<tr><td class="num">${e.n}</td><td class="num">${e.hora}</td><td>${esc(e.tipo)}</td><td>${esc(e.detalle)}</td><td class="hash">${e.hash.slice(0,16)}…</td></tr>`).join('')}</tbody></table></div>
+<div class="btns"><button class="btn" id="ver">Verificar la cadena</button><button class="btn alt" id="alt" ${S.eventos.length<2?'disabled':''}>Alterar el evento 2</button></div><p id="ver-res"></p>`:falta()}`;
+V[8]=()=>{const sem=[{d:'Lun',m:6},{d:'Mar',m:22},{d:'Mié',m:9},{d:'Jue',m:12},{d:'Vie',m:41},{d:'Vie',m:8},{d:'Sáb',m:14}];if(S.contacto)sem.push({d:'Hoy',m:S.contacto.min});const ord=sem.map(x=>x.m).sort((a,b)=>a-b);const med=ord.length%2?ord[(ord.length-1)/2]:(ord[ord.length/2-1]+ord[ord.length/2])/2;const den=sem.filter(x=>x.m<15).length;const mx=Math.max(...sem.map(x=>x.m),30);
+return `<h2>Cada lunes, la gerencia ve cuánto tardamos en responder</h2><p class="lead">Semana de ejemplo: ${sem.length} solicitudes. La mediana es el valor del medio cuando se ordenan los tiempos.</p>
+<div class="row2" style="align-items:end"><div><div class="clock">${String(med).replace('.',',')} min</div><p class="foot">mediana del primer contacto (meta: menos de 15)</p></div><div><div class="clock" style="color:var(--cu)">${den} de ${sem.length}</div><p class="foot">atendidas en menos de 15 min</p></div></div>
+<h3>Minutos hasta el primer contacto</h3><div class="scroll"><table><tbody>${sem.map(x=>`<tr><td class="num" style="width:56px">${x.d}</td><td><div class="barbg"><div class="bar" style="width:${x.m/mx*100}%;background:${x.m<15?'var(--sage)':'var(--brick)'}"></div></div></td><td class="num" style="width:70px">${x.m} min</td></tr>`).join('')}</tbody></table></div>
+<p class="foot" style="margin-top:8px">Verde: menos de 15 min. Rojo: 15 min o más. Motivos de pérdida de la semana: Precio 1, Plazo de entrega 1.</p>`};
+function falta(){return `<p class="msg cu">Primero envía la solicitud en el paso 1.</p><div class="btns"><button class="btn" data-go="0">Ir al formulario</button></div>`}
+function pintar(){
+  const r=document.getElementById('route');
+  r.innerHTML=VISTAS.map((v,i)=>`<li class="${i<vista?'done':''} ${i===vista?'on':''}"><button data-go="${i}" aria-current="${i===vista?'step':'false'}">${i+1}. ${v.corto}</button></li>`).join('');
+  const v=VISTAS[vista];const el=document.getElementById('view');
+  el.innerHTML=`<div class="vid">${v.id}<br>${v.rq}<br>${v.hu}</div>`+V[vista]();
+  enganchar();pintarObs();
+}
+function ir(i){vista=i;try{history.replaceState(null,'','#v'+(i+1))}catch(e){}pintar();document.getElementById('view').scrollIntoView({block:'nearest'})}
+function enganchar(){
+  const $=id=>document.getElementById(id);
+  document.querySelectorAll('[data-go]').forEach(b=>b.onclick=e=>{e.preventDefault();ir(+b.dataset.go)});
+  document.querySelectorAll('[data-mas]').forEach(b=>b.onclick=()=>{S.t+=+b.dataset.mas;revisarReloj();guardar();pintar()});
+  document.querySelectorAll('[data-asig]').forEach(b=>b.onclick=async()=>{const a=ASESORES[+b.dataset.asig].n;if(S.asignado===a)return;const antes=S.asignado;S.asignado=a;await evento(antes?'Reasignación':'Asignación','CLI-0042 → '+a.split(' ')[0]);pintar()});
+  if($('f'))$('f').onsubmit=async e=>{e.preventDefault();if(!$('f-ok').checked){$('f-err').textContent='Falta aceptar el aviso de privacidad. Sin ese permiso la solicitud no se envía.';$('f-err').className='ko';return}
+    S.cli={nombre:$('f-n').value.trim()||'María Ejemplo',empresa:$('f-e').value.trim(),tel:$('f-t').value.trim(),correo:$('f-c').value.trim(),obra:$('f-o').value,desc:$('f-d').value.trim()||'Sin descripción'};S.creada=true;await evento('Solicitud nueva','CLI-0042 · '+S.cli.obra+' · permiso v0.1');pintar()};
+  if($('tomar'))$('tomar').onclick=async()=>{S.tomado=S.asignado||'Ana Ejemplo';await evento('Toma','CLI-0042 → '+S.tomado.split(' ')[0]);pintar()};
+  if($('intento'))$('intento').onclick=async()=>{S.intentos.push(hhmm(S.t)+' '+$('canal').value);await evento('Intento sin respuesta','CLI-0042');pintar()};
+  if($('hable'))$('hable').onclick=async()=>{S.contacto={hora:hhmm(S.t),canal:$('canal').value,min:S.t};S.estado='En contacto';await evento('Primer contacto','CLI-0042 · '+S.contacto.canal);pintar()};
+  if($('est-ok'))$('est-ok').onclick=async()=>{const e=$('est').value,m=$('mot').value;if(e==='Perdida'&&!m){$('est-err').textContent='Para marcarla como Perdida hay que elegir un motivo de la lista.';$('est-err').className='ko';return}S.estado=e;S.motivo=e==='Perdida'?m:null;await evento('Cambio de estado','CLI-0042 → '+e+(S.motivo?' ('+S.motivo+')':''));pintar()};
+  if($('gen'))$('gen').onclick=async()=>{S.borr=true;await evento('Borrador generado','CLI-0042 · PLT · COT-0107');pintar()};
+  if($('apr'))$('apr').onclick=async()=>{S.aprobado=true;await evento('Borrador aprobado','CLI-0042');pintar()};
+  if($('env'))$('env').onclick=async()=>{S.enviado=true;S.estado='Cotizada';await evento('Cotización enviada','CLI-0042');pintar()};
+  if($('alt'))$('alt').onclick=()=>{S.eventos[1].detalle+=' (cambiado a mano)';S.alterado=true;guardar();pintar();$('ver-res').innerHTML='<span class="ko">Se cambió el texto del evento 2 sin recalcular su huella.</span> Verifica la cadena.'};
+  if($('ver'))$('ver').onclick=async()=>{let prev='0'.repeat(64),malo=null;for(const e of S.eventos){const h=await sha(prev+'|'+e.n+'|'+e.hora+'|'+e.tipo+'|'+e.detalle);if(h!==e.hash||e.prev!==prev){malo=e.n;break}prev=e.hash}
+    $('ver-res').innerHTML=malo?`<span class="ko">Cadena rota en el evento ${malo}.</span> Alguien cambió ese registro después de guardarlo.`:`<span class="ok">Cadena íntegra:</span> los ${S.eventos.length} eventos coinciden con sus huellas.`};
+  if($('buscar'))$('buscar').oninput=e=>{const q=e.target.value.trim().toLowerCase();const hay=q&&['cli-0042',S.cli.nombre.toLowerCase(),S.cli.obra.toLowerCase()].some(x=>x.includes(q));$('b-res').textContent=q?(hay?'1 resultado: CLI-0042 (abierta abajo).':'Sin resultados en los datos de ejemplo.'):''};
+}
+let OBS=[];try{OBS=JSON.parse(localStorage.getItem('ts-obs')||'[]')}catch(e){OBS=[]}
+function pintarObs(){document.getElementById('o-list').innerHTML=OBS.map((o,i)=>`<li><b>${esc(o.v)} · ${esc(o.tipo)}</b><br>${esc(o.txt)}</li>`).join('')||'<li class="foot">Sin observaciones todavía.</li>'}
+document.getElementById('o-add').onclick=()=>{const t=document.getElementById('o-txt');if(!t.value.trim())return;const tipo=document.querySelector('[name=o-tipo]:checked').value;OBS.push({v:VISTAS[vista].id+' '+VISTAS[vista].corto,tipo,txt:t.value.trim()});try{localStorage.setItem('ts-obs',JSON.stringify(OBS))}catch(e){}t.value='';document.getElementById('o-state').textContent='Guardada.';pintarObs()};
+document.getElementById('o-copy').onclick=async()=>{const txt=OBS.map((o,i)=>`${i+1}. [${o.v}] ${o.tipo}: ${o.txt}`).join('\n')||'Sin observaciones';const st=document.getElementById('o-state');try{await navigator.clipboard.writeText(txt);st.textContent='Copiadas al portapapeles.'}catch(e){st.textContent='No se pudo copiar; selecciona la lista de abajo y cópiala a mano.'}};
+document.getElementById('reset').onclick=()=>{S=nuevo();guardar();ir(0)};
+S=cargar();
+const h=(location.hash.match(/^#v([1-9])$/)||[])[1];vista=h?+h-1:0;
+window.addEventListener('hashchange',()=>{const m=(location.hash.match(/^#v([1-9])$/)||[])[1];if(m&&+m-1!==vista){vista=+m-1;pintar()}});
+pintar();
+}
+</script>
