@@ -10,7 +10,16 @@
 4. Para el Cap. IV propongo cambiar la Tabla 10, la Tabla 11, la columna de estado de la Tabla 12, dos filas de la Tabla 17 y la nota de la Figura 7 (sección 3).
 5. Hay 5 decisiones para ti o la tutora (sección 5). La más urgente es el plan de Railway: la prueba gratuita se acaba el 9-dic, más o menos.
 
-Todo usa datos ficticios. Las horas de Diego del 6 y 7-dic no están registradas todavía [FALTA-DATO: horas de Diego del 6 y 7-dic para el registro de contribuciones].
+Todo usa datos ficticios.
+
+**Horas de Diego (estimadas): unas 5 horas en total.** No hay un registro de tiempo. La estimación sale de la hora de los commits en los tres repositorios del prototipo y en este:
+
+| Día | Desde · hasta | Horas | Qué se hizo |
+|---|---|---|---|
+| 6-dic | ≈ 18:40 · 22:00 | ≈ 3,5 h | Plan de las 6 fases y revisión de la página (desde ≈ 1 h antes del primer commit, a las 19:40). Fases 1 a 4: los commits van de las 19:40 a las 21:41. Después, la configuración de Slack y Railway y las pruebas con dos cuentas; el bot de la Bóveda funcionó hasta las 21:54 |
+| 7-dic | ≈ 12:10 · 13:15 | ≈ 1,25 h | Cierre de la fase 4 y fase 5 (commits de 12:21 a 13:11), pruebas de Diego en Slack (borradores y aprobaciones) y este reporte (13:06) |
+
+*Nota.* La hora de inicio de cada día es la estimada, no la del primer commit: antes de ese commit hubo planificación y revisión. [VERIFICAR-DIEGO: confirmar o corregir las horas antes de pasarlas al registro de contribuciones]
 
 ## 1. Qué se construyó (fases del plan «Prototipo» del 6-dic)
 
