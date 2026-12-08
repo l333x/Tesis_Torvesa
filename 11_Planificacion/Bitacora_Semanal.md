@@ -582,3 +582,16 @@ tags: [bitacora, informes, planificacion]
   - pasar las correcciones de la auditoría a los capítulos (v0.x nuevas);
   - alinear los caps. I, IV y V con el cap. III v0.7 cuando la tutora responda;
   - actualizar el anexo 5 al modelo v0.3.
+
+## 2026-12-08 (martes) · Paquete para la reunión virtual con la tutora
+- **Contexto:** la tutora no pudo reunirse en persona. Victor intenta hoy una reunión por Teams o Zoom. Ya pasó el corte del viernes 4-dic del replan sin respuesta: la validación completa de 2 semanas ya no cabe. Queda el **escenario B** (visto bueno y autorización de Torvesa hasta el **viernes 11-dic** → validación corta del 14 al 18-dic) o el **C** (solo casos de prueba, declarado como limitación).
+- **Lo que pasó del 28-nov al 7-dic** (ya en git): proyecto final de IR (SRS v0.2 con 32 requisitos, entregado el 1-dic) y prototipo de Diego del 6 y 7-dic: 27 de 32 requisitos funcionan en la prueba de concepto, con datos ficticios (`00_Inbox/2026-12-07_reporte_Diego_prototipo.md`).
+- **Capítulo IV v0.8** (`06_Capitulos/2026-12-08_Cap4_Desarrollo_Tecnico_v0.8.md`): aplica la sección 3 del reporte de Diego (Tabla 10 nueva, párrafo previo, componentes, Tablas 11, 12 y 17, nota de la Figura 7). Los cambios del 23-nov quedan aceptados y los del 8-dic van entre `{+ +}`. Aún no lleva las correcciones de la auditoría de citas ni la alineación con el Cap. III v0.7.
+- **Presentación v0.5** para compartir pantalla: `08_Reuniones_Tutora/2026-12-08_Revision2_Presentacion_v0.5.pdf` (fuente HTML en `08_Reuniones_Tutora/fuentes_presentacion/`).
+- **Mensaje a la tutora** (WhatsApp y correo, borrador): `00_Inbox/2026-12-08_Mensaje_Tutora_Reunion_Virtual_BORRADOR.md`. Reemplaza al del 27-nov.
+- **El borrador 4 v0.3 sigue siendo el documento base** para la tutora. El borrador 5 sale el 18-dic, como en el replan.
+
+### Pendiente
+- **Victor:** enviar el WhatsApp hoy; si no hay respuesta el miércoles 9, el correo largo con la presentación v0.5; confirmar si se enviaron el correo del 23-nov y el seguimiento del 27-nov; decidir la Tabla 17 (nivel del riesgo del servidor) y si la limitación de la PC encendida va en el Cap. V.
+- **Diego:** confirmar si Torvesa recibió el pedido de datos y la autorización; decidir con Victor el plan de Railway antes de que se apague; confirmar las horas del 6 y 7-dic.
+- **Claude:** acta de la reunión en cuanto se haga; Cap. III final según la DEC-21; correcciones de la auditoría de citas; borrador 5 para el 18-dic.

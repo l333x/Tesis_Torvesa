@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Tesis Torvesa · Avance al 8 de diciembre de 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B2430;--ink2:#3A4452;--mute:#6B7280;--paper:#F5F1E8;--sand:#E8DDC8;--line:#D6CBB5;--copper:#B5652B;--brick:#9C3D27;--sage:#4E7A5A;--sky:#3F6585;--white:#FFFDF8;--gold:#E3A35F}
+@page{size:960px 540px;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--paper)}
+body{font-family:"Source Sans 3",sans-serif;color:var(--ink);font-size:15px;line-height:1.35;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.slide{width:960px;height:540px;position:relative;overflow:hidden;background:var(--paper);break-after:page;padding:30px 48px 0}
+h1,h2,h3{font-family:"Archivo",sans-serif;letter-spacing:-.01em}
+h2{font-size:25px;font-weight:700;line-height:1.15;max-width:860px;margin-bottom:4px}
+.sub{font-size:13.5px;color:var(--ink2);margin-bottom:10px}
+.trk{display:flex;gap:14px;font-family:Archivo;font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#B9AE99;margin-bottom:10px}
+.trk span.on{color:var(--copper)}
+.trk span.on::before{content:"";display:inline-block;width:7px;height:7px;background:var(--copper);margin-right:5px;vertical-align:1px}
+.foot{position:absolute;left:48px;right:48px;bottom:14px;display:flex;justify-content:space-between;font-size:10px;color:var(--mute);border-top:1px solid var(--line);padding-top:5px}
+.src{position:absolute;left:48px;right:48px;bottom:36px;font-size:10px;color:var(--mute)}
+b{font-weight:700}
+.c{color:var(--copper)} .g{color:var(--sage)} .r{color:var(--brick)} .s{color:var(--sky)}
+.grid{display:grid;gap:14px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:5px;padding:12px 14px}
+.lbl{font-family:Archivo;font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+table{border-collapse:collapse;width:100%}
+th{font-family:"Archivo";font-size:11.5px;font-weight:700;text-align:left;padding:6px 9px;border-bottom:2px solid var(--ink)}
+td{padding:6px 9px;border-bottom:1px solid var(--line);vertical-align:top;font-size:13px}
+tr:last-child td{border-bottom:none}
+.big{font-family:"Archivo";font-weight:800;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.num{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;font-family:Archivo;font-weight:700;font-size:13px;flex:none}
+.leg{display:flex;gap:7px;align-items:flex-start;font-size:12.5px;line-height:1.25}
+.sw{width:12px;height:12px;border-radius:2px;flex:none;margin-top:2px}
+.strip{background:var(--ink);color:#F3EDE2;border-radius:5px;padding:11px 18px;font-size:14px}
+.strip b{color:var(--gold)}
+/* portada */
+.cover{padding:0;background:var(--ink)}
+.cover img{position:absolute;right:0;top:0;width:620px;height:540px;object-fit:cover;object-position:58% 50%}
+.cover .shade{position:absolute;inset:0;background:linear-gradient(90deg,var(--ink) 0,var(--ink) 340px,rgba(27,36,48,.85) 430px,rgba(27,36,48,.05) 640px)}
+.cover .txt{position:absolute;left:56px;top:64px;width:480px;color:#F3EDE2}
+.cover .tag{display:inline-block;font-family:Archivo;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);background:var(--gold);padding:5px 10px;border-radius:2px}
+.cover h1{font-size:48px;line-height:1.03;font-weight:800;margin:22px 0 14px}
+.cover h1 span{color:var(--gold)}
+.cover .s2{font-size:16.5px;color:#D9D1C3;max-width:410px}
+.cover .meta{position:absolute;left:56px;bottom:44px;color:#CFC6B6;font-size:13px;line-height:1.55}
+.cover .meta b{color:#fff;font-size:15px}
+.cover .rule{width:56px;height:4px;background:var(--gold);margin-bottom:14px}
+</style>
+</head>
+<body>
+
+<!-- 1 PORTADA -->
+<section class="slide cover">
+  <img src="img/portada.jpg" alt="">
+  <div class="shade"></div>
+  <div class="txt">
+    <span class="tag">Reunión virtual con la tutora · Avance</span>
+    <h1>El prototipo ya <span>funciona</span>; falta decidir cómo medir</h1>
+    <p class="s2">Diseño de un sistema de automatización para la gestión comercial en la Constructora Torvesa</p>
+  </div>
+  <div class="meta">
+    <div class="rule"></div>
+    <b>Victor Segura Heredia · Diego Bermeo Torres</b><br>
+    Tutora: Ing. Tania Chicaiza<br>
+    Negocios Digitales · Universidad Politécnica Salesiana<br>
+    Quito, 8 de diciembre de 2026
+  </div>
+</section>
+
+<!-- 2 RESUMEN EJECUTIVO -->
+<section class="slide">
+  <div class="trk"><span class="on">Resumen</span><span>Avance</span><span>Método</span><span>Plan</span><span>Decisiones</span></div>
+  <h2>Desde el borrador 4 el prototipo pasó a funcionar en línea; con su visto bueno hasta el viernes 11 todavía validamos en Torvesa</h2>
+  <p class="sub">La respuesta primero. El resto de la presentación respalda estas tres ideas.</p>
+  <div class="grid" style="grid-template-columns:repeat(3,1fr);margin-top:12px">
+    <div class="card" style="border-top:4px solid var(--sage);padding:14px 16px">
+      <div class="lbl g">El avance</div>
+      <div class="big g" style="font-size:40px;margin:10px 0 6px">27 de 32</div>
+      <div style="font-size:13.5px">requisitos funcionan en el prototipo con datos ficticios (6 y 7 de diciembre). 19 de ellos se vieron funcionar en el Slack real del equipo.</div>
+    </div>
+    <div class="card" style="border-top:4px solid var(--copper);padding:14px 16px">
+      <div class="lbl c">El método</div>
+      <div class="big c" style="font-size:40px;margin:10px 0 6px">6 de 6</div>
+      <div style="font-size:13.5px">metas se pueden medir sin encuestas ni entrevistas: con documentos de Torvesa, los registros del sistema y casos de prueba. Lo dejamos escrito como propuesta en el capítulo III.</div>
+    </div>
+    <div class="card" style="border-top:4px solid var(--brick);padding:14px 16px">
+      <div class="lbl r">El plazo</div>
+      <div class="big r" style="font-size:40px;margin:10px 0 6px">vie 11-dic</div>
+      <div style="font-size:13.5px">es el último día para decidir. Así cabe una semana de validación en Torvesa (14 al 18-dic). Después de esa fecha validamos solo con casos de prueba.</div>
+    </div>
+  </div>
+  <div class="strip" style="margin-top:16px"><b>Lo que le pedimos hoy:</b> su decisión sobre medir sin datos de personas, una fecha para revisar el borrador y una reunión corta en línea cada semana hasta la entrega del 4 de enero.</div>
+  <div class="foot"><span>Tesis Torvesa · Reunión con la tutora · 8-dic-2026</span><span>2</span></div>
+</section>
+
+<!-- 3 QUÉ CAMBIÓ -->
+<section class="slide">
+  <div class="trk"><span>Resumen</span><span class="on">Avance</span><span>Método</span><span>Plan</span><span>Decisiones</span></div>
+  <h2>Desde el borrador 4 del 23 de noviembre avanzamos en cuatro frentes que no dependían de nadie</h2>
+  <p class="sub">El borrador 4 (84 páginas) sigue siendo la base. Estos cambios entran en el borrador 5, que le enviamos el viernes 18 de diciembre.</p>
+  <div class="grid" style="grid-template-columns:1fr 1fr;margin-top:10px">
+    <div class="card" style="display:flex;gap:12px"><span class="num">1</span><div><b style="font-family:Archivo">Prototipo funcionando en línea</b><div style="font-size:13px;margin-top:3px">Formulario web, aviso al equipo en Slack, cuentas con rol, bóveda de clientes y asistente que prepara borradores de cotización que solo la gerencia aprueba. Todo con datos ficticios.</div></div></div>
+    <div class="card" style="display:flex;gap:12px"><span class="num">2</span><div><b style="font-family:Archivo">Capítulo III como propuesta</b><div style="font-size:13px;margin-top:3px">Enfoque cuantitativo, la solicitud de cotización como unidad de análisis y una tabla por meta. Lo que depende de usted va marcado en amarillo para cambiarlo si dice que no.</div></div></div>
+    <div class="card" style="display:flex;gap:12px"><span class="num">3</span><div><b style="font-family:Archivo">Capítulo IV con el estado real</b><div style="font-size:13px;margin-top:3px">La tabla de funciones dice qué funciona y qué no al 7 de diciembre, y suma el riesgo del servidor de prueba. Los requisitos pasaron de 24 a 32 en la especificación del 1 de diciembre.</div></div></div>
+    <div class="card" style="display:flex;gap:12px"><span class="num">4</span><div><b style="font-family:Archivo">Revisión de todas las citas</b><div style="font-size:13px;margin-top:3px">Cruzamos cada obra citada con su ficha. Encontramos citas que hay que corregir o quitar y 6 afirmaciones que no coinciden con su fuente. Lo corregimos antes del borrador 5.</div></div></div>
+  </div>
+  <div class="src">Fuente: elaboración propia. Especificación de requisitos v0.2 (1-dic-2026) y reporte técnico del prototipo (7-dic-2026).</div>
+  <div class="foot"><span>Tesis Torvesa · Reunión con la tutora · 8-dic-2026</span><span>3</span></div>
+</section>
+
+<!-- 4 PROTOTIPO: CIFRAS -->
+<section class="slide">
+  <div class="trk"><span>Resumen</span><span class="on">Avance</span><span>Método</span><span>Plan</span><span>Decisiones</span></div>
+  <h2>27 de los 32 requisitos ya funcionan en el prototipo, y 19 de ellos los vimos funcionar en el Slack real</h2>
+  <p class="sub">Estado de cada requisito de la especificación al 7 de diciembre de 2026, con datos ficticios.</p>
+  <div style="margin-top:14px"><svg width="864" height="34" viewBox="0 0 864 34"><rect x="0.0" y="0" width="511.0" height="34" fill="#4E7A5A" rx="2"/><text x="255.5" y="23.0" text-anchor="middle" font-family="Archivo" font-weight="700" font-size="16" fill="#fff">19</text><rect x="513.0" y="0" width="160.0" height="34" fill="#3F6585" rx="2"/><text x="593.0" y="23.0" text-anchor="middle" font-family="Archivo" font-weight="700" font-size="16" fill="#fff">6</text><rect x="675.0" y="0" width="25.0" height="34" fill="#B5652B" rx="2"/><rect x="702.0" y="0" width="25.0" height="34" fill="#E3A35F" rx="2"/><rect x="729.0" y="0" width="79.0" height="34" fill="#9C3D27" rx="2"/><text x="768.5" y="23.0" text-anchor="middle" font-family="Archivo" font-weight="700" font-size="16" fill="#fff">3</text><rect x="810.0" y="0" width="52.0" height="34" fill="#9A9384" rx="2"/><text x="836.0" y="23.0" text-anchor="middle" font-family="Archivo" font-weight="700" font-size="16" fill="#fff">2</text></svg></div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:9px 20px;margin-top:12px">
+    <div class="leg"><span class="sw" style="background:var(--sage)"></span><span><b>19 vistos en Slack real</b>, con dos cuentas de prueba (gerencia y asesor)</span></div>
+    <div class="leg"><span class="sw" style="background:var(--sky)"></span><span><b>6 con pruebas automáticas</b>, sin verlos todavía en Slack</span></div>
+    <div class="leg"><span class="sw" style="background:var(--copper)"></span><span><b>1 con un cambio:</b> el historial se busca por código, no por nombre</span></div>
+    <div class="leg"><span class="sw" style="background:var(--gold)"></span><span><b>1 sin prueba registrada:</b> el formulario exige tipo de obra y descripción</span></div>
+    <div class="leg"><span class="sw" style="background:var(--brick)"></span><span><b>3 no programados:</b> registro desde el celular, uso sin conexión y borrado al vencer el plazo</span></div>
+    <div class="leg"><span class="sw" style="background:#9A9384"></span><span><b>2 no son funciones:</b> usabilidad y la validación misma, que se miden después</span></div>
+  </div>
+  <div class="grid" style="grid-template-columns:repeat(3,1fr);margin-top:16px">
+    <div class="card" style="display:flex;gap:12px;align-items:center;padding:10px 14px"><span class="big c" style="font-size:28px">3 de 3</span><span style="font-size:12.5px">alteraciones del registro detectadas por las huellas digitales</span></div>
+    <div class="card" style="display:flex;gap:12px;align-items:center;padding:10px 14px"><span class="big c" style="font-size:28px">14 a 22 s</span><span style="font-size:12.5px">tarda el asistente en armar un borrador de cotización, sin precios</span></div>
+    <div class="card" style="display:flex;gap:12px;align-items:center;padding:10px 14px"><span class="big c" style="font-size:28px">10 de 10</span><span style="font-size:12.5px">intentos de tomar a la vez una solicitud dejaron un solo responsable</span></div>
+  </div>
+  <div class="src">Fuente: reporte técnico del prototipo, Bermeo (7-dic-2026): 63 comprobaciones automáticas y pruebas en Slack del 6 y 7 de diciembre.</div>
+  <div class="foot"><span>Tesis Torvesa · Reunión con la tutora · 8-dic-2026</span><span>4</span></div>
+</section>
+
+<!-- 5 QUÉ HACE Y QUÉ FALTA -->
+<section class="slide">
+  <div class="trk"><span>Resumen</span><span class="on">Avance</span><span>Método</span><span>Plan</span><span>Decisiones</span></div>
+  <h2>El recorrido completo funciona, pero hay límites que declaramos en la tesis</h2>
+  <p class="sub">Así viaja hoy una solicitud de cotización por el prototipo.</p>
+  <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:10px">
+    <div class="card" style="border-top:4px solid var(--copper);padding:10px 11px;font-size:12.5px"><b style="font-family:Archivo">1 · Formulario</b><br>El cliente pide la cotización y acepta el aviso de privacidad. Recibe el mensaje "lo contactamos en 15 minutos".</div>
+    <div class="card" style="border-top:4px solid var(--copper);padding:10px 11px;font-size:12.5px"><b style="font-family:Archivo">2 · Registro</b><br>La solicitud queda con código, hora y huella. Si el aviso falla, se reintenta.</div>
+    <div class="card" style="border-top:4px solid var(--copper);padding:10px 11px;font-size:12.5px"><b style="font-family:Archivo">3 · Slack con roles</b><br>Un asesor la toma. A los 15 minutos sin respuesta, la gerencia recibe un aviso y reasigna.</div>
+    <div class="card" style="border-top:4px solid var(--copper);padding:10px 11px;font-size:12.5px"><b style="font-family:Archivo">4 · Bóveda</b><br>La ficha del cliente se actualiza cada minuto. Cada asesor ve solo sus clientes.</div>
+    <div class="card" style="border-top:4px solid var(--copper);padding:10px 11px;font-size:12.5px"><b style="font-family:Archivo">5 · Asistente</b><br>Arma el borrador con documentos de la empresa y solo con códigos. La gerencia lo aprueba.</div>
+  </div>
+  <div style="margin-top:14px" class="lbl r">Lo que todavía no está, y cómo lo tratamos</div>
+  <table style="margin-top:4px">
+    <tr><th style="width:330px">Límite</th><th>Qué hacemos</th></tr>
+    <tr><td>El aviso en 5 segundos aún no se mide en el servidor</td><td>Lo medimos en el servidor antes de la validación; hasta entonces es un objetivo de diseño</td></tr>
+    <tr><td>La bóveda y el asistente funcionan solo con la computadora encendida</td><td>Va en las limitaciones: a cambio, las fichas no salen de la empresa</td></tr>
+    <tr><td>El servidor de prueba es gratuito y vence en estos días</td><td>Decidimos esta semana entre pagar el plan o cambiar de proveedor</td></tr>
+    <tr><td>El asistente usa una suscripción personal, no el servicio por consumo del estudio de costos</td><td>En operación se cambia; el costo del estudio no se modifica</td></tr>
+  </table>
+  <div class="foot"><span>Tesis Torvesa · Reunión con la tutora · 8-dic-2026</span><span>5</span></div>
+</section>
+
+<!-- 6 DEC-21: MÉTODO -->
+<section class="slide">
+  <div class="trk"><span>Resumen</span><span>Avance</span><span class="on">Método</span><span>Plan</span><span>Decisiones</span></div>
+  <h2>Proponemos medir las 6 metas sin recoger datos de personas; si usted dice que no, volvemos a las encuestas con consentimiento</h2>
+  <table style="margin-top:10px">
+    <tr><th style="width:42px">Meta</th><th style="width:290px">Qué mide</th><th>Cómo se mediría (propuesta del capítulo III)</th></tr>
+    <tr><td><b>M1</b></td><td>Primer contacto en menos de 15 minutos</td><td>Fechas y horas de 3 meses de solicitudes de Torvesa (antes) y registro del sistema (después)</td></tr>
+    <tr><td><b>M2</b></td><td>Menos tiempo por cotización</td><td>Caso de prueba 1: la misma cotización con y sin el asistente, en orden cruzado</td></tr>
+    <tr><td><b>M3</b></td><td>Menos clientes perdidos antes del contacto</td><td>Los mismos documentos y el mismo registro de M1</td></tr>
+    <tr><td><b>M4</b></td><td>Recuperar el historial de un cliente ajeno</td><td>Caso de prueba 2, hecho por los autores</td></tr>
+    <tr><td><b>M5</b></td><td>100 % de alteraciones del registro detectadas</td><td>Caso de prueba 3, con 20 alteraciones al azar</td></tr>
+    <tr><td><b>M6</b></td><td>Usabilidad</td><td>Caso de prueba 4: evaluación heurística de los autores, en lugar del cuestionario SUS</td></tr>
+  </table>
+  <div class="grid" style="grid-template-columns:1fr 1fr;margin-top:12px">
+    <div class="card" style="border-left:4px solid var(--sage);padding:9px 13px;font-size:13px"><b class="g">Si dice que sí:</b> el enfoque pasa a cuantitativo y la metodología queda como está en el capítulo III. Solo pedimos a Torvesa fechas y horas, sin nombres de clientes.</div>
+    <div class="card" style="border-left:4px solid var(--brick);padding:9px 13px;font-size:13px"><b class="r">Si dice que no:</b> vuelven las encuestas, el cronometraje y el SUS, con el consentimiento de cada persona. Los instrumentos ya existen; suman unos 2 días.</div>
+  </div>
+  <div class="src">La propuesta sale del aviso de la Dirección de Carrera del 2 de noviembre: no recoger encuestas, entrevistas ni observación sin otra autorización.</div>
+  <div class="foot"><span>Tesis Torvesa · Reunión con la tutora · 8-dic-2026</span><span>6</span></div>
+</section>
+
+<!-- 7 CITAS -->
+<section class="slide">
+  <div class="trk"><span>Resumen</span><span>Avance</span><span class="on">Método</span><span>Plan</span><span>Decisiones</span></div>
+  <h2>Revisamos las 90 obras citadas: 75 están verificadas y las demás se corrigen o se quitan antes del borrador 5</h2>
+  <p class="sub">"Verificada" quiere decir que abrimos la obra y encontramos el dato con su página.</p>
+  <div style="display:grid;grid-template-columns:540px 1fr;gap:26px;margin-top:14px;align-items:start">
+    <div>
+      <svg width="520" height="30" viewBox="0 0 520 30"><rect x="0.0" y="0" width="431.3" height="30" fill="#4E7A5A" rx="2"/><text x="215.7" y="21.0" text-anchor="middle" font-family="Archivo" font-weight="700" font-size="16" fill="#fff">75</text><rect x="433.3" y="0" width="26.9" height="30" fill="#E3A35F" rx="2"/><rect x="462.2" y="0" width="55.8" height="30" fill="#9C3D27" rx="2"/><text x="490.1" y="21.0" text-anchor="middle" font-family="Archivo" font-weight="700" font-size="16" fill="#fff">10</text></svg>
+      <div style="display:flex;flex-direction:column;gap:8px;margin-top:12px">
+        <div class="leg"><span class="sw" style="background:var(--sage)"></span><span><b>75 verificadas</b> con la obra abierta y la página</span></div>
+        <div class="leg"><span class="sw" style="background:var(--gold)"></span><span><b>5 con solo el resumen:</b> buscamos el texto completo o salen</span></div>
+        <div class="leg"><span class="sw" style="background:var(--brick)"></span><span><b>10 sin ficha:</b> se verifican o se reemplazan</span></div>
+      </div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px">
+      <div class="card" style="display:flex;gap:12px;align-items:center;padding:10px 14px"><span class="big r" style="font-size:30px;width:44px">9</span><span style="font-size:12.5px">se citaban como verificadas sin estarlo, entre ellas una del capítulo I</span></div>
+      <div class="card" style="display:flex;gap:12px;align-items:center;padding:10px 14px"><span class="big r" style="font-size:30px;width:44px">11</span><span style="font-size:12.5px">obras citadas en el texto que faltan en la lista de referencias</span></div>
+      <div class="card" style="display:flex;gap:12px;align-items:center;padding:10px 14px"><span class="big r" style="font-size:30px;width:44px">6</span><span style="font-size:12.5px">afirmaciones que no coinciden con su fuente; por ejemplo, el aporte patronal al IESS es 11,15 %, y el 12,15 % del texto es nuestra suma con otros aportes</span></div>
+    </div>
+  </div>
+  <div class="strip" style="margin-top:22px">Si una fuente contradice una cifra del borrador, lo decimos y corregimos la cifra, aunque cambie un resultado.</div>
+  <div class="src">Fuente: auditoría de citas del borrador 4, elaboración propia (27-nov-2026).</div>
+  <div class="foot"><span>Tesis Torvesa · Reunión con la tutora · 8-dic-2026</span><span>7</span></div>
+</section>
+
+<!-- 8 FINANZAS -->
+<section class="slide">
+  <div class="trk"><span>Resumen</span><span>Avance</span><span class="on">Método</span><span>Plan</span><span>Decisiones</span></div>
+  <h2>Las cifras de viabilidad no cambiaron: con un solo cliente solo alcanza el plan Premium, con una TIR de 24,6 %</h2>
+  <p class="sub">Modelo financiero v0.3, escenario base, el mismo del borrador 4.</p>
+  <div class="grid" style="grid-template-columns:1fr 1fr;margin-top:12px">
+    <div>
+      <div class="lbl s" style="margin-bottom:8px">Para Torvesa</div>
+      <div class="card" style="display:flex;gap:14px;align-items:center;margin-bottom:10px"><span class="big s" style="font-size:32px;width:215px">1,88 obras</span><span style="font-size:13px">recuperadas al año pagan todo el sistema</span></div>
+      <div class="card" style="display:flex;gap:14px;align-items:center"><span class="big s" style="font-size:32px;width:215px">USD 13.755</span><span style="font-size:13px">de valor actual neto en 3 años con el plan Premium</span></div>
+    </div>
+    <div>
+      <div class="lbl c" style="margin-bottom:8px">Para el proveedor del servicio</div>
+      <div class="card" style="display:flex;gap:14px;align-items:center;margin-bottom:10px"><span class="big c" style="font-size:32px;width:215px">TIR 24,6 %</span><span style="font-size:13px">frente a una tasa mínima de 15 %; VAN de USD 380 y beneficio/costo de 1,02</span></div>
+      <div class="card" style="display:flex;gap:14px;align-items:center"><span class="big c" style="font-size:32px;width:215px">USD 270</span><span style="font-size:13px">al mes por el plan Premium, sin IVA</span></div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:16px;border-left:4px solid var(--brick);font-size:13.5px"><b class="r">Lo que declaramos:</b> de los 22 datos del modelo, solo 1 es propio de Torvesa (el número de usuarios), el 4,5 %. Los demás son supuestos con fuente. Los confirmaremos con los documentos que entregue la empresa.</div>
+  <div class="src">Fuente: modelo financiero v0.3 y estudio de costos v0.4, elaboración propia (23-nov-2026).</div>
+  <div class="foot"><span>Tesis Torvesa · Reunión con la tutora · 8-dic-2026</span><span>8</span></div>
+</section>
+
+<!-- 9 CALENDARIO -->
+<section class="slide">
+  <div class="trk"><span>Resumen</span><span>Avance</span><span>Método</span><span class="on">Plan</span><span>Decisiones</span></div>
+  <h2>La validación de dos semanas ya no cabe; con su decisión hasta el viernes 11 hacemos una semana en Torvesa</h2>
+  <p class="sub">La entrega del 4 de enero no se mueve en ningún caso. Lo que cambia es con qué evidencia validamos el diseño.</p>
+  <div style="margin-top:8px"><svg width="864" height="234" viewBox="0 0 864 234" font-family="Source Sans 3"><rect x="650.8" y="24" width="36.4" height="176" fill="#E8DDC8" opacity=".7"/><rect x="778.2" y="24" width="36.4" height="176" fill="#E8DDC8" opacity=".7"/><line x1="214.0" y1="24" x2="214.0" y2="200" stroke="#D6CBB5"/><text x="214.0" y="18" text-anchor="middle" font-size="12" fill="#6B7280">30-nov</text><line x1="341.4" y1="24" x2="341.4" y2="200" stroke="#D6CBB5"/><text x="341.4" y="18" text-anchor="middle" font-size="12" fill="#6B7280">7-dic</text><line x1="468.8" y1="24" x2="468.8" y2="200" stroke="#D6CBB5"/><text x="468.8" y="18" text-anchor="middle" font-size="12" fill="#6B7280">14-dic</text><line x1="596.2" y1="24" x2="596.2" y2="200" stroke="#D6CBB5"/><text x="596.2" y="18" text-anchor="middle" font-size="12" fill="#6B7280">21-dic</text><line x1="723.6" y1="24" x2="723.6" y2="200" stroke="#D6CBB5"/><text x="723.6" y="18" text-anchor="middle" font-size="12" fill="#6B7280">28-dic</text><line x1="851.0" y1="24" x2="851.0" y2="200" stroke="#D6CBB5"/><text x="851.0" y="18" text-anchor="end" font-size="12" fill="#6B7280">4-ene</text><text x="0" y="52" font-size="13.5" font-weight="600" fill="#1B2430">Decisión de la tutora y de Torvesa</text><rect x="359.6" y="38" width="54.6" height="20" rx="3" fill="#B5652B"/><text x="420.2" y="53" font-size="12" fill="#3A4452">hasta el vie 11-dic</text><text x="0" y="86" font-size="13.5" font-weight="600" fill="#1B2430">B · Validación corta en Torvesa</text><rect x="468.8" y="72" width="91.0" height="20" rx="3" fill="#4E7A5A"/><text x="514.3" y="86" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">14 al 18-dic</text><rect x="596.2" y="72" width="36.4" height="20" rx="3" fill="#9DB8A4"/><text x="638.6" y="87" font-size="12" fill="#3A4452">margen</text><text x="0" y="120" font-size="13.5" font-weight="600" fill="#1B2430">C · Casos de prueba y pruebas simuladas</text><rect x="359.6" y="106" width="200.2" height="20" rx="3" fill="#3F6585"/><text x="565.8" y="121" font-size="12" fill="#3A4452">si no hay visto bueno</text><text x="0" y="154" font-size="13.5" font-weight="600" fill="#1B2430">Borrador 5 a la tutora</text><rect x="541.6" y="140" width="18.2" height="20" rx="3" fill="#1B2430"/><text x="565.8" y="155" font-size="12" fill="#3A4452">vie 18-dic</text><text x="0" y="188" font-size="13.5" font-weight="600" fill="#1B2430">Medición, análisis y redacción</text><rect x="632.6" y="174" width="18.2" height="20" rx="3" fill="#B5652B"/><text x="626.6" y="189" text-anchor="end" font-size="12" fill="#3A4452">23-dic</text><rect x="687.2" y="174" width="163.8" height="20" rx="3" fill="#B98A5E"/><text x="769.1" y="188" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">28-dic a 3-ene</text><line x1="359.6" y1="26" x2="359.6" y2="204" stroke="#9C3D27" stroke-width="2" stroke-dasharray="4 3"/><text x="359.6" y="220" text-anchor="middle" font-family="Archivo" font-weight="700" font-size="12" fill="#9C3D27">HOY 8-dic</text><path d="M851.0 204 l8 8 l-8 8 l-8 -8z" fill="#1B2430"/><text x="839.0" y="217" text-anchor="end" font-family="Archivo" font-weight="700" font-size="12" fill="#1B2430">Entrega lun 4-ene</text><text x="659.9" y="220" text-anchor="middle" font-size="11" fill="#6B7280">baja carga</text></svg></div>
+  <div class="grid" style="grid-template-columns:1fr 1fr;margin-top:6px">
+    <div class="card" style="border-left:4px solid var(--sage);padding:9px 13px;font-size:13px"><b class="g">Camino B · con su visto bueno y la autorización de Torvesa hasta el 11-dic:</b> validación del diseño en operación experimental controlada del 14 al 18-dic. M1 y M3 se informan de forma descriptiva.</div>
+    <div class="card" style="border-left:4px solid var(--sky);padding:9px 13px;font-size:13px"><b class="s">Camino C · sin respuesta hasta el 11-dic:</b> validamos con los cuatro casos de prueba y pruebas simuladas, y lo declaramos como limitación. M2, M4, M5 y M6 se miden igual.</div>
+  </div>
+  <div class="src">Fuente: replanificación del cierre, elaboración propia (27-nov-2026). Las franjas claras son días de baja carga (24-25 dic y 31 dic-1 ene).</div>
+  <div class="foot"><span>Tesis Torvesa · Reunión con la tutora · 8-dic-2026</span><span>9</span></div>
+</section>
+
+<!-- 10 DECISIONES -->
+<section class="slide">
+  <div class="trk"><span>Resumen</span><span>Avance</span><span>Método</span><span>Plan</span><span class="on">Decisiones</span></div>
+  <h2>Hay 8 decisiones abiertas; la primera destraba casi todas las demás</h2>
+  <table style="margin-top:10px">
+    <tr><th style="width:24px">#</th><th>Pregunta</th><th style="width:270px">Nuestra propuesta</th></tr>
+    <tr><td><b class="c">1</b></td><td><b>¿Medimos sin recoger datos de personas?</b> ¿Hay que informar a la Dirección de Carrera?</td><td><b>Sí</b>, y lo declaramos como limitación</td></tr>
+    <tr><td>2</td><td>Sin entrevistas ni preguntas abiertas, ¿el enfoque pasa de mixto a cuantitativo?</td><td>Sí, si acepta la 1</td></tr>
+    <tr><td>3</td><td>¿La usabilidad se mide con una evaluación heurística de los autores en lugar del cuestionario SUS (un cuestionario estándar a usuarios)?</td><td>Sí, como caso de prueba 4</td></tr>
+    <tr><td>4</td><td>¿El objetivo específico 3 dice "desarrollar un prototipo funcional de los componentes"?</td><td>Sí</td></tr>
+    <tr><td>5</td><td>¿Cómo se nombra un diseño de un solo grupo con medición antes y después?</td><td>Lo que usted indique</td></tr>
+    <tr><td>6</td><td>¿Quién es el responsable del tratamiento de datos? ¿Hace falta un comité de ética?</td><td>Lo que usted indique</td></tr>
+    <tr><td>7</td><td>¿Citamos la encuesta exploratoria de priorización (7 personas fuera de Torvesa)?</td><td>Sí, como antecedente y con su limitación</td></tr>
+    <tr><td>8</td><td>¿Basta con que el historial se busque por código o tipo de obra, y no por nombre del cliente?</td><td>Sí: el nombre no llega a la IA ni al chat</td></tr>
+  </table>
+  <div class="src">En el documento, las preguntas 1 a 7 son las decisiones DEC-21, DEC-22, DEC-23, DEC-18, DEC-19, DEC-20 y DEC-25. La 8 cambia el criterio del requisito RQ-13.</div>
+  <div class="foot"><span>Tesis Torvesa · Reunión con la tutora · 8-dic-2026</span><span>10</span></div>
+</section>
+
+<!-- 11 PEDIDOS -->
+<section class="slide">
+  <div class="trk"><span>Resumen</span><span>Avance</span><span>Método</span><span>Plan</span><span class="on">Decisiones</span></div>
+  <h2>Le pedimos tres cosas para llegar al 4 de enero con su visto bueno</h2>
+  <div style="display:flex;flex-direction:column;gap:14px;margin-top:22px">
+    <div class="card" style="display:flex;gap:16px;align-items:flex-start;padding:16px 18px"><span class="num" style="width:34px;height:34px;font-size:17px;background:var(--copper)">1</span><div><b style="font-family:Archivo;font-size:17px">Su decisión sobre medir sin datos de personas</b><div style="font-size:14px;margin-top:3px">Hoy, o por mensaje hasta el viernes 11 de diciembre. De ella dependen la semana en Torvesa y las preguntas 2 y 3.</div></div></div>
+    <div class="card" style="display:flex;gap:16px;align-items:flex-start;padding:16px 18px"><span class="num" style="width:34px;height:34px;font-size:17px;background:var(--copper)">2</span><div><b style="font-family:Archivo;font-size:17px">Una fecha para sus observaciones</b><div style="font-size:14px;margin-top:3px">Sobre el borrador 4 o, si le queda mejor, sobre el borrador 5 que le enviamos el viernes 18 de diciembre.</div></div></div>
+    <div class="card" style="display:flex;gap:16px;align-items:flex-start;padding:16px 18px"><span class="num" style="width:34px;height:34px;font-size:17px;background:var(--copper)">3</span><div><b style="font-family:Archivo;font-size:17px">Una reunión corta en línea cada semana</b><div style="font-size:14px;margin-top:3px">20 minutos por Zoom o Teams, el día y la hora que usted elija, hasta la entrega. Le enviamos el material un día antes.</div></div></div>
+  </div>
+  <div class="strip" style="margin-top:22px">Mientras tanto seguimos con lo que no depende de nadie: casos de prueba, correcciones de citas y redacción. <b>La entrega del 4 de enero se mantiene.</b></div>
+  <div class="foot"><span>Tesis Torvesa · Reunión con la tutora · 8-dic-2026</span><span>11</span></div>
+</section>
+
+</body>
+</html>
