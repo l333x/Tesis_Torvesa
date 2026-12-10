@@ -617,3 +617,7 @@ tags: [bitacora, informes, planificacion]
 ### 10-dic, tarde · Borrador 5 v0.2 y paquete para Torvesa
 - **Borrador 5 v0.2:** el índice empieza en el resumen y usa una sola letra, los índices de tablas y figuras pasan a los anexos 11 y 12, y entra la encuesta Kano (7 personas) como Tabla 2.
 - **Paquete para Torvesa** (`04_Instrumentos/2026-12-10_Paquete_Torvesa/`): carta, 3 encuestas, ficha de datos, constancia y mensaje para Diego. Reemplaza a la carta y la encuesta I4 v0.1.
+
+### 10-dic, noche · Borrador 5 v0.3
+- Segunda reunión con la tutora: cambios en el acta. **Borrador 5 v0.3** (66 páginas) listo para que Victor lo envíe hoy; se arma con `armar_borrador5.py` y `ajustes_v03.py`.
+- Sin FODA ni textos pendientes; entra "Validación de la propuesta por usuarios" (Tabla 11) y "Resultados de las pruebas realizadas" (Tabla 19).
