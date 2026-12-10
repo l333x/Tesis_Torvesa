@@ -595,3 +595,15 @@ tags: [bitacora, informes, planificacion]
 - **Victor:** enviar el WhatsApp hoy; si no hay respuesta el miércoles 9, el correo largo con la presentación v0.5; confirmar si se enviaron el correo del 23-nov y el seguimiento del 27-nov; decidir la Tabla 17 (nivel del riesgo del servidor) y si la limitación de la PC encendida va en el Cap. V.
 - **Diego:** confirmar si Torvesa recibió el pedido de datos y la autorización; decidir con Victor el plan de Railway antes de que se apague; confirmar las horas del 6 y 7-dic.
 - **Claude:** acta de la reunión en cuanto se haga; Cap. III final según la DEC-21; correcciones de la auditoría de citas; borrador 5 para el 18-dic.
+
+## 2026-12-10 (jueves) · Oficina de agentes y reunión con la tutora a las 10:30
+- **Pedido de Victor:** la tutora no pudo antes y la reunión quedó para hoy a las 10:30 (Teams, falta el enlace). Se le presenta una idea nueva para que diga qué va y qué no: un panel interno con agentes separados por tarea, con estética de oficina de 8 bits, aparte de la página pública.
+- **Hecho:** presentación v0.6 (`08_Reuniones_Tutora/2026-12-10_Reunion_Tutora_Presentacion_v0.6.pdf`), documento para Diego (`07_Flujos_Diseno/2026-12-10_Oficina_Agentes_v0.1.md` y `2026-12-10_Oficina_Agentes_Para_Diego_v0.1.pdf`) y mensaje (`00_Inbox/2026-12-10_Mensaje_a_Diego_BORRADOR.md`).
+- **Hallazgo:** la API en Railway respondió 404 «Application not found» el 10-dic a las 9:35; el formulario público sigue en línea, pero no puede guardar solicitudes.
+- **Referentes revisados:** lucastoneatto.com/oficina-de-agentes, Claw3D (MIT), agentiabox.com y Pixel Agents (MIT). Los 3 TikTok no se pudieron ver.
+- **Propuesto, sin aprobar:** SC-07, RQ-33 a RQ-38 y CP-05. Facturas y Órdenes de compra chocan con el alcance de la SRS v0.2 (§1.2).
+
+### Pendiente
+- **Tutora:** las 5 preguntas de la presentación; la primera es si va la oficina y la urgente sigue siendo la DEC-21 (hasta el viernes 11).
+- **Diego:** reactivar Railway y respaldar la base.
+- **Claude:** acta de la reunión y, según la respuesta, SRS v0.3 y Cap. IV v0.9.
