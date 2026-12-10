@@ -607,3 +607,9 @@ tags: [bitacora, informes, planificacion]
 - **Tutora:** las 5 preguntas de la presentación; la primera es si va la oficina y la urgente sigue siendo la DEC-21 (hasta el viernes 11).
 - **Diego:** reactivar Railway y respaldar la base.
 - **Claude:** acta de la reunión y, según la respuesta, SRS v0.3 y Cap. IV v0.9.
+
+### 10-dic, tarde · Reunión con la tutora y borrador 5
+- **Reunión hecha (Teams, unos 20 min).** Acta: `08_Reuniones_Tutora/2026-12-10_Acta_Revision2.md`.
+- **Borrador 5 v0.1** (`06_Capitulos/2026-12-10_Tesis_Borrador5_v0.1`): introducción de una hoja, capítulos I y II rehechos, zonas de tolerancia, agentes, entrevistas exploratorias y prototipo al 7-dic. Sin marcas amarillas.
+- **Para el campo:** encuesta I4 y pedido de autorización en `04_Instrumentos/2026-12-10_*`.
+- **Pendiente:** que Victor lo revise y lo envíe, firma de Torvesa, encuesta y pruebas.
