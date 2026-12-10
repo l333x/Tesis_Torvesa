@@ -160,11 +160,27 @@ limpio(B[457]); runs(P(457),'*Nota.* Elaboración propia a partir de las pruebas
 despues(457,
  nuevo('h3','Los agentes del sistema'),
  nuevo('p','El asistente se organiza como un grupo de agentes pequeños, cada uno con una sola tarea, según la arquitectura de agentes del capítulo II. Todos comparten la bóveda y ninguno actúa fuera de su tarea:'),
- nuevo('b','• **Agente de recepción:** ordena la solicitud que llega y avisa al responsable.'),
- nuevo('b','• **Agente de cotizaciones:** busca la plantilla y las cotizaciones anteriores y prepara el borrador, sin precios.'),
- nuevo('b','• **Agente de historial:** responde al asesor qué pidió un cliente y qué falta.'),
- nuevo('b','• **Agente de reportes:** prepara el resumen semanal para la gerencia.'),
- nuevo('p','El trabajo se reparte así: el cliente habla siempre con el asesor, el asesor se apoya en los agentes y la gerencia aprueba lo que sale. De esta forma, si un agente se equivoca, el error lo ve el equipo y no el cliente. Las funciones de los cuatro ya existen en la prueba de concepto y lo que se propone es presentarlas como agentes en una página interna. Esa página está en diseño: primero se muestra en un computador, con datos ficticios, y después puede pasar a un servidor con contraseña.'))
+ nuevo('b','• **Recepción:** ordena las solicitudes nuevas y encuentra la ficha del cliente.'),
+ nuevo('b','• **Cotizaciones:** busca la plantilla y las cotizaciones anteriores y prepara el borrador, sin precios.'),
+ nuevo('b','• **Historial:** responde qué pidió un cliente y qué falta.'),
+ nuevo('b','• **Seguimiento:** avisa qué solicitudes siguen sin atender.'),
+ nuevo('b','• **Clasificación y cuidado de datos:** revisan si una solicitud está completa y que no salgan datos personales.'),
+ nuevo('b','• **Coordinación y avisos:** reparten los pedidos entre los demás y los conectan con Slack.'),
+ nuevo('p','El cliente habla siempre con el asesor, el asesor se apoya en los agentes y la gerencia aprueba lo que sale. De esta forma, si un agente se equivoca, el error lo ve el equipo y no el cliente. La primera versión de la página interna, con ocho agentes, ya funciona en un computador con datos ficticios (Figura 12). Si los resultados son buenos, después puede pasar a un servidor con contraseña.'),
+ nuevo('cap','@@FIG12'), nuevo('p','@@IMG12'),
+ nuevo('nota','@@NF12'),
+ nuevo('p','El 10 de diciembre de 2026 se hizo un ensayo con siete de los agentes y diez preguntas para cada uno. Respondieron bien 34 de 35 preguntas de su tema, derivaron al agente correcto o rechazaron 20 de 21 que no les tocaban, y no entregaron datos personales en ninguna de las 14 preguntas trampa. Es un ensayo y no el resultado de la evaluación, porque el equipo corrigió el sistema y la forma de calificar entre los tres intentos.'))
+for e in body:
+    if e.tag!=qn('w:p'): continue
+    p=Paragraph(e,d)
+    if p.text=='@@FIG12':
+        limpio(e); r=p.add_run('Figura 12. '); r.bold=True; r.font.size=Pt(10); r=p.add_run('Página interna con los agentes del sistema, en la prueba de concepto'); r.italic=True; r.font.size=Pt(10)
+    elif p.text=='@@IMG12':
+        limpio(e); p.alignment=1; p.paragraph_format.first_line_indent=0; p.paragraph_format.line_spacing=1; p.paragraph_format.keep_with_next=True
+        from docx.shared import Cm
+        p.add_run().add_picture(str(C.parent/'07_Flujos_Diseno/2026-12-10_Panel_Agentes_capturas/02_oficina_gerencia.jpg'),width=Cm(15.5))
+    elif p.text=='@@NF12':
+        limpio(e); runs(p,'*Nota.* Elaboración propia. Captura del 10 de diciembre de 2026, con datos ficticios. Los nombres de los personajes son provisionales.',10)
 t11=Table(B[461],d); celda(t11.rows[3].cells[1],'Cada borrador del asistente con sus versiones, los documentos que usó, quién lo aprobó y su huella al enviarse'); celda(t11.rows[3].cells[2],'RQ-11, RQ-12, RQ-27, RQ-15')
 sub(467,' Durante la validación, la pregunta de quién figura como responsable sigue abierta.','')
 quitar(473,502)

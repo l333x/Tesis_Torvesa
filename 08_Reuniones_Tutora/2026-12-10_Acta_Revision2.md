@@ -23,7 +23,7 @@ tags: [acta, tutora]
 | 8 | Zonas de tolerancia: asesor-cliente, IA-asesor, IA-cliente, IA-gestores, IA-gerencia, gerencia-cliente | Cap. V | ✅ valores propuestos; falta la encuesta |
 | 9 | Encuestas sí, dentro de la empresa y con documento de respaldo; no en la universidad | Campo | ⬜ firmar y aplicar |
 | 10 | Se pueden usar las entrevistas del deber (jefe de ventas y especialista de compras) | Cap. IV | ✅ como profesionales de otras empresas |
-| 11 | Quitar amarillos, exceso legal, fechas y firmas; menos páginas | Todo | ✅ de 84 a unas 73 |
+| 11 | Quitar amarillos, exceso legal, fechas y firmas; menos páginas | Todo | ✅ de 84 a unas 70 |
 | 12 | Quitar nota para la lectora, control de versiones, siglas y glosario | Inicio | ✅ índices se mantienen: el manual UPS los exige |
 
 ## Decisiones
