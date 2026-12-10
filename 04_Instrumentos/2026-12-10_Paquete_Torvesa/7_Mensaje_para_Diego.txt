@@ -1,0 +1,13 @@
+Diego, ya hablé con la profe y aceptó las encuestas, pero solo dentro de la empresa. Te paso el paquete para Torvesa (imprime el PDF "0_TODO").
+
+El orden es este:
+1. Carta: que la firme y la selle el representante legal. Va primero, sin la firma no se aplica nada.
+2. Encuesta 1 (6 min): para todo el personal.
+3. Encuesta 2 (3 min): para los que atienden o cotizan y la gerencia.
+4. Ficha de datos: la llena y la firma la gerencia, una sola vez.
+5. Encuesta 3 (3 min): solo para los que prueben el sistema, al terminar las pruebas.
+6. Constancia: que la firme la empresa al final, con fechas y cuántos respondieron.
+
+Para que se pueda verificar: las tienen que llenar ellos, nosotros no. Ponle un código a cada hoja (E1-01, E1-02, E2-01...), no pongas nombres y guarda los papeles. Escanea todo y mándamelo, pero no lo subas a GitHub.
+
+También revisa las preguntas antes de imprimir y dime si algo no cuadra con el sistema. Y confírmame qué día puedes ir, ojalá esta semana.

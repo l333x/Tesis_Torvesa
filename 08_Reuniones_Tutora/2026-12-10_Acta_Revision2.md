@@ -24,7 +24,7 @@ tags: [acta, tutora]
 | 9 | Encuestas sí, dentro de la empresa y con documento de respaldo; no en la universidad | Campo | ⬜ firmar y aplicar |
 | 10 | Se pueden usar las entrevistas del deber (jefe de ventas y especialista de compras) | Cap. IV | ✅ como profesionales de otras empresas |
 | 11 | Quitar amarillos, exceso legal, fechas y firmas; menos páginas | Todo | ✅ de 84 a unas 70 |
-| 12 | Quitar nota para la lectora, control de versiones, siglas y glosario | Inicio | ✅ índices se mantienen: el manual UPS los exige |
+| 12 | Quitar nota para la lectora, control de versiones, siglas y glosario | Inicio | ✅ queda el índice de contenido desde el resumen; los de tablas y figuras van a anexos (decisión de Victor) |
 
 ## Decisiones
 - DEC-21, DEC-22 y DEC-23: se mantiene el método con encuestas en la empresa y el SUS. DEC-25: se usan las entrevistas.

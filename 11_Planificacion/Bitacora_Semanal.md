@@ -613,3 +613,7 @@ tags: [bitacora, informes, planificacion]
 - **Borrador 5 v0.1** (`06_Capitulos/2026-12-10_Tesis_Borrador5_v0.1`): introducción de una hoja, capítulos I y II rehechos, zonas de tolerancia, agentes, entrevistas exploratorias y prototipo al 7-dic. Sin marcas amarillas.
 - **Para el campo:** encuesta I4 y pedido de autorización en `04_Instrumentos/2026-12-10_*`.
 - **Pendiente:** que Victor lo revise y lo envíe, firma de Torvesa, encuesta y pruebas.
+
+### 10-dic, tarde · Borrador 5 v0.2 y paquete para Torvesa
+- **Borrador 5 v0.2:** el índice empieza en el resumen y usa una sola letra, los índices de tablas y figuras pasan a los anexos 11 y 12, y entra la encuesta Kano (7 personas) como Tabla 2.
+- **Paquete para Torvesa** (`04_Instrumentos/2026-12-10_Paquete_Torvesa/`): carta, 3 encuestas, ficha de datos, constancia y mensaje para Diego. Reemplaza a la carta y la encuesta I4 v0.1.

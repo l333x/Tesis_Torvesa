@@ -280,6 +280,52 @@ for s in NUE:
     e=nuevo('ref',s)
     (sobre[0].addprevious(e) if sobre else [B[i] for i in range(564,644) if B[i].getparent() is not None][-1].addnext(e))
 
+# 9b. ajustes de Victor del 10-dic por la tarde (v0.2)
+i1=next(e for e in body if e.tag==qn('w:p') and Paragraph(e,d).text.startswith('• Encuesta a colaboradores (I1)'))
+t=Paragraph(i1,d).text
+limpio(i1); runs(Paragraph(i1,d),t[:t.index(' Incluye la escala')]+' Meta M4.')
+i4=next(e for e in body if e.tag==qn('w:p') and Paragraph(e,d).text.startswith('• Cuestionario de zonas de tolerancia (I4)'))
+for x in (nuevo('b','• Ficha de datos de la empresa (I6): una hoja que llena la gerencia con cifras generales, como las solicitudes al mes o el valor de una obra, sin nombres ni datos de clientes. Sirve para reemplazar los supuestos del análisis económico.'),
+          nuevo('b','• Escala de usabilidad SUS (I5): 10 preguntas en su versión validada en español (Sevilla-Gonzalez et al., 2020), solo para quienes usan el sistema durante la validación. Meta M6.')): i4.addnext(x)
+k=next(e for e in body if e.tag==qn('w:p') and Paragraph(e,d).text.startswith('Como ejercicio exploratorio, el modelo de Kano'))
+t=Paragraph(k,d).text
+A0='el modelo de Kano se aplicó con un formulario a siete personas de otras empresas que atienden clientes o compran, ninguna de Torvesa.'
+assert A0 in t
+limpio(k); runs(Paragraph(k,d),t.replace(A0,'el modelo de Kano se aplicó con un formulario a siete personas de fuera de Torvesa (Tabla 2).'))
+h=next(e for e in body if e.tag==qn('w:p') and Paragraph(e,d).text=='Lo que aportan las entrevistas exploratorias')
+Paragraph(h,d).runs[0].text='Lo que aportan las entrevistas y la encuesta exploratoria'
+for e in list(body):
+    if e is h: continue
+    for x in e.iter(qn('w:t')):
+        if x.text and e is not k: x.text=re.sub(r'Tabla (\d+)',lambda m:'Tabla %d'%(int(m[1])+1 if int(m[1])>1 else 1),x.text)
+# en el párrafo de Kano la cita a la Tabla 2 ya es la nueva
+fin=next(e for e in body if e.tag==qn('w:p') and Paragraph(e,d).text.startswith('Las dos opiniones sobre el plazo'))
+kt=copy.deepcopy(B[530]); K=Table(kt,d)
+KD=[('Función','Obligatoria','De rendimiento','Atractiva','Indiferente'),('Registro de la solicitud',1,2,2,2),('Aviso de solicitud nueva',0,2,1,4),('Responsable y hora del primer contacto',0,3,1,3),('Recordatorio',1,2,3,1),('Historial del cliente',1,1,1,4),('Borrador de cotización con IA',2,2,1,2),('Permiso para usar los datos',1,1,1,4),('Sin datos personales en la IA',0,2,1,4),('Cuentas individuales',0,2,1,3),('Consulta sin conexión',0,2,1,4)]
+while len(K.rows)<len(KD): K.rows[-2]._tr.addnext(copy.deepcopy(K.rows[-2]._tr))
+anchos(K,[3171,1400,1600,1400,1500])
+for r,f in zip(K.rows,KD):
+    for c,x in zip(r.cells,f): celda(c,str(x))
+    r._tr.get_or_add_trPr().append(OxmlElement('w:cantSplit'))
+    for c in r.cells: c.paragraphs[0].paragraph_format.keep_with_next=True
+cp=nuevo('cap',''); r=Paragraph(cp,d).add_run('Tabla 2. '); r.bold=True; r.font.size=Pt(10); r=Paragraph(cp,d).add_run('Encuesta Kano: cómo valoraron cada función siete personas'); r.italic=True; r.font.size=Pt(10)
+nt=nuevo('nota',''); runs(Paragraph(nt,d),'*Nota.* Elaboración propia. Número de personas. Formulario del 22 de noviembre de 2026. En cuentas individuales hay seis respuestas válidas.',10)
+ref=fin
+for x in (nuevo('p','También aplicamos una encuesta con el modelo de Kano a siete personas de fuera de Torvesa, que pregunta cómo se sentirían si una función está y si falta (Tabla 2). El recordatorio fue lo que más gustó y el registro, el responsable y el borrador con IA tuvieron pocas respuestas indiferentes frente al resto. Como solo una de las siete personas trabaja en ventas y tres contestaron casi todo igual, los datos orientan el diseño, pero no hablan de Torvesa.'),cp,kt,nt):
+    ref.addnext(x); ref=x
+# índices: el de contenido empieza en el resumen; los de tablas y figuras pasan a los anexos
+from docx.oxml.ns import qn as _q
+def sin_titulo(e,txt,salto):
+    p=Paragraph(e,d); p.style=d.styles['Normal']; limpio(e); p.alignment=1
+    r=p.add_run(txt); r.bold=True; r.font.size=Pt(12); p.paragraph_format.page_break_before=salto
+    p.paragraph_format.first_line_indent=0; p.paragraph_format.keep_with_next=True
+sin_titulo(B[42],'ÍNDICE DE CONTENIDO',True)
+sin_titulo(B[141],'ANEXO 11. ÍNDICE DE TABLAS',True); sin_titulo(B[143],'ANEXO 12. ÍNDICE DE FIGURAS',False)
+ref=B[654]
+for x in (nuevo('p','Anexo 11. Índice de tablas.'),nuevo('p','Anexo 12. Índice de figuras.')):
+    x.remove(x.pPr); x.insert(0,copy.deepcopy(B[654].pPr)); ref.addnext(x); ref=x
+for i in (141,142,143,144): ref.addnext(B[i]); ref=B[i]
+
 # 10. rótulos con estilo, para los índices
 st=d.styles
 for n in('RotuloTabla','RotuloFigura'):
