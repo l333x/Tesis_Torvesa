@@ -621,3 +621,17 @@ tags: [bitacora, informes, planificacion]
 ### 10-dic, noche · Borrador 5 v0.3
 - Segunda reunión con la tutora: cambios en el acta. **Borrador 5 v0.3** (66 páginas) listo para que Victor lo envíe hoy; se arma con `armar_borrador5.py` y `ajustes_v03.py`.
 - Sin FODA ni textos pendientes; entra "Validación de la propuesta por usuarios" (Tabla 11) y "Resultados de las pruebas realizadas" (Tabla 19).
+
+## 2026-12-18 (viernes) · Puesta al día y borrador 5 v0.4
+- **Contexto:** del 11 al 17-dic no hay trabajo registrado en la bóveda (solo el informe automático del 13-dic). Según Victor, **el borrador 5 v0.3 no se envió a la tutora** y Diego avanzó la oficina, pero no hay reporte. En Gmail no hay nada de la tutora ni de Diego desde el 9-dic, y la app no tiene marcas nuevas desde el 27-nov.
+- **Decidido por Victor:** los agentes llevan los nombres de Diego (Rita, Bruno, Hugo, Sara, Iván, Celia, Lía y Tomás).
+- **Borrador 5 v0.4** (`06_Capitulos/2026-12-18_Tesis_Borrador5_v0.4`, 67 páginas): agentes con nombres, candados, Figura 12 (flujo), RQ-33 a RQ-37 propuestos, CP-05 con metas fijadas antes, «24 que llegaron a 32 requisitos» en las conclusiones y la fecha de la medición. Se arma con `ajustes_v04.py` y `exportar_v04.ps1` sobre la v0.3, que no se tocó. Texto nuevo revisado con `revisar_voz.py` (OK).
+- **Citas del borrador 5:** las 62 obras citadas tienen referencia y no queda ninguna de las 9 sin verificar de la auditoría del 27-nov.
+- **Hecho también:** flujos de la oficina (`07_Flujos_Diseno/2026-12-18_Flujos_Oficina_Agentes_v0.1.md`), mensaje a la tutora y mensaje a Diego (`00_Inbox/2026-12-18_*_BORRADOR.md`), replan v0.2 (`11_Planificacion/2026-12-18_Replan_Cierre_4ene_v0.2.md`).
+- **Error corregido en el camino:** `exportar_borrador5.ps1` vacía el documento si no encuentra las marcas `@@TABLAS@@`. Para la v0.3 en adelante se usa `exportar_v04.ps1`.
+
+### Pendiente
+- **Victor:** revisar las p. 36 a 38 de la v0.4 y enviarla hoy con el correo; enviar el mensaje a Diego; confirmar las metas de la CP-05.
+- **Diego:** responder lo de Torvesa (firma, encuestas, usuario); reporte de lo nuevo de la oficina y horas; Railway; CP-05 oficial; casos de prueba el 22 o 23-dic.
+- **Tutora:** visto bueno a medir con semana corta y encuestas (pregunta a del correo).
+- **Claude:** borrador 6 del 29 al 30-dic con los resultados reales.
