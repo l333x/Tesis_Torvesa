@@ -1,0 +1,23 @@
+name: Registro de cambios (kit de la tesis)
+# En cada PR: falla si el PR no modifica docs/CAMBIOS.md o si la descripción no llena la plantilla.
+on:
+  pull_request:
+    branches: [main]
+jobs:
+  registro:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: docs/CAMBIOS.md modificado
+        run: |
+          git diff --name-only origin/${{ github.base_ref }}...HEAD | grep -qx "docs/CAMBIOS.md" \
+            || { echo "El PR no actualiza docs/CAMBIOS.md"; exit 1; }
+      - name: Plantilla del PR llena
+        env:
+          CUERPO: ${{ github.event.pull_request.body }}
+        run: |
+          for campo in "Tarea del kit" "Flujo" "RQ" "Cómo se probó" "Evidencia"; do
+            echo "$CUERPO" | grep -q "$campo" || { echo "Falta en la descripción: $campo"; exit 1; }
+          done
