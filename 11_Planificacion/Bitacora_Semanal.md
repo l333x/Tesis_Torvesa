@@ -635,3 +635,18 @@ tags: [bitacora, informes, planificacion]
 - **Diego:** responder lo de Torvesa (firma, encuestas, usuario); reporte de lo nuevo de la oficina y horas; Railway; CP-05 oficial; casos de prueba el 22 o 23-dic.
 - **Tutora:** visto bueno a medir con semana corta y encuestas (pregunta a del correo).
 - **Claude:** borrador 6 del 29 al 30-dic con los resultados reales.
+
+## 2026-12-21 (lunes) · Kit de Diego y borrador 5 v0.5 para la tutora
+- **Kit de Diego** (`07_Flujos_Diseno/2026-12-21_Kit_Diego/`, commit 30c82b2): reglas R1 a R12 obligatorias para su IA (CLAUDE.md, hooks y plantilla de PR en `para_repos/`), estado técnico y rutas, guía visual, manual de uso de Slack y la oficina (PDF de 12 páginas), protocolo de pruebas con usuarios, CP-05 v2 y método de estudio. También: flujos v0.2, guía de defensa técnica (52 preguntas), análisis de los TikTok y pitch de 3 minutos.
+- **Enviado a Diego** por correo, con el zip `Desktop\TESIS\2026-12-21_Kit_Diego_completo.zip` (Victor lo envió).
+- **Preguntas ciegas de la CP-05:** solo en `Desktop\TESIS\2026-12-21_CP-05_preguntas_ciegas_NO_COMPARTIR.md`. No van a git ni a Diego antes de la corrida.
+- **Borrador 5 v0.5** (`06_Capitulos/2026-12-21_Tesis_Borrador5_v0.5`, 67 páginas; `ajustes_v05.py` sobre la v0.4, commit 69971a1):
+  - la tesis ya no da por hecha la validación de dos semanas en Torvesa;
+  - la evaluación queda como casos de prueba, prueba de uso con 6 a 8 personas (22 al 28-dic) y el protocolo de la validación listo para cuando Torvesa autorice; el OE4 se reescribe (propuesta a la tutora);
+  - «servidor propio» pasa a servidor en la nube (Railway); los riesgos de Railway caído y de la autorización de Torvesa quedan como ocurridos; el OE5 nombra el manual de uso.
+- **Tutora:** hoy habló con Victor y Diego. Esta semana está llena: revisa el fin de semana y hay **reunión el sábado 26-dic** (hora por confirmar). Correo armado en el Outlook de la U con el PDF y el Word de la v0.5 (borrador guardado; lo envía Victor). Le deja dos temas para el sábado: el cambio del OE4 y si se mantiene el 4-ene.
+
+### Pendiente
+- **Victor:** enviar el correo a la tutora desde el Outlook de la U; confirmar la hora del sábado; decisiones abiertas (una interfaz por rol, protocolo con compañeros de fuera de Torvesa, ejemplos del manual, preguntas ciegas de la CP-05); ensayar el pitch.
+- **Diego:** llamada de 30 min para alinear; instalar las reglas del kit; Railway y rotación de la clave vieja; casos de prueba y prueba de uso desde el 23-dic.
+- **Claude:** preparar la reunión del sábado (lo que la tutora marque); borrador 6 el 29 y 30-dic con resultados reales, la oficina como centro, la Figura 12 con Devolver y los huecos H1 a H13.
