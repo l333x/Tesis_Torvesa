@@ -661,3 +661,10 @@ tags: [bitacora, informes, planificacion]
 - **Victor:** título, hora del sábado 26, qué correos van a la papelera, confirmar con Diego si se aplicó algún instrumento en Torvesa.
 - **Victor y Diego:** CP-01 a CP-03, CP-05 oficial y prueba de uso, hasta el 28-dic.
 - **Claude:** juntar los anexos; borrador 6 con tabla de cumplimiento de objetivos.
+
+### Segunda parte del 23-dic
+- **Diez tesis de la PUCE** que bajó Victor: leídas y medidas (total 89). Documento maestro v0.2 y tres fichas nuevas (Avila Lita, Gallardo, Saravia).
+- **Borrador 5 v0.7** (70 páginas): título aprobado, objetivo general con «Desarrollar», trabajos de titulación cercanos, Tabla 22 de cumplimiento de objetivos, límites del registro, regla para datos faltantes y menos puntos y coma. La v0.6 no se tocó.
+- **Diego:** documento de mejoras (cinco ajustes antes del 28, trabajo futuro, respuestas y orden de unión). Pruebas corridas en una copia limpia: API completa y cinco de seis de la prueba de concepto; la del panel se detiene por falta de datos.
+- **Anexo 7** en borrador y guía v0.2 para el tutor privado.
+- **Panel de Victor** rehecho con marca propia, agenda del calendario, gastos, pagos, hábitos, metas, skills y guías.
