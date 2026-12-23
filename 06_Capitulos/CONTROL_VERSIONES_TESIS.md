@@ -1,6 +1,6 @@
 ---
 titulo: "Control de versiones de la tesis (borradores completos)"
-actualizado: 2026-11-23
+actualizado: 2026-12-23
 tipo: referencia
 tags: [tesis, versiones, control]
 ---
@@ -21,6 +21,8 @@ tags: [tesis, versiones, control]
 | 4 (v0.1) | 2026-11-22 | 77 | I v0.5, II v0.4, III v0.5, IV v0.5, V–VI v0.4 | Priorización y backlog (Deberes de IR), DEC-24, validación desde el 30-nov, redacción sin rasgos de IA | `2026-11-22_Cambios_Borrador4.md` |
 | 4 (v0.2) | 2026-11-22 | 83 | I v0.6, II v0.5, III v0.6, IV v0.6, V–VI v0.5 | Cada sigla, código y término se explica en su primer uso; al inicio van el control de versiones, la lista de 37 siglas y códigos y el glosario de 17 términos | `2026-11-22_Cambios_Borrador4.md` |
 | 4 (v0.3) | 2026-11-23 | 84 | I v0.6, II v0.5, III v0.6, IV v0.7, V–VI v0.6 | Cifras del modelo financiero v0.3 y de la matriz v0.3: firma contada una vez, Premium 270, VAN 380, TIR 25 %, B/C 1,02, VAN Torvesa 13.755, 1 de 22 datos propios de Torvesa y aviso de la regla del 25 % (30,3 %) | `2026-11-23_Cambios_Excel_v0.3.md` |
+| 5 (v0.3 a v0.8) | 2026-12-10 a 2026-12-23 | 67 a 73 | Scripts en `fuentes_borrador5/` (`ajustes_v03.py` a `ajustes_v08.py`) | El detalle de cada una está en la bitácora semanal, del 10 al 23 de diciembre | `../11_Planificacion/Bitacora_Semanal.md` |
+| 5 (v0.9) | 2026-12-23 | 74 | `fuentes_borrador5/ajustes_v09.py` sobre la v0.8 | 45 de 512 párrafos: precio por escenario, funciones que faltan, ensayo 4 de los agentes, 30 y 33 por confirmar, OE4 como evaluación y forma | `2026-12-23_Cambios_v0.8_a_v0.9_v0.1.md` |
 
 ## Regla de claridad (desde la v0.2 del borrador 4)
 La tesis tiene que entenderse sin conocer el proyecto. Por eso:

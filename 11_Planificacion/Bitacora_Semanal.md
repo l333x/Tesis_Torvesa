@@ -682,3 +682,9 @@ tags: [bitacora, informes, planificacion]
 - **Skill `tesis-ups`:** guía nueva de evidencias y tres revisiones automáticas más.
 - Victor envió el correo a Diego.
 - Falta: armar el Anexo 14 con los resultados y preguntar a la tutora si la Tabla 4 (requisitos) pasa a un anexo, porque pidió un documento más corto.
+
+### Quinta parte del 23-dic
+- **Borrador 5 v0.9** (74 páginas; 45 de 512 párrafos nuevos o distintos; `ajustes_v09.py` sobre la v0.8, que no se tocó). Mismos títulos y números de tablas y figuras. Explica por qué el Premium da VAN positivo en los tres escenarios (cambia el precio), dice qué falta construir (RQ-03, RQ-14 y RQ-19), pasa la CP-05 al ensayo 4 y deja 30 colaboradores y 33 clientes como cifras por confirmar. Resumen en `06_Capitulos/2026-12-23_Cambios_v0.8_a_v0.9_v0.1`.
+- **Tutor privado:** guía v0.4 y marcos v0.3 con las páginas de la v0.9. Lo anterior quedó en la subcarpeta `anterior_v0.8` del Escritorio.
+- **Servidor de Railway:** sigue caído (404 el 23-dic).
+- **Falta:** confirmar con la gerencia los 30 y 33; casos de prueba y prueba de uso hasta el 28; preguntar a la tutora por la Tabla 4.

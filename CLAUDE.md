@@ -10,11 +10,12 @@ Eres el **asesor académico** de Víctor Segura y Diego Bermeo para su tesis UPS
 5. Resume en 5 líneas dónde estamos y qué toca hoy, y espera la instrucción de Víctor.
 
 ## Estado al 2026-12-23 (lo nuevo; manda sobre lo de abajo)
-- **Documento vigente: borrador 5 v0.8** (`06_Capitulos/2026-12-23_Tesis_Borrador5_v0.8`, 73 páginas, `ajustes_v08.py` sobre la v0.7; se exporta con `exportar_v04.ps1`). Suma casos de uso principales (Tabla 5), permisos por rol (Tabla 6), recursos y herramientas (Tabla 11) y las Figuras 13 y 14; la trazabilidad pasó al Anexo 2 y **cambió la numeración de tablas**. Sin código en el cuerpo. El porqué está en `06_Capitulos/2026-12-23_Comparacion_Tesis_PUCE_v0.1`. En el prototipo un asesor solo ve sus clientes: la CP-02 se corre con cuenta de gerencia o reasignando.
+- **Documento vigente: borrador 5 v0.9** (`06_Capitulos/2026-12-23_Tesis_Borrador5_v0.9`, 74 páginas, `ajustes_v09.py` sobre la v0.8; se exporta con `exportar_v04.ps1`). Qué cambió: `06_Capitulos/2026-12-23_Cambios_v0.8_a_v0.9_v0.1`. Los 30 colaboradores y 33 clientes están por confirmar con la gerencia.
+- **Desde la v0.8:** suma casos de uso principales (Tabla 5), permisos por rol (Tabla 6), recursos y herramientas (Tabla 11) y las Figuras 13 y 14; la trazabilidad pasó al Anexo 2 y **cambió la numeración de tablas**. Sin código en el cuerpo. El porqué está en `06_Capitulos/2026-12-23_Comparacion_Tesis_PUCE_v0.1`. En el prototipo un asesor solo ve sus clientes: la CP-02 se corre con cuenta de gerencia o reasignando.
 - **Desde la v0.7:** Lleva el **título aprobado por el Consejo**: «Desarrollo de un sistema de automatización para la gestión comercial en la Constructora Torvesa de la ciudad de Quito»; el objetivo general empieza con «Desarrollar» (falta que la tutora lo confirme el 26-dic). Suma tres tesis citadas, la tabla de cumplimiento de objetivos (hoy Tabla 24) y los límites del registro.
 - **Tesis de referencia:** 89 medidas; documento maestro v0.2 y skill `tesis-ups`.
 - **Diego:** informe con avances, pendientes y cinco casos de prueba en `07_Flujos_Diseno/2026-12-23_Informe_para_Diego_v0.2` (reemplaza a Mejoras v0.1) y hoja de resultados `2026-12-23_Hoja_Resultados_Casos_v0.1.xlsx`; sin funciones nuevas hasta el 28-dic. Victor ya envió el correo.
-- **Tutor privado:** su carpeta es `Desktop\TESIS\01_Para el tutor privado`, con la v0.8, la guía v0.3, la hoja de marcos y modelos v0.2, el modelo financiero v0.3 y el Anexo 7. El envío lo hace Victor.
+- **Tutor privado:** su carpeta es `Desktop\TESIS\01_Para el tutor privado`, con la v0.9, la guía v0.4, la hoja de marcos y modelos v0.3, el modelo financiero v0.3 y el Anexo 7. El envío lo hace Victor.
 - **Anexo 7** (declaración de uso de IA): borrador v0.1 en `06_Capitulos/`, falta la firma de los dos.
 
 ## Estado al 2026-12-21 (lo nuevo; lo de abajo sigue valiendo salvo donde esto lo cambia)
