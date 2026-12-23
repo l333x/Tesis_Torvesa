@@ -674,3 +674,11 @@ tags: [bitacora, informes, planificacion]
 - **Hoja de marcos y modelos v0.1** para el tutor privado, con la página de cada uno en la v0.7 y cuatro preguntas.
 - **Escritorio ordenado** sin borrar nada; el mapa de antes y ahora quedó en la carpeta TESIS del Escritorio.
 - Falta: respuesta de Diego, hora del sábado 26 con la tutora y saber si Torvesa firmó o llenó algún instrumento.
+
+### Cuarta parte del 23-dic
+- **Tesis de la PUCE (Avila Lita) leída completa** a pedido de Victor. Decisión: sin código en el cuerpo; sí cuadro de recursos, casos de uso principales, permisos por rol y capturas con una razón. Detalle en `06_Capitulos/2026-12-23_Comparacion_Tesis_PUCE_v0.1`.
+- **Borrador 5 v0.8** (73 páginas): Tablas 5, 6 y 11 nuevas, Figura 11 actualizada, Figuras 13 y 14 nuevas, trazabilidad al Anexo 2, Anexo 14 de evidencias y numeración revisada. La v0.7 no se tocó.
+- **Hallazgo:** la tesis decía que cualquiera atiende al cliente de otro asesor, y el prototipo solo deja a la gerencia consultarlo o reasignarlo. Se corrigió el texto. La CP-02 se corre con cuenta de gerencia o reasignando antes.
+- **Skill `tesis-ups`:** guía nueva de evidencias y tres revisiones automáticas más.
+- Victor envió el correo a Diego.
+- Falta: armar el Anexo 14 con los resultados y preguntar a la tutora si la Tabla 4 (requisitos) pasa a un anexo, porque pidió un documento más corto.
