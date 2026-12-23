@@ -650,3 +650,14 @@ tags: [bitacora, informes, planificacion]
 - **Victor:** enviar el correo a la tutora desde el Outlook de la U; confirmar la hora del sábado; decisiones abiertas (una interfaz por rol, protocolo con compañeros de fuera de Torvesa, ejemplos del manual, preguntas ciegas de la CP-05); ensayar el pitch.
 - **Diego:** llamada de 30 min para alinear; instalar las reglas del kit; Railway y rotación de la clave vieja; casos de prueba y prueba de uso desde el 23-dic.
 - **Claude:** preparar la reunión del sábado (lo que la tutora marque); borrador 6 el 29 y 30-dic con resultados reales, la oficina como centro, la Figura 12 con Devolver y los huecos H1 a H13.
+
+## 2026-12-23 (miércoles) · Tesis de referencia, borrador 5 v0.6 y panel de Victor
+- **Tesis de referencia:** 79 medidas (39 PUCE, 37 UPS, 3 UIDE); 47 llegan al 65 % de parecido. Documento maestro en `02_Fuentes/Tesis_Referencia/`; los PDF están en `F:\IA\tesis_referencia\pdf` (fuera de git). USFQ y UDLA no abrieron. Skill nueva: `tesis-ups`. Zotero no hace falta.
+- **Borrador 5 v0.6** (`06_Capitulos/2026-12-23_Tesis_Borrador5_v0.6`, 68 páginas; `ajustes_v06.py` sobre la v0.5, que no se tocó): separa lo hecho de lo que depende de Torvesa, declara que M1 y M3 no tienen línea base, responde las PO1 a PO4 y suma el Anexo 13 (manual). Guía de 2 páginas para el tutor privado.
+- **Hallazgo:** la Resolución 0398-028-2026-10-12 aprobó el tema como «**Desarrollo** de un sistema de automatización para la gestión comercial en la Constructora Torvesa **de la ciudad de Quito**». La tesis dice «Diseño…». Falta decidir.
+- **Panel de Victor** (artefacto privado Mg9eu5kL8zaeCCiC7VhoPV): tareas, fechas y contexto de las dos bóvedas.
+
+### Pendiente
+- **Victor:** título, hora del sábado 26, qué correos van a la papelera, confirmar con Diego si se aplicó algún instrumento en Torvesa.
+- **Victor y Diego:** CP-01 a CP-03, CP-05 oficial y prueba de uso, hasta el 28-dic.
+- **Claude:** juntar los anexos; borrador 6 con tabla de cumplimiento de objetivos.
