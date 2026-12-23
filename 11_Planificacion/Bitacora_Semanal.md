@@ -668,3 +668,9 @@ tags: [bitacora, informes, planificacion]
 - **Diego:** documento de mejoras (cinco ajustes antes del 28, trabajo futuro, respuestas y orden de unión). Pruebas corridas en una copia limpia: API completa y cinco de seis de la prueba de concepto; la del panel se detiene por falta de datos.
 - **Anexo 7** en borrador y guía v0.2 para el tutor privado.
 - **Panel de Victor** rehecho con marca propia, agenda del calendario, gastos, pagos, hábitos, metas, skills y guías.
+
+### Tercera parte del 23-dic
+- **Informe para Diego v0.2** (seis páginas): lo hecho, lo que falta, cinco ajustes y cinco casos de prueba con ejemplo. Va con una hoja de Excel para anotar resultados. El correo quedó en borrador con los dos adjuntos; lo envía Victor.
+- **Hoja de marcos y modelos v0.1** para el tutor privado, con la página de cada uno en la v0.7 y cuatro preguntas.
+- **Escritorio ordenado** sin borrar nada; el mapa de antes y ahora quedó en la carpeta TESIS del Escritorio.
+- Falta: respuesta de Diego, hora del sábado 26 con la tutora y saber si Torvesa firmó o llenó algún instrumento.

@@ -12,13 +12,14 @@ Eres el **asesor académico** de Víctor Segura y Diego Bermeo para su tesis UPS
 ## Estado al 2026-12-23 (lo nuevo; manda sobre lo de abajo)
 - **Documento vigente: borrador 5 v0.7** (`06_Capitulos/2026-12-23_Tesis_Borrador5_v0.7`, 70 páginas, `ajustes_v07.py` sobre la v0.6). Lleva el **título aprobado por el Consejo**: «Desarrollo de un sistema de automatización para la gestión comercial en la Constructora Torvesa de la ciudad de Quito»; el objetivo general empieza con «Desarrollar» (falta que la tutora lo confirme el 26-dic). Suma tres tesis citadas, la Tabla 22 (cumplimiento de objetivos) y los límites del registro.
 - **Tesis de referencia:** 89 medidas; documento maestro v0.2 y skill `tesis-ups`.
-- **Diego:** mejoras y respuestas en `07_Flujos_Diseno/2026-12-23_Mejoras_para_Diego_v0.1`; sin funciones nuevas hasta el 28-dic. El correo está en borrador en el Gmail vashrockstar0; lo revisa y envía Victor.
+- **Diego:** informe con avances, pendientes y cinco casos de prueba en `07_Flujos_Diseno/2026-12-23_Informe_para_Diego_v0.2` (reemplaza a Mejoras v0.1) y hoja de resultados `2026-12-23_Hoja_Resultados_Casos_v0.1.xlsx`; sin funciones nuevas hasta el 28-dic. El correo está en borrador en el Gmail vashrockstar0; lo revisa y envía Victor.
+- **Tutor privado:** su carpeta es `Desktop\TESIS\01_Para el tutor privado`, con la v0.7, la guía v0.2, la hoja de marcos y modelos v0.1, el modelo financiero v0.3 y el Anexo 7. El envío lo hace Victor.
 - **Anexo 7** (declaración de uso de IA): borrador v0.1 en `06_Capitulos/`, falta la firma de los dos.
 
 ## Estado al 2026-12-21 (lo nuevo; lo de abajo sigue valiendo salvo donde esto lo cambia)
 - **Documento vigente: borrador 5 v0.5** (`06_Capitulos/2026-12-21_Tesis_Borrador5_v0.5`, `ajustes_v05.py` sobre la v0.4). Ya no da por hecha la validación de dos semanas: casos de prueba + prueba de uso con 6 a 8 compañeros (22–28 dic) + protocolo listo para Torvesa; OE4 reescrito como propuesta a la tutora.
 - **Tutora:** revisa la v0.5 el fin de semana; **reunión el sábado 26-dic** (hora por confirmar). El correo con PDF y Word quedó como borrador en el Outlook de la U de Victor (cuenta est.ups; el conector de Outlook de Claude es la cuenta del trabajo, no la de la U).
-- **Diego:** recibió el kit (`07_Flujos_Diseno/2026-12-21_Kit_Diego/`, reglas R1–R12). Las preguntas ciegas de la CP-05 están solo en `Desktop\TESIS` y no se comparten ni se suben.
+- **Diego:** recibió el kit (`07_Flujos_Diseno/2026-12-21_Kit_Diego/`, reglas R1–R12). Las preguntas ciegas de la CP-05 están solo en `Desktop\TESIS\99_NO COMPARTIR` y no se comparten ni se suben.
 - **El centro de la tesis es la oficina de agentes y la bóveda**, no TEAMSLASH (base). Va al borrador 6.
 
 ## Estado al 2026-12-18
