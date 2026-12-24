@@ -23,6 +23,8 @@ tags: [tesis, versiones, control]
 | 4 (v0.3) | 2026-11-23 | 84 | I v0.6, II v0.5, III v0.6, IV v0.7, V–VI v0.6 | Cifras del modelo financiero v0.3 y de la matriz v0.3: firma contada una vez, Premium 270, VAN 380, TIR 25 %, B/C 1,02, VAN Torvesa 13.755, 1 de 22 datos propios de Torvesa y aviso de la regla del 25 % (30,3 %) | `2026-11-23_Cambios_Excel_v0.3.md` |
 | 5 (v0.3 a v0.8) | 2026-12-10 a 2026-12-23 | 67 a 73 | Scripts en `fuentes_borrador5/` (`ajustes_v03.py` a `ajustes_v08.py`) | El detalle de cada una está en la bitácora semanal, del 10 al 23 de diciembre | `../11_Planificacion/Bitacora_Semanal.md` |
 | 5 (v0.9) | 2026-12-23 | 74 | `fuentes_borrador5/ajustes_v09.py` sobre la v0.8 | 45 de 512 párrafos: precio por escenario, funciones que faltan, ensayo 4 de los agentes, 30 y 33 por confirmar, OE4 como evaluación y forma | `2026-12-23_Cambios_v0.8_a_v0.9_v0.1.md` |
+| 5 (v0.10) | 2026-12-23 | 75 | `fuentes_borrador5/ajustes_v10.py` sobre la v0.9 | Costos fijos y variables, punto de equilibrio y Tabla 19 de costo por empresa; las tablas 19 a 24 pasan a 20 a 25 | `2026-12-23_Costos_en_Tesis_de_Negocios_y_v0.10_v0.1.md` |
+| 5 (v0.11) | 2026-12-23 | 79 | `fuentes_borrador5/ajustes_v11.py` sobre la v0.10 | Fórmulas de VAN, TIR, B/C y recuperación; Tabla 17 (frente a contratar solo Claude) y Tabla 19 (flujo de caja); las tablas llegan a 27 | `2026-12-23_Cambios_v0.10_a_v0.11_v0.1.md` |
 
 ## Regla de claridad (desde la v0.2 del borrador 4)
 La tesis tiene que entenderse sin conocer el proyecto. Por eso:

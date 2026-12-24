@@ -688,3 +688,34 @@ tags: [bitacora, informes, planificacion]
 - **Tutor privado:** guía v0.4 y marcos v0.3 con las páginas de la v0.9. Lo anterior quedó en la subcarpeta `anterior_v0.8` del Escritorio.
 - **Servidor de Railway:** sigue caído (404 el 23-dic).
 - **Falta:** confirmar con la gerencia los 30 y 33; casos de prueba y prueba de uso hasta el 28; preguntar a la tutora por la Tabla 4.
+
+### Sexta parte del 23-dic
+- **Borrador 5 v0.10** (75 páginas, sobre la v0.9): costos fijos USD 186,51 y variables 36,74 al mes en Premium, punto de equilibrio en unos USD 216 de ingresos y Tabla 19 con el costo por empresa de 1 a 20 clientes. Cifras del modelo v0.3, sin supuestos nuevos. Las tablas 19 a 24 pasan a 20 a 25.
+- **Tesis de negocios:** conteo automático en 20 (14 comparables). VAN y TIR en 14, punto de equilibrio en 11, economías de escala en 2 y sin cálculo. Detalle en `06_Capitulos/2026-12-23_Costos_en_Tesis_de_Negocios_y_v0.10_v0.1`.
+- **Oficina en la PC (prueba):** `F:\IA\oficina_local`. Los agentes leen la bóveda sin poder cambiarla y no ven los datos de campo.
+- **Tutor privado:** su carpeta sigue con la v0.9 y sus hojas; pasa a la v0.10 cuando Victor la apruebe.
+
+### Séptima parte del 23-dic
+- **Borrador 5 v0.11** (79 páginas): fórmulas de VAN, TIR, B/C y recuperación con los valores reemplazados, flujo de caja (Tabla 19) y comparación con contratar solo Claude (Tabla 17). Detalle en `06_Capitulos/2026-12-23_Cambios_v0.10_a_v0.11_v0.1.md`.
+- **Oficina Vash:** `F:\IA\oficina_vash`, con su bóveda `F:\Obsidian\Oficina_Vash`, botón en el Escritorio, balance a las 20:00 y skill `oficina-vash`. Reemplaza a la prueba `oficina_local`. Es de Victor, no es parte del prototipo de la tesis.
+- **Falta:** que Victor lea la v0.11 y apruebe pasarla al tutor privado.
+
+### Octava parte del 23-dic
+- **Oficina Vash, fase 3:** 29 puestos en 10 áreas con políticas y procesos, reuniones con tope, varias tareas en un pedido, filtro legal, diario por persona y puente de solo lectura con la tesis. Sigue siendo de Victor y no es parte del prototipo.
+- **Primera revisión de la v0.11 hecha por la oficina** (8 hallazgos en los capítulos III a V, casos de prueba y coherencia de cifras). Está en `F:\Obsidian\Oficina_Vash\Entregas` (05 a 08). No se cambió el documento. Lo que conviene corregir antes del 26-dic:
+  - Cap. III cuenta como hecho un trabajo de campo que aún no se hace.
+  - Tabla 10: las filas suman 26 requisitos y la nota dice 27 (falta RQ-01). Comprobado.
+  - Nota de la Tabla 22: dice que la forma de medir «se acordó con la tutora», y el cambio a casos de prueba está por consultarse. Comprobado en el texto.
+  - TO-BE: dice que el sistema designa al responsable; la Tabla 7 dice que alguien pulsa «Tomar».
+  - OE2 anuncia VAN y TIR para Torvesa; solo está el VAN.
+  - Las cifras financieras coinciden en todas las partes.
+- **Falta:** que Victor diga cuáles entran, para armar la v0.12.
+
+### Novena parte del 23-dic (cierre)
+- **Oficina Vash, fases 6 y 7:** conversación con cada persona para corregirla, archivos adjuntos, transcripción de audio y video en la PC, memoria de cada jefatura con el trabajo de sus contratados, y pase a otra persona cuando el pedido no es de su oficio. Sigue siendo de Victor y no es parte del prototipo.
+- **Prueba con las 29 personas:** 27 tareas en 5 lotes, un trabajo en equipo y una reunión. Hay 23 encargos por aprobar; ninguno se aprobó.
+- **Lo que toca a la tesis:**
+  - Encargo 17, bloques del 24 al 26-dic: falta un espacio para redactar el cambio del OE4 que se lleva a la tutora.
+  - Encargo 40, preguntas del tribunal: el borrador del Anexo 7 no nombra a la oficina de agentes. Victor decide si se declara.
+- **Sin probar en la oficina:** niveles «A fondo» y «Máximo» con trabajo real, reunión larga con varias voces, PDF escaneado, PowerPoint y fotos HEIC. Las dos guías en PDF no explican todavía el chat ni los archivos.
+- **Para seguir el 24-dic:** 1) decidir qué hallazgos de la octava parte entran y armar la v0.12; 2) aprobar o devolver los encargos 17 y 40; 3) redactar el cambio del OE4; 4) confirmar la hora del sábado 26 con la tutora.
