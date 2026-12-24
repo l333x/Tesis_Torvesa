@@ -1,0 +1,31 @@
+FICHA DE UN CLIENTE INVENTADO (caso 2, el que va en la bóveda)
+Escribe después de los dos puntos, sin saltar de línea. Nada de nombres, teléfonos ni correos.
+La solicitud 2 es la más reciente. Fechas como 2026-12-24.
+tipo: Remodelación o Construcción residencial.
+estado: Nueva, En contacto, Cotizada, Ganada o Perdida.
+codigo: 301 si lo prepara Diego, 302 si lo prepara Victor.
+
+codigo:
+atiende_ahora:
+
+obra_1:
+tipo_1:
+fecha_1:
+estado_1:
+
+obra_2:
+tipo_2:
+fecha_2:
+estado_2:
+
+(cotizacion_de: 1 o 2, la solicitud que se cotizó. Rubros separados con punto y coma)
+cotizacion_de:
+cotizacion_version:
+cotizacion_fecha:
+cotizacion_rubros:
+
+(las tres notas, de la más antigua a la más nueva; una dice qué quedó pendiente)
+nota_1:
+nota_2:
+nota_3:
+seguimiento_fecha:
