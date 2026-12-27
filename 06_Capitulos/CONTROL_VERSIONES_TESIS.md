@@ -25,6 +25,8 @@ tags: [tesis, versiones, control]
 | 5 (v0.9) | 2026-12-23 | 74 | `fuentes_borrador5/ajustes_v09.py` sobre la v0.8 | 45 de 512 párrafos: precio por escenario, funciones que faltan, ensayo 4 de los agentes, 30 y 33 por confirmar, OE4 como evaluación y forma | `2026-12-23_Cambios_v0.8_a_v0.9_v0.1.md` |
 | 5 (v0.10) | 2026-12-23 | 75 | `fuentes_borrador5/ajustes_v10.py` sobre la v0.9 | Costos fijos y variables, punto de equilibrio y Tabla 19 de costo por empresa; las tablas 19 a 24 pasan a 20 a 25 | `2026-12-23_Costos_en_Tesis_de_Negocios_y_v0.10_v0.1.md` |
 | 5 (v0.11) | 2026-12-23 | 79 | `fuentes_borrador5/ajustes_v11.py` sobre la v0.10 | Fórmulas de VAN, TIR, B/C y recuperación; Tabla 17 (frente a contratar solo Claude) y Tabla 19 (flujo de caja); las tablas llegan a 27 | `2026-12-23_Cambios_v0.10_a_v0.11_v0.1.md` |
+| 5 (v0.12) | 2026-12-24 | 81 | `fuentes_borrador5/ajustes_v12.py` sobre la v0.11 | Estado de resultados, sensibilidad, TIR de Torvesa y coherencia; las tablas llegan a 29 | `2026-12-24_Cambios_v0.11_a_v0.12_v0.1.md` |
+| 5 (v0.13) | 2026-12-27 | 81 | `fuentes_borrador5/ajustes_v13.py` sobre la v0.12 | Justificación de la tasa de 15 % (Tapia García, 2019, nueva en referencias), fórmula del punto de equilibrio, estado al 27-dic, carta de Torvesa sin contradicción, 30 y 33 por confirmar en el cap. I y tablas cortas sin partir. Modelo financiero v0.4 con la hoja 11 Sensibilidad (mismas cifras) | Bitácora, 27-dic |
 
 ## Regla de claridad (desde la v0.2 del borrador 4)
 La tesis tiene que entenderse sin conocer el proyecto. Por eso:

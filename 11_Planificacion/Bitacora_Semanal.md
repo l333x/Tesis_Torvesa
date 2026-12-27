@@ -719,3 +719,31 @@ tags: [bitacora, informes, planificacion]
   - Encargo 40, preguntas del tribunal: el borrador del Anexo 7 no nombra a la oficina de agentes. Victor decide si se declara.
 - **Sin probar en la oficina:** niveles «A fondo» y «Máximo» con trabajo real, reunión larga con varias voces, PDF escaneado, PowerPoint y fotos HEIC. Las dos guías en PDF no explican todavía el chat ni los archivos.
 - **Para seguir el 24-dic:** 1) decidir qué hallazgos de la octava parte entran y armar la v0.12; 2) aprobar o devolver los encargos 17 y 40; 3) redactar el cambio del OE4; 4) confirmar la hora del sábado 26 con la tutora.
+
+## 2026-12-24 (jueves) · Revisión de lo de Diego, borrador 5 v0.12 y encargo del 25 al 28
+- **Repositorios de Diego:** revisados en copia limpia. API 14 de 14 pruebas; prueba de concepto 5 de 6 (la del panel pide SOL-0004, que solo está en su PC). Nueve PR abiertos sin conflictos. Railway sigue en 404. Lo último de código es del 23-dic; hoy subió la guía para Victor.
+- **CP-05:** el código congelado (`b0db67c`) es la última versión de `kit-cp05`. No se toca hasta la corrida.
+- **Borrador 5 v0.12** (81 páginas): estado de resultados (Tabla 19), sensibilidad con precio fijo (Tabla 22), TIR de Torvesa, cómo clasifica Iván y cuatro correcciones de coherencia. Las tablas llegan a la 29. Detalle en `06_Capitulos/2026-12-24_Cambios_v0.11_a_v0.12_v0.1.md`.
+- **Hallazgo financiero:** el VAN del Premium llega a cero con 9 horas de mantenimiento al mes en lugar de 7, o con un precio de USD 252.
+- **Oficinas:** se comparó la Oficina Vash con la de la tesis. No se suman agentes; tres funciones y RQ-03 quedan para después de la CP-05 (`07_Flujos_Diseno/2026-12-24_Comparacion_Oficinas_y_Modulos_v0.1`).
+- **Clase de UX:** evaluación heurística de Onerom lista (en el Escritorio, no va en la bóveda).
+
+### Pendiente
+- **Victor:** mandar el encargo a Diego, contestar sus siete preguntas, escribir las 10 preguntas de la CP-05, sus partes de los casos 1 y 2, leer la v0.12.
+- **Diego:** foto de la carta firmada del 29-sep. Si es válida, hay que corregir en la tesis la frase de que no hay constancia de la autorización.
+- **Decidir:** si el repositorio de la tesis pasa a privado; hoy es público.
+
+## 2026-12-27 (domingo) · Borrador 5 v0.13 y carpeta para el tutor privado
+- **Tutora:** la reunión del 26 no se hizo. Posible hoy, sin confirmar.
+- **Diego:** no hay nada nuevo en los repositorios desde el 23-dic ni en la bóveda desde el 24. Ningún resultado de los casos está subido. Railway en 404.
+- **Borrador 5 v0.13** (81 páginas, `ajustes_v13.py` sobre la v0.12): por qué la tasa es 15 %, fórmula del punto de equilibrio, estado al 27-dic y cifras por confirmar en el capítulo I.
+- **Carta de Torvesa:** está en el diseño aprobado del 29-sep y cubre encuestas, entrevistas, pruebas y uso académico de los datos. La copia de la bóveda no tiene firma. La tesis ya no dice que "no hay constancia": dice que falta acordar la fecha y recibir los datos. Falta ver la foto firmada.
+- **Modelo financiero v0.4:** suma la hoja 11 Sensibilidad con fórmulas. Mismas cifras, probado en las seis combinaciones de escenario y plan.
+- **Similitud local** (no es Turnitin): 5,5 % con seis palabras seguidas, casi todo del diseño aprobado. La UPS tiene Turnitin en el AVAC, hay que pedírselo a la tutora.
+- **Tutor privado:** carpeta `Desktop\TESIS\01_Para el tutor privado\2026-12-27_Para_tutor_privado` con la v0.13. El envío lo hace Victor, hasta el martes 29.
+- **Anexo 7 v0.2:** suma a Gemini, que hizo la Figura 2 y no estaba declarado.
+
+### Pendiente
+- **Victor:** siete respuestas a Diego, 10 preguntas de la CP-05, sus partes de los casos 1 y 2, personas para el caso 5; decidir si la revisión con agentes se declara en el Anexo 7.
+- **Diego:** foto de la carta, casos 2 y 3, solicitud D, CP-05, horas.
+- **Claude:** capítulo V con resultados, anexos, certificados y versión final (plan en `11_Planificacion/2026-12-27_Similitud_Pendientes_y_Plan_v0.1`).
