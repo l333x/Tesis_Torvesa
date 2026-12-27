@@ -57,7 +57,7 @@ def tobe2():
     f.t(8, 676, 'Las líneas punteadas son información que se consulta en la bóveda.', 18, G, 'start'); f.t(8, 706, 'El sistema no envía nada por su cuenta: la propuesta siempre la manda una persona.', 18, G, 'start'); return f
 def tobe3():
     f = Fig(424); P, w, h = carriles(f, 4, [('Plazo', 136), ('Seguimiento', 136), ('Cambio de/personal', 136)], 4, 236, 92)
-    T = [['Se cumple el plazo y/nadie contactó al cliente', 'El sistema recuerda/al encargado', 'El sistema avisa/a la gerencia', 'La gerencia reasigna/si hace falta'], ['Llega la fecha/de seguimiento', 'El sistema recuerda/al encargado', 'Habla con el cliente/y anota en la ficha', 'Fija otra fecha o cierra/con un motivo'], ['Un colaborador/deja la empresa', 'La gerencia/desactiva su cuenta', 'El sistema muestra/sus clientes abiertos', 'Pasan a otra persona/con toda su historia']]
+    T = [['Se cumple el plazo y/nadie contactó al cliente', 'El sistema recuerda/al encargado', 'El sistema avisa/a la gerencia', 'La gerencia reasigna/si hace falta'], ['Llega la fecha/de seguimiento', 'El sistema recuerda/al encargado', 'Habla con el cliente/y anota en la ficha', 'Fija otra fecha o cierra/con un motivo'], ['Un colaborador/deja la empresa', 'La gerencia/registra su salida', 'El sistema muestra/sus clientes abiertos', 'Pasan a otra persona/con toda su historia']]
     for r, x in enumerate(T):
         for c, a in enumerate(x):
             p = P(r, c); nodo(f, p, a, w, h, **({'f': '#FBF1E6', 'b': C} if c == 0 else {}))
@@ -65,8 +65,8 @@ def tobe3():
     return f
 def casosuso():
     f = Fig(770); f.o.append(f'<rect x="210" y="6" width="780" height="752" rx="6" fill="#fff" stroke="{N}" stroke-width="2.5"/>'); f.t(600, 32, 'Bóveda y oficina de agentes de Torvesa', 21, b=700)
-    A = {'Cliente': (90, 110), 'Encargado': (90, 420), 'Gerencia': (1110, 400), 'Servicio/de IA': (90, 690), 'Reloj/del sistema': (1110, 660)}
-    I = ['1. Enviar una/solicitud', '2. Recibir el aviso', '3. Registrar una/solicitud a mano', '4. Tomar y registrar/el contacto', '5. Consultar la historia/de un cliente', '6. Pedir una propuesta/a los agentes']; D = ['7. Ejercer derechos/sobre sus datos', '8. Ver el reporte/semanal', '9. Verificar/el registro', '10. Administrar/las cuentas', '11. Recordar solicitudes/sin atender', '12. Registrar cada/evento con su huella']
+    A = {'Cliente': (90, 110), 'Encargado': (90, 420), 'Dirección': (1110, 400), 'Servicio/de IA': (90, 690), 'Reloj/del sistema': (1110, 660)}
+    I = ['1. Enviar una/solicitud', '2. Recibir el aviso', '3. Registrar una/solicitud a mano', '4. Tomar y registrar/el contacto', '5. Consultar la historia/de un cliente', '6. Pedir una propuesta/a los agentes']; D = ['7. Ejercer derechos/sobre sus datos', '8. Ver el reporte/semanal', '9. Verificar/el registro', '10. Definir quién/atiende y aprueba', '11. Recordar solicitudes/sin atender', '12. Registrar cada/evento con su huella']
     pi = [(400, 118+i*118) for i in range(6)]; pd = [(800, 118+i*118) for i in range(6)]; rx, ry = 148, 44
     ln = lambda a, b: f.fl(a, b, punta=False, c=G)
     ln((130, 110), (pi[0][0]-rx, 118)); f.fl((130, 88), (230, 58), (640, 58), (690, 88), punta=False, c=G)
@@ -97,29 +97,38 @@ def componentes():
     f = Fig(620)
     def g(x, y, w, h, t, c=N): f.o.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="10" fill="#fff" stroke="{c}" stroke-width="2" stroke-dasharray="9 6"/>'); f.t(x+16, y+24, t, 20, c, 'start', 700)
     f.caja(6, 180, 150, 100, 'Cliente', f=N, tx='#fff', sz=21, gr=700)
-    g(196, 60, 256, 420, 'Entrada'); f.caja(216, 110, 216, 90, 'Página web/con el formulario'); f.caja(216, 230, 216, 100, 'Servidor: guarda/la solicitud y revisa/los permisos'); f.caja(216, 360, 216, 90, 'Avisos al equipo')
+    g(196, 60, 256, 420, 'Entrada'); f.caja(216, 110, 216, 90, 'Página web/con el formulario'); f.caja(216, 230, 216, 100, 'Servidor: guarda/la solicitud con/código y hora'); f.caja(216, 360, 216, 90, 'Avisos al equipo')
     g(500, 60, 690, 420, 'Memoria y trabajo diario', C); f.t(600, 28, 'El servidor, la bóveda y los agentes corren en la misma computadora. El servicio de IA es externo.', 19, G)
     f.caja(524, 110, 250, 210, 'Bóveda en Obsidian//fichas e historia/solicitudes/propuestas y plantillas', f='#F6E7D7', b=C, sz=19); f.caja(524, 356, 250, 94, 'Contactos: carpeta/aparte, la IA no la lee', f='#F8DEDC', b=R)
-    f.caja(866, 110, 300, 210, 'Oficina de agentes//Rita, Bruno, Hugo, Sara,/Iván, Celia, Lía y Tomás', f=N, tx='#fff', sz=20); f.caja(866, 356, 300, 94, 'Encargado y gerencia/preguntan, revisan y aprueban', f=C, tx='#fff', b=C)
+    f.caja(866, 110, 300, 210, 'Oficina de agentes//Natalia, Lucía, Sofía, Amalia,/Constancia, Prudencia, Eulalia,/Concordia y Fidelia', f=N, tx='#fff', sz=20); f.caja(866, 356, 300, 94, 'Dirección (3 a 5 personas)/pregunta, revisa y aprueba', f=C, tx='#fff', b=C)
     f.caja(866, 516, 300, 80, 'Servicio de IA: recibe/códigos, no nombres', f='#fff', b=G); f.caja(216, 516, 216, 80, 'Registro verificable/con huellas', f='#E2EFE5', b=N); f.caja(524, 516, 250, 80, 'Copias de respaldo en/otro disco y fuera', f='#fff', b=C)
     f.fl((156, 230), (178, 230), (178, 155), (213, 155)); f.fl((324, 200), (324, 227)); f.fl((324, 330), (324, 357)); f.fl((432, 265), (521, 265))
     f.fl((250, 330), (250, 345), (208, 345), (208, 540), (213, 540)); f.fl((774, 190), (863, 190)); f.fl((866, 240), (777, 240)); f.fl((1016, 356), (1016, 323)); f.fl((432, 405), (478, 405), (478, 496), (840, 496), (840, 405), (863, 405))
     f.fl((1166, 280), (1182, 280), (1182, 556), (1169, 556)); f.fl((649, 480), (649, 513), c=C); return f
 def recorrido():
-    f = Fig(236); w = 178
-    for i, (a, b) in enumerate([('1. Página web', 'el cliente llena/el formulario'), ('2. Servidor', 'código, hora/y huella'), ('3. Aviso', 'alguien la toma y/queda a cargo'), ('4. Bóveda', 'ficha del cliente,/sin sus contactos'), ('5. Agentes', 'propuesta sin/precios'), ('6. Gerencia', 'aprueba o/devuelve')]):
-        x = 6+i*202; u = i == 5; f.caja(x, 20, w, 150, '', f=C if u else N, b=C); f.t(x+w/2, 58, a, 21, '#fff', b=700); f.t(x+w/2, 116, b, 19, '#fff')
-        if i: f.fl((x-24, 95), (x-4, 95), c=C)
-    f.t(600, 208, 'Después de la aprobación, una persona envía la propuesta y el seguimiento queda en la misma ficha.', 19, G); return f
+    f = Fig(330); w = 178
+    for i, (a, b, h) in enumerate([('1. Página', 'el cliente llena/el formulario', 'HTML y/JavaScript'), ('2. Servidor', 'código, hora/y huella', 'Node.js y/PostgreSQL'), ('3. Aviso', 'alguien la toma y/queda a cargo', 'Slack'), ('4. Bóveda', 'ficha del cliente,/sin sus contactos', 'Python y/Obsidian'), ('5. Agentes', 'propuesta sin/precios', 'Python y/Claude'), ('6. Dirección', 'aprueba o/devuelve', 'Oficina de/agentes')]):
+        x = 6+i*202; u = i == 5; f.caja(x, 20, w, 140, '', f=C if u else N, b=C); f.t(x+w/2, 56, a, 21, '#fff', b=700); f.t(x+w/2, 110, b, 19, '#fff')
+        f.caja(x, 178, w, 76, h, f='#F6E7D7', b=C, sz=19)
+        if i: f.fl((x-24, 90), (x-4, 90), c=C)
+    f.t(6, 292, 'Arriba, qué pasa en cada paso. Abajo, la herramienta que lo hace. Después de aprobar, una persona envía la propuesta.', 19, G, 'start'); return f
+def candados():
+    f = Fig(300); w = 178
+    for i, a in enumerate(['1. La persona/escribe un/pedido', '2. Concordia/lo entiende/y lo reparte', '3. El agente usa/solo sus tareas/permitidas', '4. Se revisa que/no haya datos/ni precios', '5. El agente/propone una/respuesta', '6. Una persona/la revisa y/la aprueba']):
+        x = 6+i*202; u = i in (0, 5); f.caja(x, 20, w, 130, a, f=C if u else N, tx='#fff', b=C)
+        if i: f.fl((x-24, 85), (x-4, 85), c=C)
+    for i, a in ((1, 'Candado 1: la tarea/Si no le toca,/la deriva'), (2, 'Candado 2: la lista/La cierra el programa,/no la IA'), (3, 'Candado 3: la revisión/Antes y después/de usar la IA')):
+        x = 6+i*202+w/2; f.fl((x, 152), (x, 178), punta=False, c=C); f.t(x, 218, a, 18)
+    f.t(600, 280, 'Queda anotado qué agente trabajó y qué tipo de pedido fue, sin copiar el texto.', 18, G); return f
 def datos():
     f = Fig(520); f.caja(6, 170, 176, 110, 'Cliente/llena el formulario/y da su permiso', f=N, tx='#fff', b=C); f.caja(248, 170, 176, 110, 'Servidor/separa los datos/y pone un código', f=N, tx='#fff', b=C)
-    f.caja(530, 30, 240, 104, 'Carpeta de contactos/nombre, teléfono y/correo, sin IA', f='#F8DEDC', b=R); f.caja(530, 316, 240, 104, 'Bóveda/código, qué pide,/estado y propuestas', f='#F6E7D7', b=C); f.caja(960, 316, 234, 104, 'Servicio de IA/propone rubros/y preguntas', f='#fff', b=G); f.caja(960, 30, 234, 104, 'Equipo/cada quien ve/lo que su rol permite', f=C, tx='#fff', b=C)
+    f.caja(530, 30, 240, 104, 'Carpeta de contactos/nombre, teléfono y/correo, sin IA', f='#F8DEDC', b=R); f.caja(530, 316, 240, 104, 'Bóveda/código, qué pide,/estado y propuestas', f='#F6E7D7', b=C); f.caja(960, 316, 234, 104, 'Servicio de IA/propone rubros/y preguntas', f='#fff', b=G); f.caja(960, 30, 234, 104, 'Dirección/consulta, revisa/y aprueba', f=C, tx='#fff', b=C)
     f.fl((182, 225), (245, 225)); f.fl((424, 225), (478, 225), (478, 82), (527, 82)); f.fl((478, 225), (478, 368), (527, 368)); f.fl((770, 350), (957, 350)); f.fl((957, 394), (773, 394)); f.fl((770, 82), (957, 82)); f.fl((650, 316), (650, 225), (1040, 225), (1040, 137))
     for x, y, n in ((478, 225, 1), (864, 350, 2), (864, 225, 3), (1160, 225, 4)): f.pt(x, y, n, N)
     f.fl((1160, 316), (1160, 243), punta=False, d=True, c=C); f.fl((1160, 208), (1160, 137), d=True, c=C)
-    for i, a in enumerate(['1  Separa los contactos y limpia el texto', '2  Si halla un dato personal, no lo envía', '3  Muestra según los permisos de cada rol', '4  Una persona aprueba antes de enviar']): f.t(10+(i % 2)*600, 462+(i//2)*34, a, 19, G, 'start')
+    for i, a in enumerate(['1  Separa los contactos y limpia el texto', '2  Si halla un dato personal, no lo envía', '3  Se abre solo en esa computadora', '4  Una persona aprueba antes de enviar']): f.t(10+(i % 2)*600, 462+(i//2)*34, a, 19, G, 'start')
     return f
-F = dict(asis=asis, tobe1=tobe1, tobe2=tobe2, tobe3=tobe3, casosuso=casosuso, modelo=modelo, componentes=componentes, recorrido=recorrido, datos=datos)
+F = dict(asis=asis, tobe1=tobe1, tobe2=tobe2, tobe3=tobe3, casosuso=casosuso, modelo=modelo, componentes=componentes, recorrido=recorrido, candados=candados, datos=datos)
 if __name__ == '__main__':
     d = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'figuras')
     with sync_playwright() as pw:

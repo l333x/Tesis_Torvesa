@@ -777,3 +777,8 @@ tags: [bitacora, informes, planificacion]
 - **Borrador 6 v0.1** (88 páginas, 38 tablas, 14 figuras): reescritura pedida por Victor tras leer hasta la hoja 30. Cambios en `06_Capitulos/2026-12-27_Cambios_Borrador5_a_6_v0.1.md`.
 - **Nueva forma de editar la tesis:** `06_Capitulos/tesis_fuente/` (un `.md` por capítulo, `LEEME.md` con el mapa). Los scripts `ajustes_v*.py` ya no se usan.
 - **Falta:** que Victor lo lea desde la hoja 30 y que la tutora confirme los objetivos. Sin subir a GitHub.
+
+### Sexta parte del 27-dic
+- **Borrador 6 v0.2** (97 páginas, 46 tablas, 14 figuras) con las correcciones de Victor a la v0.1: `06_Capitulos/2026-12-27_Cambios_v0.1_a_v0.2.md`. Decisiones: oficina sin claves para 3 a 5 personas, roles solo para empresas grandes, computadora propia primero y servidor por etapas, B/C 1,17 con la fórmula de libro, nicho de 238 constructoras.
+- **Para la sesión con Diego:** `07_Flujos_Diseno/2026-12-27_Sesion_con_Diego/` (cambios a la página, la oficina y la bóveda, y lo que falta para el capítulo V).
+- **Falta:** cambios de Diego, capturas nuevas, resultados de los casos y revisar los anexos que hablan de cuentas con rol.

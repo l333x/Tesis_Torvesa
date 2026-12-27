@@ -72,6 +72,25 @@ def tabla(b):
             tr.append(tc)
         t.append(tr)
     return t
+def formula(s):
+    """@formula: frac{a}{b}, x_1, x^2, (1+i)^1. Letra normal, no cursiva."""
+    esc = lambda t: t.replace('&', '&amp;').replace('<', '&lt;')
+    R = lambda t: f'<m:r><m:rPr><m:sty m:val="p"/></m:rPr><w:rPr><w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/><w:sz w:val="22"/></w:rPr><m:t xml:space="preserve">{esc(t)}</m:t></m:r>' if t else ''
+    def grupo(s, i):
+        n, j = 1, i+1
+        while n: n += {'{': 1, '}': -1}.get(s[j], 0); j += 1
+        return s[i+1:j-1], j
+    def f(s):
+        o, i, t = '', 0, ''
+        while i < len(s):
+            if s.startswith('frac{', i): a, j = grupo(s, i+4); b, i = grupo(s, j); o += R(t) + f'<m:f><m:num>{f(a)}</m:num><m:den>{f(b)}</m:den></m:f>'; t = ''; continue
+            m = re.match(r'(\([^()]*\)|[A-Za-z]+)([_^])(\w)', s[i:])
+            if m and not (t and t[-1].isalpha()):
+                k, x = ('sSub', 'sub') if m[2] == '_' else ('sSup', 'sup'); o += R(t) + f'<m:{k}><m:e>{R(m[1])}</m:e><m:{x}>{R(m[3])}</m:{x}></m:{k}>'; t = ''; i += m.end(); continue
+            t += s[i]; i += 1
+        return o + R(t)
+    M = 'xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math"'
+    return parse_xml(f'<w:p {nsdecls("w")} {M}><w:pPr><w:keepLines/><w:spacing w:before="80" w:after="120" w:line="240" w:lineRule="auto"/><w:jc w:val="center"/></w:pPr><m:oMathPara><m:oMathParaPr><m:jc m:val="center"/></m:oMathParaPr><m:oMath>{f(s.replace("-", "−"))}</m:oMath></m:oMathPara></w:p>')
 def imagen(f):
     from PIL import Image
     f = os.path.join(AQUI, 'figuras', f); a, h = Image.open(f).size; W, H = 5400000, 7300000
@@ -94,6 +113,7 @@ for k in txt:
             c, t, f = [x.strip() for x in b[8:].split('|')]; p = nuevo('rf'); run(p, f'Figura {nF[c]}. ', b=True, sz=20); run(p, t, i=True, sz=20); p.pPr.insert(1, OxmlElement('w:keepNext')); poner(p, des)
             p = imagen(f); p.pPr.insert(0, OxmlElement('w:keepNext')); poner(p, des)
         elif b.startswith('{'): poner(tabla(b), des); poner(nuevo('vacio'), des)
+        elif b.startswith('@formula '): poner(formula(b[9:].strip()), des)
         elif b.startswith('@ecuacion '): poner(copy.deepcopy(EQ[int(b[10:])]), des)
         elif b.startswith('*Nota.*'): poner(nuevo('nota', b, 20), des)
         elif b.startswith('- '): poner(nuevo('vin', '• ' + b[2:]), des)
