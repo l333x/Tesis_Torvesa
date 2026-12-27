@@ -27,6 +27,7 @@ tags: [tesis, versiones, control]
 | 5 (v0.11) | 2026-12-23 | 79 | `fuentes_borrador5/ajustes_v11.py` sobre la v0.10 | Fórmulas de VAN, TIR, B/C y recuperación; Tabla 17 (frente a contratar solo Claude) y Tabla 19 (flujo de caja); las tablas llegan a 27 | `2026-12-23_Cambios_v0.10_a_v0.11_v0.1.md` |
 | 5 (v0.12) | 2026-12-24 | 81 | `fuentes_borrador5/ajustes_v12.py` sobre la v0.11 | Estado de resultados, sensibilidad, TIR de Torvesa y coherencia; las tablas llegan a 29 | `2026-12-24_Cambios_v0.11_a_v0.12_v0.1.md` |
 | 5 (v0.13) | 2026-12-27 | 81 | `fuentes_borrador5/ajustes_v13.py` sobre la v0.12 | Justificación de la tasa de 15 % (Tapia García, 2019, nueva en referencias), fórmula del punto de equilibrio, estado al 27-dic, carta de Torvesa sin contradicción, 30 y 33 por confirmar en el cap. I y tablas cortas sin partir. Modelo financiero v0.4 con la hoja 11 Sensibilidad (mismas cifras) | Bitácora, 27-dic |
+| 5 (v0.14) | 2026-12-27 | 82 | `fuentes_borrador5/ajustes_v14.py` sobre la v0.13 | Tabla 17 con dos proveedores de Ecuador, hora de mercado, valor de una obra frente al INEC, Figura 13 nueva (la 13 y la 14 pasan a 14 y 15), límite hallado en la protección de datos y cuatro referencias. Mismas cifras del modelo | Bitácora, 27-dic, segunda parte |
 
 ## Regla de claridad (desde la v0.2 del borrador 4)
 La tesis tiene que entenderse sin conocer el proyecto. Por eso:

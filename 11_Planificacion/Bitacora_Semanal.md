@@ -747,3 +747,11 @@ tags: [bitacora, informes, planificacion]
 - **Victor:** siete respuestas a Diego, 10 preguntas de la CP-05, sus partes de los casos 1 y 2, personas para el caso 5; decidir si la revisión con agentes se declara en el Anexo 7.
 - **Diego:** foto de la carta, casos 2 y 3, solicitud D, CP-05, horas.
 - **Claude:** capítulo V con resultados, anexos, certificados y versión final (plan en `11_Planificacion/2026-12-27_Similitud_Pendientes_y_Plan_v0.1`).
+
+### Segunda parte del 27-dic
+- **Borrador 5 v0.14** (82 páginas, `ajustes_v14.py`): dos proveedores de Ecuador en la Tabla 17 (Blue Nova 7.364 y NM Tech Studio 19.000 a tres años), hora de mercado, valor de una obra frente al INEC, Figura 13 con el recorrido de los datos (la 13 y la 14 pasan a 14 y 15) y el límite de protección de datos. Las cifras del modelo no cambian.
+- **Prueba de datos (ficticios) en la versión de Diego:** una dirección o el nombre de otra persona en la descripción llegan a la IA, y un contacto borrado a mano vuelve a crearse. Corrección probada en una copia; entra después de la CP-05.
+- **Oficina de Diego:** parche con pestañas Estado y Conexiones, vistas previas, notas, modo oscuro y claro, y 3 clics como máximo. Está en `Desktop\TESIS\02_Para_Diego\2026-12-27_Kit_Diego_v0.2`. **No se sube aquí:** es código de un repositorio privado.
+- **IA y similitud en páginas externas:** Scribbr, 5 fragmentos, 0 % IA; Google, 14 frases exactas, ninguna encontrada. No es Turnitin.
+- **n8n (pedido de Victor):** se probará la edición Community, gratis e instalada en la PC, para registrar lo que llega por WhatsApp o teléfono (RQ-03). Sin instalar y sin probar; no va en la tesis hasta tener resultado. Plan en el informe de Diego v0.3, sección 5.
+- **Falta decidir:** si el repositorio de la tesis pasa a privado y cuándo se sube.
