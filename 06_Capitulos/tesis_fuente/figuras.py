@@ -100,7 +100,7 @@ def componentes():
     g(196, 60, 256, 420, 'Entrada'); f.caja(216, 110, 216, 90, 'Página web/con el formulario'); f.caja(216, 230, 216, 100, 'Servidor: guarda/la solicitud con/código y hora'); f.caja(216, 360, 216, 90, 'Avisos al equipo')
     g(500, 60, 690, 420, 'Memoria y trabajo diario', C); f.t(600, 28, 'El servidor, la bóveda y los agentes corren en la misma computadora. El servicio de IA es externo.', 19, G)
     f.caja(524, 110, 250, 210, 'Bóveda en Obsidian//fichas e historia/solicitudes/propuestas y plantillas', f='#F6E7D7', b=C, sz=19); f.caja(524, 356, 250, 94, 'Contactos: carpeta/aparte, la IA no la lee', f='#F8DEDC', b=R)
-    f.caja(866, 110, 300, 210, 'Oficina de agentes//Natalia, Lucía, Sofía, Amalia,/Constancia, Prudencia, Eulalia,/Concordia y Fidelia', f=N, tx='#fff', sz=20); f.caja(866, 356, 300, 94, 'Dirección (3 a 5 personas)/pregunta, revisa y aprueba', f=C, tx='#fff', b=C)
+    f.caja(866, 110, 300, 210, 'Oficina de agentes//Concordia, Natalia, Clemencia,/Lucía, Sofía, Amalia, Fidelia,/Constancia, Prudencia y Eulalia', f=N, tx='#fff', sz=20); f.caja(866, 356, 300, 94, 'Dirección (3 a 5 personas)/pregunta, revisa y aprueba', f=C, tx='#fff', b=C)
     f.caja(866, 516, 300, 80, 'Servicio de IA: recibe/códigos, no nombres', f='#fff', b=G); f.caja(216, 516, 216, 80, 'Registro verificable/con huellas', f='#E2EFE5', b=N); f.caja(524, 516, 250, 80, 'Copias de respaldo en/otro disco y fuera', f='#fff', b=C)
     f.fl((156, 230), (178, 230), (178, 155), (213, 155)); f.fl((324, 200), (324, 227)); f.fl((324, 330), (324, 357)); f.fl((432, 265), (521, 265))
     f.fl((250, 330), (250, 345), (208, 345), (208, 540), (213, 540)); f.fl((774, 190), (863, 190)); f.fl((866, 240), (777, 240)); f.fl((1016, 356), (1016, 323)); f.fl((432, 405), (478, 405), (478, 496), (840, 496), (840, 405), (863, 405))
@@ -128,7 +128,19 @@ def datos():
     f.fl((1160, 316), (1160, 243), punta=False, d=True, c=C); f.fl((1160, 208), (1160, 137), d=True, c=C)
     for i, a in enumerate(['1  Separa los contactos y limpia el texto', '2  Si halla un dato personal, no lo envía', '3  Se abre solo en esa computadora', '4  Una persona aprueba antes de enviar']): f.t(10+(i % 2)*600, 462+(i//2)*34, a, 19, G, 'start')
     return f
-F = dict(asis=asis, tobe1=tobe1, tobe2=tobe2, tobe3=tobe3, casosuso=casosuso, modelo=modelo, componentes=componentes, recorrido=recorrido, candados=candados, datos=datos)
+def dospaginas():
+    f = Fig(720)
+    for y, h, a, c in ((10, 470, 'Oficina central (dirección)', L), (500, 170, 'Atención al cliente (001, 002, 003)', '#F6E7D7')): f.o.append(f'<rect x="230" y="{y}" width="964" height="{h}" rx="12" fill="{c}"/>'); f.t(248, y+26, a, 19, G, 'start', 700)
+    k = dict(f='#fff', b=N)
+    f.caja(6, 80, 176, 90, 'Cliente/llena el formulario', f=N, tx='#fff'); f.caja(262, 80, 190, 90, 'Natalia/recibe al cliente', **k); f.caja(540, 80, 250, 90, 'Concordia, jefa central/reparte y junta el reporte', f=N, tx='#fff'); f.caja(960, 80, 210, 90, 'Gerencia/lee y encarga', f=C, tx='#fff', b=C)
+    f.caja(540, 226, 250, 90, 'Ayudantes temporales/una tarea cada uno', **k); f.caja(540, 372, 250, 90, 'Bóveda/notas con su fuente', f='#F6E7D7', b=C); f.caja(262, 372, 190, 90, 'Clemencia/recibe al personal', **k)
+    f.caja(540, 550, 250, 96, 'Encargado 001/habla con el cliente y/anota lo que dijo', **k); f.caja(6, 550, 176, 96, 'Cliente/pregunta o pide/un cambio', f=N, tx='#fff')
+    f.fl((182, 125), (258, 125)); f.fl((452, 112), (536, 112)); f.fl((790, 112), (956, 112)); f.t(873, 94, 'reporte', 18); f.fl((665, 170), (665, 222)); f.fl((665, 316), (665, 368))
+    f.fl((1130, 170), (1130, 580), (794, 580)); f.t(970, 562, 'caso con lo necesario', 18); f.fl((540, 622), (186, 622)); f.fl((182, 580), (536, 580), c=C)
+    f.fl((700, 550), (700, 490), (357, 490), (357, 466), c=C); f.fl((452, 417), (496, 417), (496, 146), (536, 146), c=C); f.t(380, 350, 'lo que dijo', 18, C)
+    f.fl((790, 417), (850, 417), (850, 622), (794, 622), c=C); f.t(864, 440, 'si la bóveda lo sabe', 18, C, 'start'); f.fl((790, 148), (956, 148), c=C); f.t(873, 170, 'si no, decide', 18, C)
+    f.t(6, 700, 'Azul: la ida del caso. Naranja: la vuelta, cuando el cliente responde.', 19, G, 'start'); return f
+F = dict(dospaginas=dospaginas, asis=asis, tobe1=tobe1, tobe2=tobe2, tobe3=tobe3, casosuso=casosuso, modelo=modelo, componentes=componentes, recorrido=recorrido, candados=candados, datos=datos)
 if __name__ == '__main__':
     d = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'figuras')
     with sync_playwright() as pw:

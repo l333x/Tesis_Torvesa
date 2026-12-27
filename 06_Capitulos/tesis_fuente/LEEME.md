@@ -15,7 +15,7 @@ Si Victor edita el Word, sus cambios se pasan primero a estos `.md`.
 | `06_Cap5.md` | Prototipo, casos CP-01 a CP-03, resultados, metas, zonas de tolerancia, prueba de uso, cumplimiento, limitaciones |
 | `07_Cap6.md` | Conclusiones por objetivo, respuestas a las preguntas, recomendaciones |
 | `08_Referencias.md`, `09_Anexos.md` | Una referencia o un anexo por párrafo |
-| `figuras.py` | Dibuja 10 figuras; las otras 4 son capturas o imágenes en `figuras/` |
+| `figuras.py` | Dibuja 11 figuras; las otras 6 son capturas o imágenes en `figuras/` |
 
 ## Cómo se hace un cambio
 1. `grep -n "palabra" 0*.md` y leer solo ese párrafo.
@@ -42,7 +42,7 @@ Python: `F:\IA\venvs\tesis_rag\Scripts\python.exe`. `construir.py` necesita `../
 - No se escribe: 15 minutos, cotización, vendedor, asesor, plataforma, "divide la jornada", ni se manda al lector a otro capítulo.
 - Se escribe: propuesta, encargado, colaborador, responsable. El plazo lo fija la gerencia.
 - Se escribe en primera persona: nosotros, nuestro proyecto. No "este trabajo" ni "los autores".
-- La oficina se presenta sin usuarios ni roles, para 3 a 5 personas de dirección. Los roles solo se proponen para empresas grandes.
+- La oficina central se presenta sin usuarios ni roles, para 3 a 5 personas de dirección. Los encargados usan la página de atención al cliente con su número (001, 002, 003). Los roles solo se proponen para empresas grandes.
 - Notas de tablas y figuras: una línea. Lo que haya que explicar va en el texto.
 - Fórmulas: `@formula VAN = frac{a}{b}` (se escriben con x_1 y (1+i)^2).
 - El resumen no lleva VAN ni TIR. Los objetivos van en una línea, sin paréntesis.

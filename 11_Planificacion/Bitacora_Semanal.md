@@ -782,3 +782,9 @@ tags: [bitacora, informes, planificacion]
 - **Borrador 6 v0.2** (97 páginas, 46 tablas, 14 figuras) con las correcciones de Victor a la v0.1: `06_Capitulos/2026-12-27_Cambios_v0.1_a_v0.2.md`. Decisiones: oficina sin claves para 3 a 5 personas, roles solo para empresas grandes, computadora propia primero y servidor por etapas, B/C 1,17 con la fórmula de libro, nicho de 238 constructoras.
 - **Para la sesión con Diego:** `07_Flujos_Diseno/2026-12-27_Sesion_con_Diego/` (cambios a la página, la oficina y la bóveda, y lo que falta para el capítulo V).
 - **Falta:** cambios de Diego, capturas nuevas, resultados de los casos y revisar los anexos que hablan de cuentas con rol.
+
+### Séptima parte del 27-dic
+- **Jefa central y dos páginas** (pedido de Victor): Concordia recibe cada caso, contrata ayudantes temporales y entrega el reporte a la gerencia. El personal (001, 002, 003) usa una página aparte y Clemencia recibe lo que responde el cliente. Probado en una copia con la IA real y dos solicitudes ficticias.
+- **Para Diego:** informe, texto por partes para su IA y versión instalable v0.3 (solo en el Escritorio, no se sube).
+- **Borrador 6 v0.3** (101 páginas): `06_Capitulos/2026-12-27_Cambios_v0.2_a_v0.3.md`.
+- **Falta:** que Diego lo integre en una rama nueva, probar Slack real, correr `prueba_panel.py` y las pruebas del servidor, y decidir si la CP-05 se corre antes o después de este cambio.
