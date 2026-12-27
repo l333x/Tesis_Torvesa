@@ -30,6 +30,7 @@ tags: [tesis, versiones, control]
 | 5 (v0.14) | 2026-12-27 | 82 | `fuentes_borrador5/ajustes_v14.py` sobre la v0.13 | Tabla 17 con dos proveedores de Ecuador, hora de mercado, valor de una obra frente al INEC, Figura 13 nueva (la 13 y la 14 pasan a 14 y 15), límite hallado en la protección de datos y cuatro referencias. Mismas cifras del modelo | Bitácora, 27-dic, segunda parte |
 | 5 (v0.15) | 2026-12-27 | 85 | `fuentes_borrador5/ajustes_v15.py` sobre la v0.14 | Qué separa a un agente de un flujo, agentes en empresas pequeñas y en la construcción, orden de lo desarrollado, instalación en una sola computadora con costos y consumo de la IA, y ocho referencias. Misma numeración de tablas y figuras |
 | 6 (v0.1) | 2026-12-27 | 88 | `tesis_fuente/0*.md` | Reescritura: bóveda y oficina de agentes al centro, TEAMSLASH como antecedente, sin 15 minutos ni cotización | `2026-12-27_Cambios_Borrador5_a_6_v0.1.md` |
+| **B6 v0.2** | 2026-12-27 | `2026-12-27_Tesis_Borrador6_v0.2` (97 páginas). Correcciones de Victor a la v0.1, ver `2026-12-27_Cambios_v0.1_a_v0.2.md` | Vigente |  |  |
 
 ## Regla de claridad (desde la v0.2 del borrador 4)
 La tesis tiene que entenderse sin conocer el proyecto. Por eso:
