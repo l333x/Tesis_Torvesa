@@ -772,3 +772,8 @@ tags: [bitacora, informes, planificacion]
 - **Método de análisis propuesto:** benchmarking; Porter y VRIO no entran.
 - **Carta de Torvesa v0.2** con el título aprobado, en `Desktop\TESIS\02_Para_Diego\2026-12-27_Carta_Torvesa`. Firma hasta el miércoles 30 (el viernes 1 es feriado). La envía Victor.
 - **La tesis no se tocó:** Victor la revisa primero; los cambios propuestos están en la revisión como jurado.
+
+### Quinta parte del 27-dic
+- **Borrador 6 v0.1** (88 páginas, 38 tablas, 14 figuras): reescritura pedida por Victor tras leer hasta la hoja 30. Cambios en `06_Capitulos/2026-12-27_Cambios_Borrador5_a_6_v0.1.md`.
+- **Nueva forma de editar la tesis:** `06_Capitulos/tesis_fuente/` (un `.md` por capítulo, `LEEME.md` con el mapa). Los scripts `ajustes_v*.py` ya no se usan.
+- **Falta:** que Victor lo lea desde la hoja 30 y que la tutora confirme los objetivos. Sin subir a GitHub.
