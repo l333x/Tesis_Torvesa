@@ -10,11 +10,13 @@ Eres el **asesor académico** de Víctor Segura y Diego Bermeo para su tesis UPS
 5. Resume en 5 líneas dónde estamos y qué toca hoy, y espera la instrucción de Víctor.
 
 ## Estado al 2026-12-27 (manda sobre lo de abajo)
-- **Documento vigente: borrador 5 v0.14** (`06_Capitulos/2026-12-27_Tesis_Borrador5_v0.14`, 82 páginas, `ajustes_v14.py`): proveedores de Ecuador en la Tabla 17 y Figura 13 nueva (**la 13 y la 14 pasan a 14 y 15**). Al tutor privado va esta y no la v0.13.
-- **n8n:** Victor quiere probar la edición Community (gratis, en la PC) en el prototipo. Uso propuesto: registrar WhatsApp y teléfono (RQ-03), después de los casos 1 a 4. No está instalado ni probado y no se menciona en la tesis. Plan en `07_Flujos_Diseno/2026-12-27_Kit_Diego_v0.2/00_Informe_para_Diego_v0.3.md`.
+- **Documento vigente: borrador 5 v0.15** (`06_Capitulos/2026-12-27_Tesis_Borrador5_v0.15`, 85 páginas, `ajustes_v15.py`): agente y flujo, mercado de agentes, orden de lo desarrollado e instalación en una sola computadora. Misma numeración de tablas y figuras que la v0.14. Es la que va al tutor privado.
+- **Se presenta la oficina conectada a la bóveda** (TEAMSLASH queda como el servidor de atrás). Versión instalable y video: solo en `Desktop\TESIS`; no se suben aquí. Flujos, costos y negocio en `07_Flujos_Diseno/2026-12-27_Oficina_y_Boveda/`.
+- Anterior: **borrador 5 v0.14** (`06_Capitulos/2026-12-27_Tesis_Borrador5_v0.14`, 82 páginas, `ajustes_v14.py`): proveedores de Ecuador en la Tabla 17 y Figura 13 nueva (**la 13 y la 14 pasan a 14 y 15**).
+- **n8n:** aplazado por Victor el 27-dic. Quiere probar la edición Community (gratis, en la PC) en el prototipo. Uso propuesto: registrar WhatsApp y teléfono (RQ-03), después de los casos 1 a 4. No está instalado ni probado y no se menciona en la tesis. Plan en `07_Flujos_Diseno/2026-12-27_Kit_Diego_v0.2/00_Informe_para_Diego_v0.3.md`.
 - **Mejoras de la oficina de Diego:** el parche está solo en `Desktop\TESIS\02_Para_Diego`; no se sube a este repositorio, que es público.
 - Anterior: **borrador 5 v0.13** (`06_Capitulos/2026-12-27_Tesis_Borrador5_v0.13`, 81 páginas, `ajustes_v13.py`), 29 tablas. Modelo financiero v0.4 (mismas cifras, suma la hoja 11 Sensibilidad).
-- **Tutor privado:** recibe la v0.14 hasta el martes 29-dic. Entrega a la tutora: lunes 4-ene. La reunión del 26 no se hizo.
+- **Tutor privado:** recibe la v0.15 hasta el martes 29-dic. Entrega a la tutora: lunes 4-ene. La reunión del 26 no se hizo.
 - **Faltan todos los resultados de los casos 1 a 5.** Plan por persona en `11_Planificacion/2026-12-27_Similitud_Pendientes_y_Plan_v0.1.md`.
 
 ## Estado al 2026-12-23 (lo nuevo; manda sobre lo de abajo)

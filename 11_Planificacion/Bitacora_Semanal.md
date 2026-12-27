@@ -755,3 +755,11 @@ tags: [bitacora, informes, planificacion]
 - **IA y similitud en páginas externas:** Scribbr, 5 fragmentos, 0 % IA; Google, 14 frases exactas, ninguna encontrada. No es Turnitin.
 - **n8n (pedido de Victor):** se probará la edición Community, gratis e instalada en la PC, para registrar lo que llega por WhatsApp o teléfono (RQ-03). Sin instalar y sin probar; no va en la tesis hasta tener resultado. Plan en el informe de Diego v0.3, sección 5.
 - **Falta decidir:** si el repositorio de la tesis pasa a privado y cuándo se sube.
+
+### Tercera parte del 27-dic
+- **Borrador 5 v0.15** (85 páginas, `ajustes_v15.py`): qué separa a un agente de un flujo, agentes en empresas pequeñas y en la construcción, orden de lo desarrollado, instalación en una sola computadora con costos y consumo de la IA. Ocho referencias nuevas. **No cambia la numeración de tablas ni de figuras.**
+- **Versión instalable de la oficina:** formulario, servidor, bóveda y agentes en una sola computadora, sin Railway. Probada en carpeta limpia, con IA real, sin internet, y con respaldo y restauración. Está en `Desktop\TESIS\02_Para_Diego\2026-12-27_Oficina_instalable_v0.1` (zip, parche v2 que reemplaza al anterior, y nota). **No se sube aquí:** es código de repositorios privados. No se probó en la laptop de Victor.
+- **Hallazgo:** `claude -p` con `--tools ""` igual carga los conectores de la cuenta (628 herramientas, 556.000 tokens en una revisión). Se corrige con `--strict-mcp-config --setting-sources ""`. La versión de Diego lo tiene todavía; entra después de la CP-05.
+- **Video:** 2 min 26 s, IA real y cliente ficticio, en `Desktop\TESIS\00_Para leer`.
+- **Flujos, costos y negocio:** `07_Flujos_Diseno/2026-12-27_Oficina_y_Boveda/`. Recomienda laptop o equipo existente, código cerrado hasta la defensa y n8n solo para RQ-03, después de los casos (Victor lo dejó para luego).
+- **Falta decidir:** licencia, repositorio de la oficina, repositorio de la tesis privado o público.
