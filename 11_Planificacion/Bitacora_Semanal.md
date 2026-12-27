@@ -763,3 +763,12 @@ tags: [bitacora, informes, planificacion]
 - **Video:** 2 min 26 s, IA real y cliente ficticio, en `Desktop\TESIS\00_Para leer`.
 - **Flujos, costos y negocio:** `07_Flujos_Diseno/2026-12-27_Oficina_y_Boveda/`. Recomienda laptop o equipo existente, código cerrado hasta la defensa y n8n solo para RQ-03, después de los casos (Victor lo dejó para luego).
 - **Falta decidir:** licencia, repositorio de la oficina, repositorio de la tesis privado o público.
+
+### Cuarta parte del 27-dic
+- **Oficina instalable v0.2** (reemplaza a la v0.1): saludos y quejas sin IA, "buscar" y "pregunta" sobre la bóveda con fuente (`conocimiento.py`, BM25 y hasta tres párrafos a Haiku), carpeta `07_Conocimiento`, y lanzadores que reconocen `py`. El .zip final se instaló en limpio y recorrió el flujo con IA real. Quedó instalada en `F:\IA\oficina_torvesa`. En `Desktop\TESIS\02_Para_Diego\2026-12-27_Oficina_instalable_v0.2` con el parche v3, que reemplaza a los anteriores y entra después de la CP-05. No se sube aquí.
+- **Casos de función F-01 a F-07:** 16 de 16 mensajes, USD 0,0016. No reemplazan los casos 1 a 5.
+- **Documentos:** laptop, negocio y mercado, tres manuales, casos de función y revisión como jurado, en `07_Flujos_Diseno/2026-12-27_Oficina_y_Boveda/`.
+- **Nicho propuesto:** compañías F41 de Pichincha con ventas de 300.000 a 5 millones y 3 o más empleados: 238 (662 en el país). El Premium se lleva el 24 % de su utilidad neta mediana; en las de 100.000 a 300.000, el 127 %. Cálculo propio sobre `scvs_2026a_ranking_2025.xlsx`. Falta que Victor lo apruebe para la v0.16.
+- **Método de análisis propuesto:** benchmarking; Porter y VRIO no entran.
+- **Carta de Torvesa v0.2** con el título aprobado, en `Desktop\TESIS\02_Para_Diego\2026-12-27_Carta_Torvesa`. Firma hasta el miércoles 30 (el viernes 1 es feriado). La envía Victor.
+- **La tesis no se tocó:** Victor la revisa primero; los cambios propuestos están en la revisión como jurado.
