@@ -77,18 +77,25 @@ Si la IA interpretó una frase libre, las tres que cambian la bóveda no se ejec
 9. **CP-05 v2:** ¿confirmas las 5 preguntas de asesor y que las ciegas se lean de un archivo? Están en `Resultados_Casos_Prueba/2026-12-22_CP05_v2_Para_Victor.md`. El hash te lo envío cuando confirmes.
 
 ## 7. Estudio de hoy (Diego, sin IA)
-- Bloque de la guía que estudié:
+- Bloque de la guía que estudié: preguntas clásicas y la arquitectura en 2 minutos (dato de Diego, dicho el 28-dic)
 - Las 3 preguntas que hoy sé responder sin mirar:
 - La que todavía no entiendo:
 
 ## Las 5 preguntas del LÉEME §8 (Diego, sin IA, 3 a 5 líneas cada una)
+> Respondidas por Diego el 28-dic-2026. La IA revisó una primera versión contra la tesis y el código, y señaló correcciones en la 2, la 3 y la 4.
+
 1. ¿Qué demuestra esta tesis que no demostraba TEAMSLASH?
+   TEAMSLASH solo avisaba que llegó un cliente, y ahí se quedaba. No guardaba la historia ni ayudaba a responder. Ahora demostramos que en una sola computadora se puede tener la historia de cada cliente, unos agentes que preparan la propuesta y un registro que muestra si alguien cambió algo. Hicimos 20 cambios a propósito y detectó los 20. Lo que todavía no demostramos es cuánto tiempo ahorra, porque esa prueba sigue en curso y con datos ficticios.
 
 2. ¿Qué pasa, paso a paso, desde que un asesor le pide un borrador a Bruno hasta que el cliente recibe la cotización? ¿Quién hace qué?
+   El cliente llena el formulario, y el sistema le pone un código y le abre su ficha. Los agentes ven qué falta, buscan si ya había escrito antes y arman una propuesta sin precios. Concordia junta todo en un reporte para la gerencia, y la gerencia le encarga el caso a una persona. Esa persona habla con el cliente, pone los precios y corrige. Después la gerencia aprueba o devuelve, y la propuesta se la hace llegar una persona, porque el sistema no envía nada solo. Preparar la propuesta toma de 8 a 22 segundos, pero eso es solo esa parte, no todo el proceso.
 
 3. ¿Por qué ocho agentes con un trabajo cada uno y no un solo chatbot?
+   Porque si uno solo hace todo y se equivoca, no sé en qué parte falló. Así cada uno tiene su tarea y corrijo solo esa parte. Y no todos usan IA. De los diez, cuatro la pueden usar: Lucía y Amalia siempre, Sofía solo cuando contesta preguntas y Concordia solo cuando le escriben un pedido con palabras libres. Los demás van con reglas, que son más rápidas y no cuestan por consulta.
 
 4. ¿Qué datos nunca llegan a la IA y cómo lo garantiza el código?
+   El nombre, el teléfono y el correo del cliente. Eso está en una carpeta aparte que la IA no lee, y lo demás va con un código. Antes de mandar un texto a la IA, el programa revisa que no lleve esos datos. Lo difícil es cuando el cliente escribe, por ejemplo, su dirección dentro de la descripción. Eso lo mejoramos, pero todavía puede escaparse algo, y por eso usamos solo datos ficticios.
 
 5. Si mañana se apaga tu PC, ¿qué sigue funcionando y qué no?
+   Si todo está en esa PC, se para el sistema: la oficina, la página de atención y las solicitudes nuevas. Lo guardado no se pierde. Si solo se va el internet, sigue todo menos la IA y los avisos de Slack. Por eso recomendamos una laptop, por la batería, y un servidor pequeño para que el formulario siga recibiendo aunque la oficina esté apagada.
 

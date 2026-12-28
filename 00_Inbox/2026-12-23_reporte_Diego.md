@@ -1,13 +1,13 @@
 # Reporte de Diego · 2026-12-23
 
-> Borrador a medio día: se completa al cerrar. Las secciones 1, 2 y 7 son de Diego.
+> Borrador a medio día: se completa al cerrar. Las secciones 2 y 7 son de Diego.
 
-**Horas de hoy:** (Diego la completa) · **Tareas del kit:** #10, #11 y #12 (preparación)
+**Horas de hoy:** 5 h (dato de Diego, dicho el 28-dic) · **Tareas del kit:** #10, #11 y #12 (preparación)
 
-## 1. En tres líneas (Diego, sin IA)
-- Qué hice hoy:
-- Qué no salió y por qué:
-- Qué necesito de Victor:
+## 1. En tres líneas (escrito por la IA el 28-dic a pedido de Diego, solo con lo que registra este reporte; Diego lo revisó y lo aprobó el mismo día)
+- Qué hice hoy: la tabla de resultados y el cálculo del SUS para las sesiones con usuarios, el programa de la CP-03 con su ensayo de datos ficticios, el material vacío de las pruebas de uso y la lista de atajos del código.
+- Qué no salió y por qué: no hubo sesiones con usuarios, porque faltaban la respuesta de la tutora, los participantes y el consentimiento adaptado. La CP-03 quedó en ensayo, porque la copia del registro real estaba en Railway.
+- Qué necesito de Victor: respuesta a las preguntas de la sección 6 y a las 9 del 22-dic, que seguían abiertas.
 
 ## 2. Lo que Victor tiene que saber (Diego, sin IA)
 
@@ -65,6 +65,6 @@
 4. **Consentimiento:** el `C1` v0.2 está escrito para colaboradores de Torvesa y tiene datos por completar. ¿Lo adaptas para las sesiones?
 
 ## 7. Estudio de hoy (Diego, sin IA)
-- Bloque de la guía que estudié:
+- Bloque de la guía que estudié: arquitectura y despliegue. El control oral 1 no se hizo (dato de Diego, dicho el 28-dic)
 - Las 3 preguntas que hoy sé responder sin mirar:
 - La que todavía no entiendo:
