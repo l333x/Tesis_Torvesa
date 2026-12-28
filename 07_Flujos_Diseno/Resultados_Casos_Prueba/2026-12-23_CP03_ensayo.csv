@@ -1,0 +1,21 @@
+﻿n,tipo,evento,campo,detectada,evento_senalado,lugar_correcto,motivo
+1,contenido,45,tipo,sí,45,sí,contenido alterado
+2,contenido y huella recalculada,12,tipo,sí,13,sí,cadena rota: falta o sobra un evento antes de este
+3,evento borrado,32,(evento entero),sí,33,sí,cadena rota: falta o sobra un evento antes de este
+4,contenido,5,codigo,sí,5,sí,contenido alterado
+5,contenido y huella recalculada,6,detalle,sí,7,sí,cadena rota: falta o sobra un evento antes de este
+6,evento borrado,35,(evento entero),sí,36,sí,cadena rota: falta o sobra un evento antes de este
+7,contenido,25,actor,sí,25,sí,contenido alterado
+8,contenido y huella recalculada,25,detalle,sí,26,sí,cadena rota: falta o sobra un evento antes de este
+9,evento borrado,1,(evento entero),sí,2,sí,cadena rota: falta o sobra un evento antes de este
+10,contenido,43,detalle,sí,43,sí,contenido alterado
+11,contenido y huella recalculada,32,actor,sí,33,sí,cadena rota: falta o sobra un evento antes de este
+12,evento borrado,8,(evento entero),sí,9,sí,cadena rota: falta o sobra un evento antes de este
+13,contenido,31,detalle,sí,31,sí,contenido alterado
+14,contenido y huella recalculada,42,fecha,sí,43,sí,cadena rota: falta o sobra un evento antes de este
+15,evento borrado,16,(evento entero),sí,17,sí,cadena rota: falta o sobra un evento antes de este
+16,contenido,35,codigo,sí,35,sí,contenido alterado
+17,contenido y huella recalculada,40,detalle,sí,41,sí,cadena rota: falta o sobra un evento antes de este
+18,evento borrado,3,(evento entero),sí,4,sí,cadena rota: falta o sobra un evento antes de este
+19,contenido,35,actor,sí,35,sí,contenido alterado
+20,contenido y huella recalculada,34,actor,sí,35,sí,cadena rota: falta o sobra un evento antes de este

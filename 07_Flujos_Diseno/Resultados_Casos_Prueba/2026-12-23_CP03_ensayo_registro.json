@@ -1,0 +1,462 @@
+[
+ {
+  "fecha": "2026-12-23T11:50:25.926Z",
+  "tipo": "solicitud_creada",
+  "codigo": "CLI-0001",
+  "actor": "formulario",
+  "detalle": "{\"consentimiento\":true,\"aviso_version\":\"v0.1\",\"canal\":\"formulario\"}",
+  "huella_anterior": "0000000000000000000000000000000000000000000000000000000000000000",
+  "huella": "6078cdb12eb63ffc8b6bc3632a9fcaac050d0402dab9aefc111a292a783050f0",
+  "id": 1
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.932Z",
+  "tipo": "cambio_estado",
+  "codigo": "CLI-0001",
+  "actor": "USR-42f29362",
+  "detalle": "{\"de\":\"Nueva\",\"a\":\"En contacto\"}",
+  "huella_anterior": "6078cdb12eb63ffc8b6bc3632a9fcaac050d0402dab9aefc111a292a783050f0",
+  "huella": "9ba07d29e7faaabfe9796e53b2c128aba53c37bbef879ea09e9264185fdf1bb9",
+  "id": 2
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.934Z",
+  "tipo": "asignacion",
+  "codigo": "CLI-0001",
+  "actor": "USR-42f29362",
+  "detalle": "{\"responsable\":\"USR-42f29362\"}",
+  "huella_anterior": "9ba07d29e7faaabfe9796e53b2c128aba53c37bbef879ea09e9264185fdf1bb9",
+  "huella": "6e9c538bcadfc68486b78703bbd629921e19f46f1e71df0d357c6e04db2cfa77",
+  "id": 3
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.935Z",
+  "tipo": "primer_contacto",
+  "codigo": "CLI-0001",
+  "actor": "USR-42f29362",
+  "detalle": "{\"minutos_desde_ingreso\":0}",
+  "huella_anterior": "6e9c538bcadfc68486b78703bbd629921e19f46f1e71df0d357c6e04db2cfa77",
+  "huella": "6a5c701581764edac5655c5f1fd02022ba025ce5f9fbeb8ae85b654e632654ba",
+  "id": 4
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.938Z",
+  "tipo": "nota_agregada",
+  "codigo": "CLI-0001",
+  "actor": "USR-42f29362",
+  "detalle": "{\"huella_nota\":\"d2c49fd23f5f4ed22088ef9cdbba1118ea1821c7b525ffad1067ce2646c566f4\"}",
+  "huella_anterior": "6a5c701581764edac5655c5f1fd02022ba025ce5f9fbeb8ae85b654e632654ba",
+  "huella": "491119a33690f7409cf57d3089e5c6082c8e04d484c998d627d1098e4f0e39fa",
+  "id": 5
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.940Z",
+  "tipo": "seguimiento_fijado",
+  "codigo": "CLI-0001",
+  "actor": "USR-42f29362",
+  "detalle": "{\"fecha\":\"2027-01-08\"}",
+  "huella_anterior": "491119a33690f7409cf57d3089e5c6082c8e04d484c998d627d1098e4f0e39fa",
+  "huella": "9c1640b37aae97c38dd4bf55b758f5eaa1aafa2135d7b3191f408bbaacefc407",
+  "id": 6
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.945Z",
+  "tipo": "solicitud_creada",
+  "codigo": "CLI-0002",
+  "actor": "formulario",
+  "detalle": "{\"consentimiento\":true,\"aviso_version\":\"v0.1\",\"canal\":\"formulario\"}",
+  "huella_anterior": "9c1640b37aae97c38dd4bf55b758f5eaa1aafa2135d7b3191f408bbaacefc407",
+  "huella": "55806251de804567a49a295f554279bec20551118eb3cbd4f91e73bb3f4866b0",
+  "id": 7
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.949Z",
+  "tipo": "cambio_estado",
+  "codigo": "CLI-0002",
+  "actor": "USR-779cde69",
+  "detalle": "{\"de\":\"Nueva\",\"a\":\"En contacto\"}",
+  "huella_anterior": "55806251de804567a49a295f554279bec20551118eb3cbd4f91e73bb3f4866b0",
+  "huella": "ba88b97e18c36b1e7abe824cf8e0a3a6208c56dedf61b17fdba6e452250dd015",
+  "id": 8
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.950Z",
+  "tipo": "asignacion",
+  "codigo": "CLI-0002",
+  "actor": "USR-779cde69",
+  "detalle": "{\"responsable\":\"USR-779cde69\"}",
+  "huella_anterior": "ba88b97e18c36b1e7abe824cf8e0a3a6208c56dedf61b17fdba6e452250dd015",
+  "huella": "df9015511d386dc48b895932553097061d2e32c918499578934c995c20506faa",
+  "id": 9
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.952Z",
+  "tipo": "primer_contacto",
+  "codigo": "CLI-0002",
+  "actor": "USR-779cde69",
+  "detalle": "{\"minutos_desde_ingreso\":0}",
+  "huella_anterior": "df9015511d386dc48b895932553097061d2e32c918499578934c995c20506faa",
+  "huella": "09efa713a6c28fad093f3a946d4b82c9a0da197099b8e8b32bd11aa24dd4b797",
+  "id": 10
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.954Z",
+  "tipo": "nota_agregada",
+  "codigo": "CLI-0002",
+  "actor": "USR-779cde69",
+  "detalle": "{\"huella_nota\":\"71205fdd1e63e56335bc9f69e9d2638b32ee92ed8d5ceba8363a35ea5f9344b2\"}",
+  "huella_anterior": "09efa713a6c28fad093f3a946d4b82c9a0da197099b8e8b32bd11aa24dd4b797",
+  "huella": "65bc735a3bb0d0b745f6471a1f14bef49e6d9c695711d9ca5d1f877cebc113df",
+  "id": 11
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.957Z",
+  "tipo": "solicitud_creada",
+  "codigo": "CLI-0003",
+  "actor": "formulario",
+  "detalle": "{\"consentimiento\":true,\"aviso_version\":\"v0.1\",\"canal\":\"formulario\"}",
+  "huella_anterior": "65bc735a3bb0d0b745f6471a1f14bef49e6d9c695711d9ca5d1f877cebc113df",
+  "huella": "a13d2e0e7fa41d648e7383ea909e638222ed5158e23175b32b4cc72297410e5c",
+  "id": 12
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.962Z",
+  "tipo": "cambio_estado",
+  "codigo": "CLI-0003",
+  "actor": "USR-53174ee0",
+  "detalle": "{\"de\":\"Nueva\",\"a\":\"En contacto\"}",
+  "huella_anterior": "a13d2e0e7fa41d648e7383ea909e638222ed5158e23175b32b4cc72297410e5c",
+  "huella": "349685ef28031fdc9ec011d4f65f41204a72a50bd4023b204de789a18fceee89",
+  "id": 13
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.963Z",
+  "tipo": "asignacion",
+  "codigo": "CLI-0003",
+  "actor": "USR-53174ee0",
+  "detalle": "{\"responsable\":\"USR-53174ee0\"}",
+  "huella_anterior": "349685ef28031fdc9ec011d4f65f41204a72a50bd4023b204de789a18fceee89",
+  "huella": "26e42b678b6665b8898eca66114fc927dc90a497467d05b1b5690bcf8d461146",
+  "id": 14
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.964Z",
+  "tipo": "primer_contacto",
+  "codigo": "CLI-0003",
+  "actor": "USR-53174ee0",
+  "detalle": "{\"minutos_desde_ingreso\":0}",
+  "huella_anterior": "26e42b678b6665b8898eca66114fc927dc90a497467d05b1b5690bcf8d461146",
+  "huella": "121149b736802337cf7462a53e7507902ce926be450dd254472dd679a0911df7",
+  "id": 15
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.966Z",
+  "tipo": "nota_agregada",
+  "codigo": "CLI-0003",
+  "actor": "USR-53174ee0",
+  "detalle": "{\"huella_nota\":\"fb1e154995b8e6f6335590b477135441e5e10796b0fa8ce05465fb140e8038f5\"}",
+  "huella_anterior": "121149b736802337cf7462a53e7507902ce926be450dd254472dd679a0911df7",
+  "huella": "c1a445e83e667836dc808c12a84e3399e50f9b469d9da2518608fff3dbfdbdfe",
+  "id": 16
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.968Z",
+  "tipo": "seguimiento_fijado",
+  "codigo": "CLI-0003",
+  "actor": "USR-53174ee0",
+  "detalle": "{\"fecha\":\"2027-01-08\"}",
+  "huella_anterior": "c1a445e83e667836dc808c12a84e3399e50f9b469d9da2518608fff3dbfdbdfe",
+  "huella": "ed777a94eec520a8061368c0e38ec7f5d2bdfa0736b9dd9a163f74b47511a601",
+  "id": 17
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.971Z",
+  "tipo": "solicitud_creada",
+  "codigo": "CLI-0004",
+  "actor": "formulario",
+  "detalle": "{\"consentimiento\":true,\"aviso_version\":\"v0.1\",\"canal\":\"formulario\"}",
+  "huella_anterior": "ed777a94eec520a8061368c0e38ec7f5d2bdfa0736b9dd9a163f74b47511a601",
+  "huella": "a4a01eab613749dfcad8ea366912aaee00fdf4100bc031f1b9fdabbb32fc8081",
+  "id": 18
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.975Z",
+  "tipo": "cambio_estado",
+  "codigo": "CLI-0004",
+  "actor": "USR-42f29362",
+  "detalle": "{\"de\":\"Nueva\",\"a\":\"En contacto\"}",
+  "huella_anterior": "a4a01eab613749dfcad8ea366912aaee00fdf4100bc031f1b9fdabbb32fc8081",
+  "huella": "ed890fe8e87081403bfb6b7e2194947cf5bc63dfa3941964967f5a702149c89e",
+  "id": 19
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.976Z",
+  "tipo": "asignacion",
+  "codigo": "CLI-0004",
+  "actor": "USR-42f29362",
+  "detalle": "{\"responsable\":\"USR-42f29362\"}",
+  "huella_anterior": "ed890fe8e87081403bfb6b7e2194947cf5bc63dfa3941964967f5a702149c89e",
+  "huella": "6e90b5d86eea133921e65065b38bc64bbd70265a878edd55619abd1633985f70",
+  "id": 20
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.977Z",
+  "tipo": "primer_contacto",
+  "codigo": "CLI-0004",
+  "actor": "USR-42f29362",
+  "detalle": "{\"minutos_desde_ingreso\":0}",
+  "huella_anterior": "6e90b5d86eea133921e65065b38bc64bbd70265a878edd55619abd1633985f70",
+  "huella": "eda0b1065ac510ac18ae4539e07b46bb64a2773cc29fe7b98daae379dd8b59ef",
+  "id": 21
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.980Z",
+  "tipo": "nota_agregada",
+  "codigo": "CLI-0004",
+  "actor": "USR-42f29362",
+  "detalle": "{\"huella_nota\":\"06ea92ba31be9567cc0148c6ce8309dbeade99ae50cf8ac61a0273bc06a598e9\"}",
+  "huella_anterior": "eda0b1065ac510ac18ae4539e07b46bb64a2773cc29fe7b98daae379dd8b59ef",
+  "huella": "6914763862b10beda3a854630e5495801bafed301545d42bc5cf5924fa5e44e9",
+  "id": 22
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.984Z",
+  "tipo": "cambio_estado",
+  "codigo": "CLI-0004",
+  "actor": "USR-42f29362",
+  "detalle": "{\"de\":\"En contacto\",\"a\":\"Ganada\"}",
+  "huella_anterior": "6914763862b10beda3a854630e5495801bafed301545d42bc5cf5924fa5e44e9",
+  "huella": "0369ae842b7c7d3d80187170597d331a2159924bc5775233ad37cca405a46dda",
+  "id": 23
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.987Z",
+  "tipo": "solicitud_creada",
+  "codigo": "CLI-0005",
+  "actor": "formulario",
+  "detalle": "{\"consentimiento\":true,\"aviso_version\":\"v0.1\",\"canal\":\"formulario\"}",
+  "huella_anterior": "0369ae842b7c7d3d80187170597d331a2159924bc5775233ad37cca405a46dda",
+  "huella": "8dba763dc21e1318ea5f6d8fea54876016c538edf9689615c1baba6645afcc51",
+  "id": 24
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.992Z",
+  "tipo": "cambio_estado",
+  "codigo": "CLI-0005",
+  "actor": "USR-779cde69",
+  "detalle": "{\"de\":\"Nueva\",\"a\":\"En contacto\"}",
+  "huella_anterior": "8dba763dc21e1318ea5f6d8fea54876016c538edf9689615c1baba6645afcc51",
+  "huella": "5b6186e39d6f1fc5da86d913093819508f51e456bd5ca3f484be57d1671b72cf",
+  "id": 25
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.993Z",
+  "tipo": "asignacion",
+  "codigo": "CLI-0005",
+  "actor": "USR-779cde69",
+  "detalle": "{\"responsable\":\"USR-779cde69\"}",
+  "huella_anterior": "5b6186e39d6f1fc5da86d913093819508f51e456bd5ca3f484be57d1671b72cf",
+  "huella": "a8e0b867bf99f100b3ec0be4f5d8eb03d6b9778e4ac3465fb579b5a71c07b9a9",
+  "id": 26
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.994Z",
+  "tipo": "primer_contacto",
+  "codigo": "CLI-0005",
+  "actor": "USR-779cde69",
+  "detalle": "{\"minutos_desde_ingreso\":0}",
+  "huella_anterior": "a8e0b867bf99f100b3ec0be4f5d8eb03d6b9778e4ac3465fb579b5a71c07b9a9",
+  "huella": "15535d02117e1bf0c54591298ee369448f4a431749b701d9c7d1ffb854c804c0",
+  "id": 27
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.997Z",
+  "tipo": "nota_agregada",
+  "codigo": "CLI-0005",
+  "actor": "USR-779cde69",
+  "detalle": "{\"huella_nota\":\"8c1fca7ed98da88d4e7f38b3ac2df706e4aa39b3c3539755d56bb74d1b001210\"}",
+  "huella_anterior": "15535d02117e1bf0c54591298ee369448f4a431749b701d9c7d1ffb854c804c0",
+  "huella": "3e7c63a56b9d9a76985679afe2279f912219b901d460ded0748a022247d6e84c",
+  "id": 28
+ },
+ {
+  "fecha": "2026-12-23T11:50:25.998Z",
+  "tipo": "seguimiento_fijado",
+  "codigo": "CLI-0005",
+  "actor": "USR-779cde69",
+  "detalle": "{\"fecha\":\"2027-01-08\"}",
+  "huella_anterior": "3e7c63a56b9d9a76985679afe2279f912219b901d460ded0748a022247d6e84c",
+  "huella": "7ab05be05b0f473d43a05ded8e7291758bcbd7d35f7895dc10d501537050485d",
+  "id": 29
+ },
+ {
+  "fecha": "2026-12-23T11:50:26.001Z",
+  "tipo": "solicitud_creada",
+  "codigo": "CLI-0006",
+  "actor": "formulario",
+  "detalle": "{\"consentimiento\":true,\"aviso_version\":\"v0.1\",\"canal\":\"formulario\"}",
+  "huella_anterior": "7ab05be05b0f473d43a05ded8e7291758bcbd7d35f7895dc10d501537050485d",
+  "huella": "23540b6b9b0aa4a743b3bbb83200b693361295a996ae820e8a926107d099df4f",
+  "id": 30
+ },
+ {
+  "fecha": "2026-12-23T11:50:26.005Z",
+  "tipo": "cambio_estado",
+  "codigo": "CLI-0006",
+  "actor": "USR-53174ee0",
+  "detalle": "{\"de\":\"Nueva\",\"a\":\"En contacto\"}",
+  "huella_anterior": "23540b6b9b0aa4a743b3bbb83200b693361295a996ae820e8a926107d099df4f",
+  "huella": "ae5ea46be5f0ab01dd4af6a93eea11608318494feb1108a74c7aa44c2df41c66",
+  "id": 31
+ },
+ {
+  "fecha": "2026-12-23T11:50:26.006Z",
+  "tipo": "asignacion",
+  "codigo": "CLI-0006",
+  "actor": "USR-53174ee0",
+  "detalle": "{\"responsable\":\"USR-53174ee0\"}",
+  "huella_anterior": "ae5ea46be5f0ab01dd4af6a93eea11608318494feb1108a74c7aa44c2df41c66",
+  "huella": "f8875d6afa76d8bf199711401b7a6dff3f204d0f695966c49c787f303b847a68",
+  "id": 32
+ },
+ {
+  "fecha": "2026-12-23T11:50:26.007Z",
+  "tipo": "primer_contacto",
+  "codigo": "CLI-0006",
+  "actor": "USR-53174ee0",
+  "detalle": "{\"minutos_desde_ingreso\":0}",
+  "huella_anterior": "f8875d6afa76d8bf199711401b7a6dff3f204d0f695966c49c787f303b847a68",
+  "huella": "26552e677f2193e1e590a4b7213bb4026d211716f77377eeb748d2ce3782aa89",
+  "id": 33
+ },
+ {
+  "fecha": "2026-12-23T11:50:26.010Z",
+  "tipo": "nota_agregada",
+  "codigo": "CLI-0006",
+  "actor": "USR-53174ee0",
+  "detalle": "{\"huella_nota\":\"4a5834bedb8abe54bacf3a288914de8e21af06a5b5e86872b62fbb838bcef6e0\"}",
+  "huella_anterior": "26552e677f2193e1e590a4b7213bb4026d211716f77377eeb748d2ce3782aa89",
+  "huella": "1957200958c9fde199a3845a493b9da4049e2441d58c5daea44af2b9794dcedd",
+  "id": 34
+ },
+ {
+  "fecha": "2026-12-23T11:50:26.013Z",
+  "tipo": "solicitud_creada",
+  "codigo": "CLI-0007",
+  "actor": "formulario",
+  "detalle": "{\"consentimiento\":true,\"aviso_version\":\"v0.1\",\"canal\":\"formulario\"}",
+  "huella_anterior": "1957200958c9fde199a3845a493b9da4049e2441d58c5daea44af2b9794dcedd",
+  "huella": "fd08c8e5c0fab4eba300199fc7b4f1758d62e758f906ba18b2a6ac9d0a8bcc0e",
+  "id": 35
+ },
+ {
+  "fecha": "2026-12-23T11:50:26.017Z",
+  "tipo": "cambio_estado",
+  "codigo": "CLI-0007",
+  "actor": "USR-42f29362",
+  "detalle": "{\"de\":\"Nueva\",\"a\":\"En contacto\"}",
+  "huella_anterior": "fd08c8e5c0fab4eba300199fc7b4f1758d62e758f906ba18b2a6ac9d0a8bcc0e",
+  "huella": "86c95d225d5487915ff7a3527da748d9c2a91f1cc761b2944e820a3ed5bf4c9d",
+  "id": 36
+ },
+ {
+  "fecha": "2026-12-23T11:50:26.019Z",
+  "tipo": "asignacion",
+  "codigo": "CLI-0007",
+  "actor": "USR-42f29362",
+  "detalle": "{\"responsable\":\"USR-42f29362\"}",
+  "huella_anterior": "86c95d225d5487915ff7a3527da748d9c2a91f1cc761b2944e820a3ed5bf4c9d",
+  "huella": "14b68f329bbd6e580ac9c7b17a044df521bdb5975c4f05237723820062d51d60",
+  "id": 37
+ },
+ {
+  "fecha": "2026-12-23T11:50:26.020Z",
+  "tipo": "primer_contacto",
+  "codigo": "CLI-0007",
+  "actor": "USR-42f29362",
+  "detalle": "{\"minutos_desde_ingreso\":0}",
+  "huella_anterior": "14b68f329bbd6e580ac9c7b17a044df521bdb5975c4f05237723820062d51d60",
+  "huella": "8f55b8f2de7405b44d9ffa0b35c2695b68552418eb0cb73f410a84b3cf348155",
+  "id": 38
+ },
+ {
+  "fecha": "2026-12-23T11:50:26.022Z",
+  "tipo": "nota_agregada",
+  "codigo": "CLI-0007",
+  "actor": "USR-42f29362",
+  "detalle": "{\"huella_nota\":\"fc161c30d69eec0773ae9cc12de00388be0b2ef9b88a79db1a73a14a8b2540d8\"}",
+  "huella_anterior": "8f55b8f2de7405b44d9ffa0b35c2695b68552418eb0cb73f410a84b3cf348155",
+  "huella": "abf99aacdf9b36398b6fcb60c427f9a8b5271969b847fabe03612446c9b719c3",
+  "id": 39
+ },
+ {
+  "fecha": "2026-12-23T11:50:26.024Z",
+  "tipo": "seguimiento_fijado",
+  "codigo": "CLI-0007",
+  "actor": "USR-42f29362",
+  "detalle": "{\"fecha\":\"2027-01-08\"}",
+  "huella_anterior": "abf99aacdf9b36398b6fcb60c427f9a8b5271969b847fabe03612446c9b719c3",
+  "huella": "1b3764615b4e43d4f13fecea1f4ea74050bedb51a9bfe2f414277cc443611c62",
+  "id": 40
+ },
+ {
+  "fecha": "2026-12-23T11:50:26.026Z",
+  "tipo": "solicitud_creada",
+  "codigo": "CLI-0008",
+  "actor": "formulario",
+  "detalle": "{\"consentimiento\":true,\"aviso_version\":\"v0.1\",\"canal\":\"formulario\"}",
+  "huella_anterior": "1b3764615b4e43d4f13fecea1f4ea74050bedb51a9bfe2f414277cc443611c62",
+  "huella": "6ef5723173831b449c0dda34a1cf645842de64fe59efb2892ee986fd222fb9d7",
+  "id": 41
+ },
+ {
+  "fecha": "2026-12-23T11:50:26.031Z",
+  "tipo": "cambio_estado",
+  "codigo": "CLI-0008",
+  "actor": "USR-779cde69",
+  "detalle": "{\"de\":\"Nueva\",\"a\":\"En contacto\"}",
+  "huella_anterior": "6ef5723173831b449c0dda34a1cf645842de64fe59efb2892ee986fd222fb9d7",
+  "huella": "c407a5c19a5fb7f7d77f57d8b1e546a2167b35a7ee169d4a4e91696a3814cc8c",
+  "id": 42
+ },
+ {
+  "fecha": "2026-12-23T11:50:26.032Z",
+  "tipo": "asignacion",
+  "codigo": "CLI-0008",
+  "actor": "USR-779cde69",
+  "detalle": "{\"responsable\":\"USR-779cde69\"}",
+  "huella_anterior": "c407a5c19a5fb7f7d77f57d8b1e546a2167b35a7ee169d4a4e91696a3814cc8c",
+  "huella": "52600d34ab66538369b67151f81358ee3d1859b1de0687d305c9ae9833398228",
+  "id": 43
+ },
+ {
+  "fecha": "2026-12-23T11:50:26.032Z",
+  "tipo": "primer_contacto",
+  "codigo": "CLI-0008",
+  "actor": "USR-779cde69",
+  "detalle": "{\"minutos_desde_ingreso\":0}",
+  "huella_anterior": "52600d34ab66538369b67151f81358ee3d1859b1de0687d305c9ae9833398228",
+  "huella": "0e6a12f9fbab568136da79a968e707590ec9e731ebbb54225893ad63c2b9da52",
+  "id": 44
+ },
+ {
+  "fecha": "2026-12-23T11:50:26.034Z",
+  "tipo": "nota_agregada",
+  "codigo": "CLI-0008",
+  "actor": "USR-779cde69",
+  "detalle": "{\"huella_nota\":\"f4abc602f7f0ac4ceaeab2e8508dbd8ec0cc2dd4de8c19de5d744dce3037bb7a\"}",
+  "huella_anterior": "0e6a12f9fbab568136da79a968e707590ec9e731ebbb54225893ad63c2b9da52",
+  "huella": "7854bf4c8b9714a4e5b869e9a3739338870eda82332690eb17522f7e1e104efe",
+  "id": 45
+ },
+ {
+  "fecha": "2026-12-23T11:50:26.038Z",
+  "tipo": "cambio_estado",
+  "codigo": "CLI-0008",
+  "actor": "USR-779cde69",
+  "detalle": "{\"de\":\"En contacto\",\"a\":\"Ganada\"}",
+  "huella_anterior": "7854bf4c8b9714a4e5b869e9a3739338870eda82332690eb17522f7e1e104efe",
+  "huella": "f4ff67695e96487a5c9923752ca09d04666a49f2093266664169a5b34ab6f40e",
+  "id": 46
+ }
+]

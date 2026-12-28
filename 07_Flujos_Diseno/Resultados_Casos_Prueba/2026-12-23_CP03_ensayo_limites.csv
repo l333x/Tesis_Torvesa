@@ -1,0 +1,4 @@
+﻿caso,detectada,con_huella_anotada
+borrar el último evento,no,sí
+cambiar el último evento y recalcular su huella,no,sí
+cambiar un evento y recalcular todas las huellas que siguen,no,sí
