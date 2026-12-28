@@ -1,6 +1,6 @@
 ---
 titulo: Inicio — documento madre (versión Obsidian)
-actualizado: 2026-12-13
+actualizado: 2026-12-27
 tipo: portal
 tags: [inicio, portal]
 ---
@@ -10,23 +10,19 @@ tags: [inicio, portal]
 > Versión para leer en Obsidian. La versión completa, con gráficos, es [[00_DOCUMENTO_MADRE.pdf]] (se regenera cada domingo).
 
 ## Hoy
-- **Semana:** Sprint 9 · 7–13 dic · Medir el «después» y comparar
+- **Semana:** Holgura · 21 dic–3 ene · Pulir
 - **Avance:** 41/173 tareas · **Fuentes:** 786 (93 verificadas)
 - **Cronograma:** [[Cronograma_Tesis.xlsx]] · [[CRONOGRAMA]] (versión IA)
 
 ### Esta semana
 | Día | Tarea | Quién | Estado |
 |---|---|---|---|
-| lun 7-dic | Hacer la medición «después», día 1 (encuesta a colaboradores y SUS) | Ambos | Pendiente |
-| mar 8-dic | Hacer la medición «después», día 2 (prueba de recuperación) | Ambos | Pendiente |
-| mié 9-dic | Hacer la medición «después», día 3 (clientes y entrevistas de cierre) | Ambos | Pendiente |
-| jue 10-dic | Comparar el antes y el después (análisis pre-post) | Víctor | Pendiente |
-| jue 10-dic | ✂ Hacer pruebas de carga simuladas con scripts | Diego | Pendiente |
-| vie 11-dic | Terminar el análisis pre-post | Víctor | Pendiente |
-| vie 11-dic | Hacer pruebas de uso y preparar las gráficas de resultados | Diego | Pendiente |
-| sáb 12-dic | Escribir el capítulo de resultados | Víctor | Pendiente |
-| sáb 12-dic | Revisar el capítulo de resultados (parte técnica) | Diego | Pendiente |
-| dom 13-dic | Revisar el sprint (qué hicimos, qué no, qué aprendimos), hacer 20 min de «explícame lo tuyo» y planificar el siguiente | Ambos | Pendiente |
+| mar 22-dic | Revisar las citas del capítulo 1 y 2 contra sus fichas | Víctor | Pendiente |
+| mié 23-dic | Revisar los anexos técnicos y su numeración | Diego | Pendiente |
+| sáb 26-dic | Revisar las citas de los capítulos 3–6 | Víctor | Pendiente |
+| mar 29-dic | Revisar la bibliografía en APA 7 | Víctor | Pendiente |
+| mié 30-dic | Revisar figuras, tablas y diagramas | Diego | Pendiente |
+| sáb 2-ene | Leer la tesis completa una vez más | Ambos | Pendiente |
 
 ## Carpetas
 - [[00_Inbox/README|00_Inbox]] — Todo lo nuevo sin clasificar (Ambos)
